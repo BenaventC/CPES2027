@@ -1,0 +1,9 @@
+# Corpus brut (abîmé par Excel) et cache reconstruit : locaux, reconstruits par le carnet
+corpus_enfance_1(in).csv
+data/input/
+
+# Artefacts de reprise et sorties pilotes : locaux (politique Rap/.gitignore)
+data/results/*.jsonl
+data/results/*pilot*
+data/performance/*pilot*
+images/*pilot*
