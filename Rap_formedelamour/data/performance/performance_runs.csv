@@ -1,0 +1,9 @@
+horodatage,etape,run,n_demande,items_total,items_failed,batch_size,concurrence,max_completion_tokens,modele,elapsed_seconds,items_per_second
+2026-12-10 (reprise pilote),p1,pilot100,100,100,3,25,1,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,224.37,0.4457
+2026-12-10 (reprise pilote),p2,pilot100,100,75,0,25,1,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,84.94,0.883
+2026-12-10 (reprise pilote),p3,pilot100,100,13,1,25,1,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,22.88,0.5682
+2026-12-10T20:32:52,p1,pilot500,500,500,10,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,159.68,3.1312
+2026-12-10T20:33:55,p2,pilot500,500,364,0,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,59.35,6.133
+2026-12-10T20:34:07,p3,pilot500,500,47,1,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,9.47,4.9656
+2026-12-10T20:35:25,p2,pilot500,500,364,0,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,59.0,6.169
+2026-12-10T20:35:38,p3,pilot500,500,47,1,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,9.53,4.9318

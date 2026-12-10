@@ -1,0 +1,207 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Boadilla}
+\usepackage{fontspec}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+
+\input{chiffres}
+\setlength{\tabcolsep}{3pt}
+
+% Palette du dépôt : rose ancien, vert chartreuse, gris
+\definecolor{Rose}{HTML}{C48793}
+\definecolor{RoseSombre}{HTML}{8F4F5C}
+\definecolor{Vert}{HTML}{7FBF00}
+\definecolor{TexteNoir}{HTML}{222222}
+
+\setbeamercolor{structure}{fg=RoseSombre}
+\setbeamercolor{title}{fg=RoseSombre}
+\setbeamercolor{frametitle}{fg=RoseSombre,bg=white}
+\setbeamercolor{normal text}{fg=TexteNoir,bg=white}
+\setbeamercolor{block title}{fg=white,bg=RoseSombre!85}
+\setbeamercolor{block body}{fg=TexteNoir,bg=Rose!12}
+\setbeamercolor{block title alerted}{fg=white,bg=Vert!70!black}
+\setbeamercolor{block body alerted}{fg=TexteNoir,bg=Vert!10}
+\setbeamercolor{alerted text}{fg=Vert!60!black}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.78\paperwidth,ht=2.6ex,dp=1ex,leftskip=1em,rightskip=1em]{author in head/foot}
+      Rap français — l'amour \hfill \runtitle{} (\texttt{\runlabel})
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.22\paperwidth,ht=2.6ex,dp=1ex,center]{date in head/foot}
+      \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}%
+  }
+}
+\graphicspath{{../images/}{./}}
+
+\title{L'amour dans le rap français}
+\subtitle{Une chaîne d'annotation par modèle de langue : P1 à P4}
+\author{Christophe Benavent}
+\institute{Rap français — Forme de l'amour}
+\date{Résultats du run \texttt{\runlabel}, décembre 2026}
+\titlegraphic{{\footnotesize avec le soutien de}\\[3pt]\includegraphics[height=.85cm]{logos/acss_psl.png}}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Remerciements et déclaration}
+  \begin{columns}[T,onlytextwidth]
+    \column{.68\textwidth}
+      \begin{block}{Remerciements}
+        Ce travail a bénéficié du soutien de l'\textbf{ACSS-PSL} (Applied Computational Social Sciences), qui met à disposition les ressources de calcul et l'assistance en ingénierie.
+      \end{block}
+    \column{.28\textwidth}
+      \centering\vspace{1.4em}
+      \includegraphics[width=\linewidth]{logos/acss_psl.png}
+  \end{columns}
+  \vspace{.4em}
+  \begin{block}{Déclaration sur l'usage de l'intelligence artificielle}
+    \small Selon la déclaration des auteurs, la rédaction de cette présentation, l'écriture du code et l'exécution des calculs ont été confiées aux machines. Cette délégation ne signifie ni absence de travail intellectuel humain ni transfert de responsabilité : les auteurs ont conçu l'étude, structuré le workflow, vérifié les résultats intermédiaires et corrigé le processus. Ils endossent la responsabilité des choix méthodologiques et des résultats présentés.
+  \end{block}
+\end{frame}
+
+\begin{frame}{La chaîne de traitement}
+  \begin{columns}[T,onlytextwidth]
+    \column{.6\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{pipeline.pdf}
+    \column{.38\textwidth}
+      \small
+      \begin{itemize}
+        \item \textbf{P1} : repérer les morceaux interprétés par un artiste seul.
+        \item \textbf{P2} : mesurer la place du thème amoureux, de 0 à 4.
+        \item \textbf{P3} : décrire les morceaux amoureux (score $\geq 3$) selon les trois dimensions de Sternberg et leur contexte.
+        \item \textbf{P4} : comparer les artistes selon leur popularité, avec intervalles de confiance.
+      \end{itemize}
+      \vspace{.3em}
+      Modèle : \modele, température 0, servi par vLLM ; un notebook par étape.
+  \end{columns}
+\end{frame}
+
+\begin{frame}{P1 — Repérer les morceaux solos}
+  \begin{columns}[T,onlytextwidth]
+    \column{.52\textwidth}
+      \begin{block}{Consigne}
+        Le modèle lit le titre, l'artiste, l'année et les paroles ; il détermine si l'artiste est un \alert{solo}, un duo, un groupe ou un collectif, et signale les featurings. Un type d'artiste est propagé à tous ses morceaux quand il est vérifié.
+      \end{block}
+      \smallskip
+      \small P3 comme P2 ne portent que sur les solos : la relation amoureuse y est attribuée à une seule voix.
+    \column{.44\textwidth}
+      \begin{block}{Résultats (\runtitle)}
+        \begin{tabular}{@{}lr@{}}
+          Morceaux traités & \nPun \\
+          Solos retenus & \nSolos \\
+          Indéterminés & \nIndet \\
+          Exclus & \nExclus \\
+          Erreurs d'annotation & \nErrUn
+        \end{tabular}
+      \end{block}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{P2 — La place de l'amour dans le morceau}
+  \begin{columns}[T,onlytextwidth]
+    \column{.40\textwidth}
+      \small
+      Échelle du \texttt{love\_score} : 0 absent, 1 marginal, 2 secondaire, 3 important, 4 central (part approximative des lignes consacrées à une relation amoureuse ou sexuelle). Les métaphores et l'amour familial ne comptent pas.
+      \medskip
+      \begin{center}\scriptsize\input{tab_p2}\end{center}
+      \alert{\nAmoureux{} morceaux} ($\geq 3$, soit \pctAmoureux\,\%) passent à P3.
+    \column{.58\textwidth}
+      \includegraphics[width=\linewidth]{p2_repartition_love_score_\runlabel}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{P3 — Les trois dimensions de l'amour (Sternberg)}
+  \begin{columns}[T,onlytextwidth]
+    \column{.40\textwidth}
+      \small
+      Pour chaque morceau amoureux, le modèle note de 0 à 4 (tableau : part des morceaux, en \%) :
+      \begin{itemize}
+        \item l'\textbf{intimité} (proximité, confiance) ;
+        \item la \textbf{passion} (désir, attirance) ;
+        \item l'\textbf{engagement} (projet, fidélité),
+      \end{itemize}
+      et relève le contexte de la relation (\texttt{love\_context}).
+      \medskip
+      \begin{center}\scriptsize\input{tab_p3}\end{center}
+      \nPtrois{} morceaux annotés, \nErrTrois{} erreur.
+    \column{.58\textwidth}
+      \includegraphics[width=\linewidth]{p3_distribution_scores_\runlabel}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{P4 — Popularité des artistes et intensité de l'amour}
+  \small
+  La popularité est la somme des pages vues Genius de l'artiste, découpée en quatre quartiles d'artistes (Q4 = les plus vus). Les intervalles de confiance à 95 \% viennent d'un bootstrap \alert{par artiste} (2\,000 tirages), car les morceaux d'un même artiste ne sont pas indépendants.
+  \begin{center}\scriptsize\input{tab_p4}\end{center}
+  \nJoints{} morceaux joints. Lecture : si les intervalles de deux quartiles se chevauchent largement, l'écart observé reste à confirmer.
+\end{frame}
+
+\begin{frame}{P4 — Degré d'amour et part de morceaux amoureux}
+  \begin{columns}[T,onlytextwidth]
+    \column{.49\textwidth}
+      \includegraphics[width=\linewidth]{p4_love_score_moyen_par_quartile_\runlabel}
+    \column{.49\textwidth}
+      \includegraphics[width=\linewidth]{p4_part_amoureux_par_quartile_\runlabel}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{P4 — Profil de Sternberg par quartile}
+  \centering
+  \includegraphics[height=.78\textheight]{p4_sternberg_par_quartile_\runlabel}
+\end{frame}
+
+\begin{frame}{P4 — Le triangle de l'amour des artistes}
+  \begin{columns}[T,onlytextwidth]
+    \column{.36\textwidth}
+      \small
+      Chaque point est un artiste placé selon la répartition de ses trois dimensions moyennes (somme ramenée à 1). La taille indique le nombre de morceaux annotés, la couleur le quartile de popularité.
+      \medskip
+
+      \nArtistes{} artistes ont au moins un morceau annoté par P3.
+    \column{.62\textwidth}
+      \includegraphics[height=.78\textheight]{p4_triangle_amour_artistes_\runlabel}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{P4 — Les artistes les plus vus}
+  \begin{columns}[T,onlytextwidth]
+    \column{.5\textwidth}
+      \begin{center}\scriptsize\input{tab_top}\end{center}
+    \column{.48\textwidth}
+      \includegraphics[width=\linewidth]{p4_top_artistes_love_score_\runlabel}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Performances du modèle d'inférence}
+  \begin{center}\scriptsize\input{tab_perf}\end{center}
+  \small Requêtes parallèles vers un serveur vLLM, sur un seul GPU ; points de reprise après chaque lot. Les durées et débits de tous les runs sont cumulés dans \texttt{data/performance/performance\_runs.csv}.
+\end{frame}
+
+\begin{frame}{Limites et suite}
+  \begin{block}{Limites}
+    \small
+    \begin{itemize}
+      \item Annotation automatique : le modèle peut se tromper sur l'argot, l'ironie ou les métaphores ; pas de validation humaine à ce stade.
+      \item P1 conserve des erreurs et des cas indéterminés, exclus des étapes suivantes.
+      \item La popularité (pages vues) mesure l'audience actuelle, non l'époque du morceau.
+      \item Dimensions de Sternberg : seuls les morceaux $\geq 3$ sont annotés, parfois un seul par artiste.
+    \end{itemize}
+  \end{block}
+  \begin{alertblock}{Livrable}
+    \small Le fichier \texttt{data/results/corpus\_annoté\_last.csv} rassemble les paroles et toutes les annotations, avec \texttt{doc\_id} en index.
+  \end{alertblock}
+\end{frame}
+
+\end{document}

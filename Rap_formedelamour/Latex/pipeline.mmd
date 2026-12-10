@@ -1,0 +1,21 @@
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: "#FFFFFF"
+    primaryTextColor: "#222222"
+    primaryBorderColor: "#222222"
+    lineColor: "#222222"
+    secondaryColor: "#FFFFFF"
+    tertiaryColor: "#FFFFFF"
+    fontFamily: "Arial, sans-serif"
+---
+flowchart TB
+    A["Corpus général · 85 023 morceaux"]
+    B["P1 · Filtrage des solos · 364 solos / 500"]
+    X["Écartés : 31 indéterminés, 105 exclus"]
+    C["P2 · Score d'amour 0–4 · 47 morceaux ≥ 3"]
+    D["P3 · Sternberg et contexte · 47 morceaux"]
+    E["P4 · Popularité, IC bootstrap, triangle · 42 artistes"]
+    A --> B --> C --> D --> E
+    B -.-> X

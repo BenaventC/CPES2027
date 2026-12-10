@@ -1,0 +1,2 @@
+horodatage,etape,run,n_demande,items_total,items_failed,batch_size,concurrence,max_completion_tokens,modele,elapsed_seconds,items_per_second
+2026-12-10T20:32:52,p1,pilot500,500,500,10,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,159.68,3.1312

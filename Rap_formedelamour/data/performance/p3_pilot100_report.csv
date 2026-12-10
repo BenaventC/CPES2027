@@ -1,0 +1,2 @@
+run_scope,items_total,items_failed,elapsed_seconds,items_per_second,eta_basis
+pilot100,13,1,22.88,0.5682,mesure réelle sur cette exécution
