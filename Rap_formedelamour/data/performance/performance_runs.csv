@@ -7,3 +7,6 @@ horodatage,etape,run,n_demande,items_total,items_failed,batch_size,concurrence,m
 2026-12-10T20:34:07,p3,pilot500,500,47,1,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,9.47,4.9656
 2026-12-10T20:35:25,p2,pilot500,500,364,0,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,59.0,6.169
 2026-12-10T20:35:38,p3,pilot500,500,47,1,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,9.53,4.9318
+2026-12-11T04:58:03,p1,full,85023,85023,1000,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,27364.39,3.1071
+2026-12-11T07:46:46,p2,full,60611,60611,1,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,10093.24,6.0051
+2026-12-11T08:10:39,p3,full,7272,7272,22,64,16,512,mistralai/Mistral-Small-3.1-24B-Instruct-2503,1425.94,5.0998

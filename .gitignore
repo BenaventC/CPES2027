@@ -5,6 +5,9 @@ RapFr.csv
 corpus_backup.csv
 corpus_clean.csv
 
+# Full annotation CSVs are large and remain local.
+/Rap_formedelamour/data/results/*.csv
+
 # Generated structured outputs: keep only full-corpus deliverables in Git.
 # Pilot, percentage-based, temporary, and server-log outputs stay local.
 export/*
