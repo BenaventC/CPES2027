@@ -1,0 +1,341 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\tracinglostchars=3
+\usetheme{Boadilla}
+\usepackage{fontspec}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\input{chiffres}
+\definecolor{BleuPetrole}{HTML}{276A9B}
+\definecolor{OrangeFonce}{HTML}{A65B00}
+\definecolor{Texte}{HTML}{222222}
+\setbeamercolor{structure}{fg=BleuPetrole}
+\setbeamercolor{frametitle}{fg=BleuPetrole,bg=white}
+\setbeamercolor{normal text}{fg=Texte,bg=white}
+\setbeamercolor{block title}{fg=white,bg=BleuPetrole}
+\setbeamercolor{block body}{fg=Texte,bg=BleuPetrole!7}
+\setbeamercolor{alerted text}{fg=OrangeFonce}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamertemplate{footline}{%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.82\paperwidth,ht=2.6ex,dp=1ex,leftskip=1em]{author in head/foot}
+      Rap : lieux et espaces \hfill Pilote de 5\,000 chansons
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.18\paperwidth,ht=2.6ex,dp=1ex,center]{date in head/foot}
+      \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}}}
+\graphicspath{{../images/}{./}}
+\newcommand{\runimage}[1]{#1_pilot_file_continue_v3_5000_10to4000w}
+\title{Loci du rap français}
+\subtitle{Détecter par NER, structurer par recatégorisation, explorer par UMAP}
+\author[Vuaroqueaux, Kuzaba-Matumona, Benavent]{%
+  Elia Vuaroqueaux\inst{1}\thanks{\href{mailto:elia.vuaroqueaux@psl.eu}{\texttt{elia.vuaroqueaux@psl.eu}}}\\
+  Mariette Kuzaba-Matumona\inst{1}\thanks{\href{mailto:mariette.kuzabamatumona@psl.eu}{\texttt{mariette.kuzabamatumona@psl.eu}}}\\
+  Christophe Benavent\inst{2}\thanks{\href{mailto:christophe.benavent@dauphine.psl.eu}{\texttt{christophe.benavent@dauphine.psl.eu}}}}
+\institute{%
+  \inst{1} CPES DAC — Lycée Louis-le-Grand / PSL\\
+  \inst{2} Université Paris Dauphine–PSL}
+\date{Synthèse du pilote de 5\,000 chansons · décembre 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+  \centering\footnotesize
+  Mistral-Small-3.1-24B-Instruct-2503 · vLLM local\\
+  Résultats automatiques : ni validation humaine, ni résultats du corpus complet.
+\end{frame}
+
+\begin{frame}{Remerciements et déclaration sur l'usage de l'IA}
+  \begin{block}{Remerciements}
+    Les auteurs remercient \textbf{ACSS-PSL} pour la mise à disposition des
+    ressources de calcul et pour l'assistance en ingénierie apportée à ce projet.
+  \end{block}
+  \begin{block}{Déclaration sur l'usage de l'intelligence artificielle}
+    \small
+    Selon la déclaration des auteurs, aucune rédaction directe du texte de cette
+    présentation, aucune exécution des calculs qui la fondent, ni aucune réalisation
+    opérationnelle du déploiement de la pile technique nécessaire à l'exécution
+    et à la production n'ont été effectuées par les auteurs humains : ces tâches
+    ont été confiées aux machines. Cette délégation ne signifie ni absence de
+    travail intellectuel humain ni transfert de responsabilité. Les auteurs ont
+    lu, pensé, conceptualisé l'étude, structuré le workflow, vérifié les résultats
+    intermédiaires et corrigé le processus. Ils endossent la responsabilité
+    du texte, des choix méthodologiques et des résultats présentés.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Idée centrale : lancer plusieurs filets, puis structurer}
+  \begin{block}{Deux fonctions différentes}
+    Les catégories de la tâche NER sont des sortes de \textbf{« lancers de filet » différents} :
+    codes, noms, alias, argot ou fiction orientent la détection de mentions.
+    Elles ne forment pas nécessairement une partition analytique satisfaisante des lieux.
+  \end{block}
+  \begin{block}{Une seconde tâche, plus réfléchie}
+    La recatégorisation organise ensuite les mentions selon une grille explicite :
+    \textbf{espaces génériques, ensembles géographiques, lieux célestes ou imaginaires}.
+    Détecter et interpréter ne sont donc pas la même opération.
+  \end{block}
+  \small
+  La seconde étape pallie les \textbf{recouvrements de catégories} au niveau des termes ;
+  elle ne démontre pas une amélioration de la précision ou du rappel de la NER.
+\end{frame}
+
+\begin{frame}{Pipeline partagé avec le notebook d'annotation}
+  \centering
+  \includegraphics[width=.98\linewidth,height=.80\textheight,keepaspectratio]{pipeline.pdf}\\
+  \scriptsize Source Mermaid : \texttt{pipeline.mmd}. Les échecs restent explicites.
+\end{frame}
+
+\begin{frame}{Le périmètre : un pilote de 5\,000 chansons}
+  \begin{columns}[T,onlytextwidth]
+    \column{.48\textwidth}
+      \begin{block}{Sélection et modèle}
+        \begin{itemize}
+          \item Paroles de \textbf{10 à 4\,000 mots}, non tronquées.
+          \item Échantillonnage déterministe : \textbf{graine 42}.
+          \item Mistral Small 3.1 24B, température 0.
+          \item Serveur vLLM local ; analyses TF-IDF et UMAP sur CPU.
+        \end{itemize}
+      \end{block}
+    \column{.49\textwidth}
+      \begin{block}{Dénominateurs à ne pas confondre}
+        \begin{tabular}{@{}lr@{}}
+          Chansons sélectionnées & \nPilote\\
+          Chansons au statut \texttt{ok} & \nOk\\
+          Échecs exclus & \nEchecs\\
+          Avec au moins un lieu & \nAvec\\
+          Sans lieu conservé & \nSans\\
+          Occurrences conservées & \nMentions\\
+          Formes brutes distinctes & \nFormes
+        \end{tabular}
+      \end{block}
+  \end{columns}
+  \smallskip\small
+  Échecs : \pctEchecs\,\% des 5\,000 chansons.
+  Couverture : \pctAvec\,\% des \nOk{} chansons réussies.
+  Une chanson en échec n'est \textbf{pas} une chanson sans lieu.
+\end{frame}
+
+\begin{frame}{La NER : sept filets de détection}
+  \begin{columns}[T,onlytextwidth]
+    \column{.50\textwidth}
+      \small\input{tab_ner}
+    \column{.47\textwidth}
+      \begin{block}{Ancrage et révision}
+        \small
+        Le modèle retourne la mention exacte, sa ligne et son rang.
+        Python reconstruit les offsets et vérifie
+        \texttt{lyrics[start:end] == mention}.
+      \end{block}
+      \small
+      Reprises limitées, puis révision sémantique par le modèle.
+      Les rejets sont conservés pour audit ; un échec persistant reste explicite.
+  \end{columns}
+  \medskip\small
+  Une étiquette par occurrence ne garantit pas une catégorie stable par terme :
+  forme du nom, fonction géographique et interprétation fictionnelle se croisent.
+\end{frame}
+
+\begin{frame}{Pourquoi recatégoriser ? Des recouvrements observables}
+  \begin{block}{Sur les formes brutes du pilote}
+    \nChevauchements{} mentions distinctes apparaissent sous plusieurs catégories NER,
+    soit \pctChevauchements\,\% des \nFormes{} formes brutes.
+    Ce sont des recouvrements \textbf{entre occurrences d'un terme},
+    pas des annotations multi-labels d'une même occurrence.
+  \end{block}
+  \begin{columns}[T,onlytextwidth]
+    \column{.49\textwidth}
+      \begin{block}{Exemple : « cité »}
+        18 occurrences dans 3 chansons :\\
+        16 \emph{lieux fictionnels}, 2 \emph{lieux réels}.\\
+        Nouvelle catégorie : \textbf{lieu générique}.
+      \end{block}
+    \column{.48\textwidth}
+      \begin{block}{Exemple : « 93 »}
+        80 occurrences :\\
+        49 \emph{codes}, 31 \emph{alias départementaux}.\\
+        Nouvelle catégorie : \textbf{France}.
+      \end{block}
+  \end{columns}
+  \small Les variantes brutes restent distinctes ; les alias ne sont pas fusionnés.
+  Une catégorie unique par forme simplifie aussi les cas polysémiques.
+\end{frame}
+
+\begin{frame}{Mentions conservées selon la période}
+  \centering
+  \includegraphics[width=.95\linewidth,height=.72\textheight,keepaspectratio]
+    {\runimage{lieux_rap_mentions_periodes}.png}\\
+  \small Les volumes bruts dépendent du nombre de chansons dans chaque période.
+  Ils ne mesurent pas, seuls, une évolution de l'importance des lieux.
+\end{frame}
+
+\begin{frame}{Couverture des chansons selon la période}
+  \begin{columns}[T,onlytextwidth]
+    \column{.58\textwidth}
+      \includegraphics[width=\linewidth,height=.63\textheight,keepaspectratio]
+        {\runimage{lieux_rap_couverture_periodes}.png}
+    \column{.40\textwidth}
+      \small
+      Les chansons sans mention conservée restent dans le dénominateur.
+      \medskip
+
+      L'absence de lieu annoté peut refléter le texte, mais aussi les limites de détection.
+      \medskip
+
+      \nSansPeriode{} chansons réussies sans période exploitable
+      (\nMentionsSansPeriode{} mentions) sont absentes des graphiques temporels,
+      mais incluses dans la carte et la recatégorisation.
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Comparer des taux, pas seulement des volumes}
+  \centering
+  \small\input{tab_periodes}
+  \medskip
+  \begin{block}{Lecture descriptive du pilote}
+    La couverture et les mentions moyennes par chanson sont plus faibles dans
+    les deux périodes récentes. Ce constat porte sur les annotations conservées
+    de cet échantillon, \textbf{sans test de tendance ni contrôle de composition}.
+  \end{block}
+  \small Les répétitions des refrains comptent comme des occurrences.
+  Les périodes ont des tailles différentes ; artistes, genres et longueurs peuvent intervenir.
+\end{frame}
+
+\begin{frame}{Les mentions brutes les plus fréquentes}
+  \centering
+  \small\input{tab_top}
+  \medskip
+  \small Classement par nombre d'occurrences, non par TF-IDF.
+  « Paris » et « Paname », comme « 93 » et « 9.3 », demeurent des formes distinctes.
+\end{frame}
+
+\begin{frame}{La grille analytique : 13 catégories}
+  \centering
+  \scriptsize\input{tab_categories}
+  \smallskip
+
+  \small Parts calculées sur les \nMentions{} occurrences, répétitions comprises ;
+  les \nFormes{} formes brutes sont classifiées une seule fois.
+\end{frame}
+
+\begin{frame}{Des frontières explicites plutôt qu'une géographie implicite}
+  \begin{itemize}
+    \item \textbf{France} : noms, codes et alias, y compris territoires ultramarins.
+    \item \textbf{Moyen-Orient} : notamment Turquie, Égypte, Iran et péninsule Arabique ;
+      séparé de l'Afrique et de l'Asie.
+    \item \textbf{Russie} : catégorie propre ; Europe et Asie l'excluent.
+    \item \textbf{Génériques} : cité, banlieue, rue, quartier… sans lieu précis nommé.
+    \item \textbf{Transnationaux / planétaires} : Terre, monde, Méditerranée, Atlantique…
+    \item \textbf{Célestes} : Lune, Mars… ; \textbf{imaginaires} : fiction, mythe et religion.
+    \item \textbf{Autres / indéterminés} : ambiguïté non résolue, mention non spatiale ou lieu inconnu.
+  \end{itemize}
+  \medskip\small
+  Ces frontières sont des \textbf{conventions d'analyse}, documentées dans la consigne.
+  La recatégorisation n'ajoute pas les termes absents de l'extraction NER.
+\end{frame}
+
+\begin{frame}{La carte : profils de cooccurrence, pas géographie}
+  \begin{enumerate}
+    \item Une chanson réussie est un document, y compris lorsqu'elle ne contient aucun lieu.
+    \item Matrice des comptes bruts par chanson et mention ; TF-IDF lissé, normalisation L2.
+    \item Parmi \nAdmissibles{} mentions présentes dans au moins deux chansons,
+      sélection des \textbf{200 plus fréquentes par occurrences}.
+    \item UMAP 2D sur les colonnes TF-IDF, \textbf{distance cosinus}, graine 42,
+      jusqu'à 15 voisins, \texttt{min\_dist = 0.15}, un thread.
+  \end{enumerate}
+  \begin{block}{Séparer placement et interprétation}
+    Le TF-IDF et UMAP déterminent les coordonnées. La recatégorisation détermine
+    \textbf{uniquement les couleurs et la légende} : elle ne déplace aucun terme.
+  \end{block}
+  \small Taille des étiquettes : TF-IDF moyen sur toutes les chansons réussies.
+  Ce n'est ni une carte géographique, ni un embedding linguistique du sens.
+\end{frame}
+
+\begin{frame}{UMAP : 200 mentions, couleurs de la nouvelle grille}
+  \centering
+  \includegraphics[width=.99\linewidth,height=.85\textheight,keepaspectratio]
+    {lieux_rap_carte_semantique_pilot_file_continue_v3_5000_10to4000w_top200_min2chansons.png}
+\end{frame}
+
+\begin{frame}{Lire la carte sans surinterpréter}
+  \begin{itemize}
+    \item Deux mentions proches partagent des profils de présence dans les chansons ;
+      cela ne prouve ni proximité géographique, ni synonymie.
+    \item Les couleurs permettent d'examiner si les familles analytiques se concentrent
+      ou se mélangent, sans imposer de groupes à UMAP.
+    \item Les 200 termes affichés ne sont pas tout le vocabulaire du pilote :
+      le seuil de deux chansons et le classement excluent les termes rares.
+    \item « cité » est admissible ; « banlieue » n'a qu'une occurrence conservée
+      et n'apparaît pas sur la carte malgré sa recatégorisation.
+    \item Les étiquettes sont aux coordonnées exactes, sans points ni déplacement ;
+      des chevauchements visuels restent possibles.
+  \end{itemize}
+  \medskip\small
+  La projection 2D est une approximation ; des groupes visuels ne sont pas des clusters validés.
+\end{frame}
+
+\begin{frame}{Coût mesuré et reproductibilité}
+  \begin{tabular}{@{}lrrl@{}}
+    \toprule
+    Étape & Éléments & Durée & Exécution\\
+    \midrule
+    NER, reprises et révision & \nPilote{} chansons & \minutesAnnotation{} min & vLLM local\\
+    Recatégorisation & \nFormes{} termes & \minutesCategorisation{} min & vLLM local\\
+    Projection UMAP seule & 200 termes & \secondesUmap{} s & CPU, un thread\\
+    \bottomrule
+  \end{tabular}
+  \medskip
+  \begin{itemize}
+    \item NER : 24 traitements concurrents, file de 96 chansons ; débit \debitAnnotation{} chansons/s.
+    \item Recatégorisation : lots de 20 termes, 4 requêtes concurrentes ;
+      débit \debitCategorisation{} termes/s.
+    \item Checkpoints reprenables, signature du corpus / de la consigne / du modèle,
+      justifications et anciens labels conservés.
+  \end{itemize}
+  \small Durées des rapports, sans démarrage du serveur ; temps UMAP sans rendu de la figure.
+  Les différences de débit ne comparent pas la difficulté intrinsèque des deux tâches.
+\end{frame}
+
+\begin{frame}{Limites et prochaine validation}
+  \begin{itemize}
+    \item \textbf{Pas de vérité terrain humaine} : précision, rappel et qualité de recatégorisation
+      ne sont pas mesurés.
+    \item \textbf{\nEchecs{} échecs} : les analyses ne représentent que les chansons réussies ;
+      les exclusions peuvent être sélectives.
+    \item \textbf{Biais du filet initial} : les lieux génériques sont souvent exclus sans lieu précis.
+      La seconde passe ne récupère pas ce qui n'a pas été détecté.
+    \item \textbf{Une catégorie par forme} : les contextes multiples et la polysémie peuvent être aplatis.
+    \item \textbf{Fréquences} : refrains, variantes graphiques et taille des chansons influencent les comptes.
+  \end{itemize}
+  \begin{block}{Suite méthodologique}
+    Auditer un échantillon stratifié par catégorie, les cas indéterminés, les recouvrements NER
+    et les échecs ; distinguer ensuite qualité de détection et qualité de structuration.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Synthèse : un processus en deux temps}
+  \begin{block}{Détection}
+    Plusieurs filets NER pour repérer les occurrences, ancrées dans les paroles et auditables.
+  \end{block}
+  \begin{block}{Structuration}
+    Une grille analytique réfléchie, appliquée séparément aux mentions brutes :
+    elle stabilise la lecture et la couleur de la carte sans réécrire les annotations.
+  \end{block}
+  \small
+  \textbf{Principe transférable :} ne pas demander à une même taxonomie de maximiser la détection
+  et de fournir, immédiatement, la meilleure organisation interprétative.
+  \medskip
+
+  Sources : notebooks \texttt{annotation\_lieux\_rap\_mistral} et
+  \texttt{carte\_semantique\_lieux\_rap\_mistral} ; résultats et rapports du seul pilote
+  \texttt{pilot\_file\_continue\_v3\_5000\_10to4000w}.\\
+  Le suffixe \texttt{full} de la recatégorisation signifie \emph{tous les termes du pilote},
+  jamais le corpus complet de chansons.
+\end{frame}
+
+\end{document}

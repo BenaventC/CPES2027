@@ -1,0 +1,25 @@
+flowchart TB
+    A["Pilote : 5 000 chansons<br/>10 à 4 000 mots · graine 42"]
+    B["NER Mistral 24B<br/>7 catégories : filets de détection"]
+    C["Ancrage exact des spans<br/>Reprises limitées et révision sémantique"]
+    D["4 534 chansons au statut ok<br/>8 837 occurrences conservées"]
+    X["466 échecs explicites<br/>Exclus des analyses"]
+    E["Statistiques descriptives<br/>Fréquences et périodes"]
+    F["3 031 mentions brutes distinctes<br/>Sans fusion des variantes"]
+    G["Recatégorisation Mistral 24B<br/>13 catégories analytiques"]
+    H["Profils TF-IDF par chanson<br/>Sélection des 200 plus fréquentes"]
+    I["UMAP cosinus sur CPU<br/>Étiquettes aux coordonnées exactes"]
+    J["Couleurs et légende<br/>Nouvelle catégorisation"]
+    A --> B --> C --> D
+    C -.-> X
+    D --> E
+    D --> F --> G
+    F --> H --> I
+    G --> J
+    I --> J
+    classDef detection fill:#FFF2E7,stroke:#A65B00,color:#222222
+    classDef analyse fill:#FCECEF,stroke:#DC143C,color:#222222
+    classDef exclusion fill:#F2F2F2,stroke:#777777,color:#222222
+    class A,B,C,D detection
+    class E,F,G,H,I,J analyse
+    class X exclusion
