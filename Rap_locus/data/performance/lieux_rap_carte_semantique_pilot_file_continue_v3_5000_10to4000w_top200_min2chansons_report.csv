@@ -1,2 +1,0 @@
-timestamp,step,run_label,requested_n,items_processed,items_failed,batch_size,concurrency,max_tokens,model,elapsed_seconds,items_per_second
-2026-12-12T18:43:51.389307+00:00,carte_semantique_lieux_rap_umap,pilot_file_continue_v3_5000_10to4000w_top200_min2chansons,200,200,0,,1,,Mistral-Small-3.1-24B-Instruct-2503,5.27,37.944639
