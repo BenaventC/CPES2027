@@ -53,7 +53,7 @@ def main():
             flags + ["--no-pdf-header-footer", f"--print-to-pdf={base / 'pipeline.pdf'}", fichier.as_uri()],
             check=True, capture_output=True, timeout=120,
         )
-        image = base.parent / "images/pipeline_lieux_rap_pilot5000.png"
+        image = base.parent / "images/pipeline_lieux_rap_full_84145.png"
         subprocess.run(
             flags + [f"--window-size={largeur},{hauteur}", "--hide-scrollbars",
                      f"--screenshot={image}", fichier.as_uri()],

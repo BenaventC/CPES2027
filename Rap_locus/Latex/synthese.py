@@ -7,7 +7,7 @@ import pandas as pd
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
-RUN = "pilot_file_continue_v3_5000_10to4000w"
+RUN = "full_file_continue_v3_84145_10to4000w"
 
 
 def nombre(valeur):
@@ -43,8 +43,8 @@ def main():
 
     results = ROOT / "data/results"
     annotations = json.loads((results / f"lieux_rap_{RUN}.json").read_text(encoding="utf-8"))
-    if len(annotations) != 5000:
-        raise ValueError("La présentation exige exactement le pilote de 5 000 chansons.")
+    if len(annotations) != 84145:
+        raise ValueError("La présentation exige le corpus complet de 84 145 chansons sélectionnées.")
     ok = [a for a in annotations if a["statut"] == "ok"]
     entites = [e for a in ok for e in a["entities"]]
     comptes = Counter(e["mention"] for e in entites)
@@ -52,7 +52,7 @@ def main():
         results / f"lieux_rap_categorisation_{RUN}_full.csv", keep_default_na=False,
     )
     if classifications["mention"].duplicated().any() or set(classifications["mention"]) != set(comptes):
-        raise ValueError("La recatégorisation ne couvre pas exactement les formes du pilote.")
+        raise ValueError("La recatégorisation ne couvre pas exactement les formes du corpus.")
     if not classifications["categorie"].isin(CATEGORIES).all():
         raise ValueError("Catégorie analytique inconnue.")
     if any(int(r.occurrences) != comptes[r.mention] for r in classifications.itertuples()):
@@ -75,8 +75,8 @@ def main():
     annotation_perf = pd.read_csv(perf / f"lieux_rap_{RUN}_report.csv").iloc[0]
     categorisation_perf = pd.read_csv(perf / f"lieux_rap_categorisation_{RUN}_full_report.csv").iloc[0]
     umap_perf = pd.read_csv(perf / f"lieux_rap_carte_semantique_{RUN}_top200_min2chansons_report.csv").iloc[0]
-    if int(annotation_perf["requested_n"]) != 5000:
-        raise ValueError("Rapport d'annotation incompatible avec le pilote.")
+    if int(annotation_perf["requested_n"]) != len(annotations):
+        raise ValueError("Rapport d'annotation incompatible avec le corpus.")
     avec = sum(bool(a["entities"]) for a in ok)
     macros = {
         "nPilote": nombre(len(annotations)), "nOk": nombre(len(ok)),
@@ -92,6 +92,7 @@ def main():
         "nMentionsSansPeriode": nombre(len(entites) - periodes["mentions_de_lieux"].sum()),
         "minutesAnnotation": decimal(annotation_perf["elapsed_seconds"] / 60),
         "minutesCategorisation": decimal(categorisation_perf["elapsed_seconds"] / 60),
+        "nRepriseCategorisation": nombre(categorisation_perf["items_processed"]),
         "secondesUmap": decimal(umap_perf["elapsed_seconds"]),
         "debitAnnotation": decimal(annotation_perf["items_per_second"], 2),
         "debitCategorisation": decimal(categorisation_perf["items_per_second"], 2),
@@ -142,7 +143,7 @@ def main():
         f"lieux_rap_carte_semantique_{RUN}_top200_min2chansons.png",
     ]:
         if not (ROOT / "images" / image).is_file():
-            raise FileNotFoundError(f"Figure du pilote absente : {image}")
+            raise FileNotFoundError(f"Figure du corpus complet absente : {image}")
     print(f"Synthèse vérifiée : {len(ok)} chansons ok, {len(entites)} mentions, {len(comptes)} formes.")
 
 

@@ -1,0 +1,2 @@
+timestamp,step,run_label,requested_n,items_processed,items_failed,batch_size,concurrency,max_tokens,model,elapsed_seconds,items_per_second
+2026-12-13T14:26:26.920206+00:00,categorisation_lieux_rap,full_file_continue_v3_84145_10to4000w_full,22459,14939,0,20,4,4096,mistralai/Mistral-Small-3.1-24B-Instruct-2503,2278.889,6.555388128637656

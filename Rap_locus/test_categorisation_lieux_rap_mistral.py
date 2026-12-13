@@ -1,6 +1,8 @@
 import unittest
+import json
+from unittest.mock import patch
 
-from categorisation_lieux_rap_mistral import collecter_termes, valider_reponse
+from categorisation_lieux_rap_mistral import classifier_lot, collecter_termes, valider_reponse
 
 
 class CategorisationTests(unittest.TestCase):
@@ -35,6 +37,37 @@ class CategorisationTests(unittest.TestCase):
         ]:
             with self.subTest(lignes=lignes), self.assertRaises(ValueError):
                 valider_reponse({"classifications": lignes}, [1])
+
+    @patch("categorisation_lieux_rap_mistral.requests.post")
+    def test_truncated_batch_is_split_and_single_failure_is_recorded(self, post):
+        def repondre(*args, **kwargs):
+            lot = json.loads(kwargs["json"]["messages"][1]["content"])
+            reponse = unittest.mock.Mock()
+            if len(lot) > 1 or lot[0]["id"] == 2:
+                choix = {"finish_reason": "length"}
+            else:
+                choix = {"finish_reason": "stop", "message": {"content": json.dumps({
+                    "classifications": [{"id": lot[0]["id"], "categorie": "FRANCE", "justification": "Lieu."}]
+                })}}
+            reponse.json.return_value = {"choices": [choix]}
+            return reponse
+
+        post.side_effect = repondre
+        resultat = classifier_lot(
+            [{"id": 1, "mention": "Paris"}, {"id": 2, "mention": "Autre"}],
+            "consigne", "http://localhost", {}, "modele",
+        )
+        self.assertEqual([ligne["id"] for ligne in resultat], [1, 2])
+        self.assertEqual(resultat[0]["categorie"], "FRANCE")
+        self.assertEqual(resultat[1]["categorie"], "ECHEC_TECHNIQUE")
+        self.assertEqual(resultat[1]["erreur"], "length")
+        self.assertEqual(post.call_count, 3)
+
+    @patch("categorisation_lieux_rap_mistral.requests.post")
+    def test_other_finish_reasons_are_not_silently_skipped(self, post):
+        post.return_value.json.return_value = {"choices": [{"finish_reason": "content_filter"}]}
+        with self.assertRaisesRegex(ValueError, "content_filter"):
+            classifier_lot([{"id": 1, "mention": "Paris"}], "consigne", "http://localhost", {}, "modele")
 
 
 if __name__ == "__main__":

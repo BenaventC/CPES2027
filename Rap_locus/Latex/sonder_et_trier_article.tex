@@ -1,0 +1,548 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Liberation Serif}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\geometry{margin=2.7cm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{pdflscape}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\graphicspath{{./}{../images/}}
+\input{chiffres}
+
+\title{Sonder et trier : l'art de la pêche\\
+\large Principes d'une méthode exploratoire et application aux lieux du rap français}
+\author{%
+  Elia Vuaroqueaux\thanks{CPES DAC — Lycée Louis-le-Grand / PSL.
+    \href{mailto:elia.vuaroqueaux@psl.eu}{elia.vuaroqueaux@psl.eu}}
+  \and Mariette Kuzaba-Matumona\thanks{CPES DAC — Lycée Louis-le-Grand / PSL.
+    \href{mailto:mariette.kuzabamatumona@psl.eu}{mariette.kuzabamatumona@psl.eu}}
+  \and Christophe Benavent\thanks{Université Paris Dauphine–PSL.
+    \href{mailto:christophe.benavent@dauphine.psl.eu}{christophe.benavent@dauphine.psl.eu}}}
+\date{Décembre 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+La production de connaissances à partir de corpus ne se réduit ni à la collecte
+ni à l'application d'un modèle. Elle associe des opérations de prélèvement,
+de sélection et de classement qui rendent certains phénomènes visibles tout en
+en laissant d'autres hors de portée. Cet article propose de distinguer deux
+fonctions complémentaires : \emph{sonder}, c'est-à-dire organiser la rencontre
+avec des indices dans un corpus, et \emph{trier}, c'est-à-dire examiner,
+conserver et ordonner ces indices selon des critères explicites. Leur séparation
+fonctionnelle ne signifie ni indépendance ni succession définitive : chaque
+opération informe l'autre. La détection des lieux dans un corpus de
+84\,145 chansons de rap français illustre une dissociation entre catégories de
+repérage et catégories analytiques. Les résultats automatiques, non encore
+validés par une annotation humaine, servent à exposer la méthode, non à
+établir des conclusions définitives sur le rap. La proposition centrale est
+une discipline de l'explicitation des prises, des exclusions et des révisions,
+plutôt qu'une garantie de neutralité ou de qualité statistique.
+\end{abstract}
+
+\noindent\textbf{Mots-clés :} exploration des données, classification,
+épistémologie, extraction d'information, rap français.
+
+\section{Introduction : du filet aux caisses}
+
+« Lancer des filets, pêcher le poisson, puis le trier et le mettre en caisse » :
+l'image rappelle que l'abondance de ce qui remonte ne suffit pas à produire
+une connaissance. Un filet rend certaines prises possibles ; sa maille et
+son emplacement en laissent échapper d'autres. Le tri donne ensuite une forme
+aux prises, mais ses catégories ne sont ni les seules possibles ni
+nécessairement celles qui ont guidé la pêche.
+
+Nous appelons \emph{sonder} l'ensemble des choix et opérations qui rendent
+des indices accessibles : délimitation d'un corpus, échantillonnage,
+formulation d'une recherche, instrumentation et exploration. Nous appelons
+\emph{trier} les opérations qui apprécient ces indices et les organisent :
+contrôles, exclusions, regroupements et constitution de catégories. Dans
+une chaîne réelle, la frontière est poreuse : choisir un filet est déjà
+sélectionner, et examiner les prises peut conduire à changer de filet.
+Le cadre proposé rend cette articulation visible ; il ne prétend pas
+constituer un nouveau paradigme ni une recette universelle.
+
+L'exploration des données, dans la perspective de Tukey, fait place aux
+questions nouvelles que suggèrent les observations, sans réduire l'analyse
+à un test prédéfini~\cite{tukey1962}. La préparation des données a également
+une dimension structurante : une organisation explicite des observations et
+des variables facilite la transformation et l'analyse~\cite{wickham2014}.
+Mais une table bien formée ne suffit pas à décider de ce qu'il convient
+de compter. Notre apport est de distinguer, au sein de ce travail, la fonction
+des catégories qui servent à repérer et celle des catégories qui servent
+à interpréter.
+
+\section{Un principe méthodologique en deux fonctions}
+
+\subsection{Sonder : construire une prise sur le corpus}
+
+Un sondage n'est pas nécessairement un sondage statistique représentatif.
+Ici, le terme désigne plus largement une opération de recherche orientée
+par une question. Sa portée dépend notamment de la population source, des
+conditions d'accès, du choix des documents, du dispositif et des formes que
+celui-ci est capable de repérer. Ces choix déterminent ce qui \emph{peut}
+être observé ; ils ne permettent pas, à eux seuls, de savoir ce qui a été
+manqué.
+
+Plusieurs filets peuvent être employés simultanément pour un même objet.
+Dans un corpus de textes, une mention peut être cherchée par son nom,
+son alias ou une forme codée. Ces entrées favorisent une couverture
+diverse, mais elles ne sont pas forcément exclusives : un même terme peut
+correspondre à plusieurs logiques de repérage selon son contexte. Les
+conserver distinctes rend le dispositif auditable ; les confondre avec
+les catégories finales risquerait de faire passer les propriétés de
+l'instrument pour celles de l'objet.
+
+\subsection{Trier : contrôler, exclure et organiser}
+
+Le tri comprend au moins deux décisions distinctes. La première porte
+sur l'admissibilité des prises : une occurrence est-elle effectivement
+présente dans le texte ? Répond-elle à la consigne ? La seconde porte sur
+leur organisation : quelles distinctions sont utiles à la question
+de recherche ? Contrôler un ancrage textuel ne prouve pas qu'une
+interprétation est correcte, et produire des catégories cohérentes ne
+prouve pas que le prélèvement initial est complet.
+
+Les refus, cas incertains et échecs méritent donc d'être conservés ou
+au minimum dénombrés avec leur motif. Les règles de tri et leurs
+versions doivent accompagner les résultats, comme le recommande plus
+largement la démarche de documentation des jeux de données de
+Gebru et ses collègues~\cite{gebru2021}. Une catégorie résiduelle
+« indéterminé » signale une limite de décision ; elle n'est pas une
+solution automatique à toutes les ambiguïtés.
+
+\subsection{Itérer sans confondre exploration et confirmation}
+
+Les premières prises peuvent révéler une catégorie manquante, une
+consigne ambiguë ou une défaillance de l'instrument ; on peut alors
+modifier le filet ou la grille. Mais une hypothèse née de cet aller-retour
+ne devient pas confirmée parce qu'elle décrit bien les mêmes données.
+Pour soutenir une conclusion confirmatoire, il faut expliciter la
+procédure choisie puis l'éprouver sur des données indépendantes ou selon
+un protocole d'évaluation approprié. Les versions successives et le
+statut exploratoire des résultats doivent rester visibles.
+
+\section{Portée épistémique}
+
+\subsection{Intervenir ne signifie pas nécessairement perturber}
+
+La métaphore du sondage rappelle que l'observation dépend d'instruments
+et de pratiques. La réflexion de Hacking sur la représentation et
+l'intervention invite à prendre au sérieux le travail matériel et
+expérimental de production des phénomènes~\cite{hacking1983}. Dans un
+corpus de paroles déjà constitué, le dispositif de recherche transforme
+avant tout ce qui devient observable et analysable ; cela ne signifie
+pas qu'il modifie physiquement les chansons. Il serait abusif de déduire
+une perturbation quantique de toute opération de mesure en sciences sociales.
+
+Le corpus, l'unité d'observation et la consigne ne sont pas des fenêtres
+transparentes sur un objet préexistant. Ils sont des médiations discutables.
+Documenter ces médiations ne supprime pas leurs effets, mais permet à
+d'autres chercheurs de comprendre ce que recouvre une mesure et de la
+contester ou de la refaire.
+
+\subsection{Classer, c'est rendre certaines distinctions opératoires}
+
+Les classifications organisent l'information tout en privilégiant des
+points de vue ; leurs frontières et leurs conséquences ne sont pas
+simplement techniques~\cite{bowker1999}. Une catégorie analytique est
+ainsi une convention argumentée, non une propriété révélée une fois
+pour toutes. Son adéquation dépend du concept étudié, du contexte et de
+l'usage des résultats. La validité de mesure suppose d'examiner le lien
+entre concept, indicateurs et observations, plutôt que de présumer que
+la disponibilité d'une étiquette garantit sa pertinence~\cite{adcock2001}.
+
+Il ne s'ensuit pas que toute classification se vaut, ni que la rigueur
+des exclusions suffit à produire une bonne connaissance. La qualité
+dépend aussi de la couverture, des erreurs, de la pertinence des
+catégories et de la possibilité de confronter les résultats à d'autres
+observations. L'objectivité recherchée est ici une exigence de
+contrôle et de discussion des opérations, non l'affirmation d'un
+point de vue sans perspective.
+
+\section{Cas d'application : les lieux du rap français}
+
+\subsection{Question, corpus et unités}
+
+Nous illustrons le cadre par une étude consacrée aux mentions de lieux
+dans des paroles de rap français. La question est de décrire les lieux
+évoqués et d'explorer leurs profils de présence dans les chansons.
+Le corpus du projet est dérivé de LRFAF, constitué par Benoît de
+Courson~\cite{decourson2024}.
+Le traitement complet porte sur \nPilote{} chansons sélectionnées
+pour leur longueur comprise entre 10 et 4\,000 mots. Ce périmètre ne
+représente pas nécessairement l'ensemble du rap français. Parmi elles, \nOk{} ont un statut de
+traitement réussi et \nEchecs{} sont en échec, soit \pctEchecs\,\%
+des chansons sélectionnées.
+
+Les unités doivent être distinguées : la \emph{chanson} est le
+document ; une \emph{occurrence} est une mention repérée à un endroit
+du texte ; une \emph{forme brute} est la chaîne de caractères de la
+mention. Une même forme peut apparaître plusieurs fois dans une chanson,
+notamment dans un refrain. Les variantes telles que « Paris » et
+« Paname » ne sont pas fusionnées. Les fréquences d'occurrences ne
+sont donc ni des nombres de lieux distincts ni des nombres de chansons.
+
+\subsection{Sonder : sept filets pour repérer les mentions}
+
+La reconnaissance d'entités nommées vise à identifier et classifier
+des mentions dans des textes ; ses résultats dépendent notamment du
+domaine, des types d'entités et du protocole d'évaluation~\cite{nadeau2007}.
+Ici, un modèle Mistral Small 3.1 24B servi localement avec vLLM
+cherche sept types de mentions : codes, noms et alias de départements ;
+lieux réels et leur argot ; lieux fictionnels et leurs alias.
+Ces types sont des \emph{filets de détection}, pas une partition
+géographique finale.
+
+Le modèle fournit notamment le texte de la mention, sa ligne et son
+rang ; le programme reconstruit les positions et vérifie que la
+sous-chaîne correspond aux paroles. Une révision sémantique
+automatique suit l'extraction, avec des reprises limitées. Les rejets
+et les échecs sont distingués des chansons réussies sans lieu retenu.
+Cette vérification d'ancrage écarte certaines sorties non conformes ;
+elle n'établit ni la justesse sémantique de toutes les prises ni le
+nombre de lieux omis. Les modèles de langue imposent en outre d'examiner
+les limites de leurs données et de leurs productions plutôt que
+d'assimiler aisance linguistique et compréhension fiable~\cite{bender2021}.
+
+\subsection{Trier : d'une logique de repérage à une grille d'analyse}
+
+Dans les \nOk{} chansons réussies, \nAvec{} ont au moins une mention
+conservée et \nSans{} n'en ont aucune. Cela représente \nMentions{}
+occurrences et \nFormes{} formes brutes distinctes ; la couverture
+observée est de \pctAvec\,\% des chansons réussies, non de l'ensemble
+du corpus. L'absence de mention conservée ne démontre pas l'absence
+de lieu dans les paroles.
+
+La grille de détection mélange plusieurs principes : forme du nom,
+échelle administrative et caractère fictionnel. Parmi les \nFormes{}
+formes, \nChevauchements{} apparaissent avec plusieurs étiquettes
+de détection entre leurs occurrences, soit \pctChevauchements\,\%.
+Il ne s'agit pas de plusieurs étiquettes attribuées à une même
+occurrence. Par exemple, « 93 » apparaît 1\,208 fois : 701 fois comme code
+et 507 comme alias départemental. La forme « cité » apparaît 111 fois
+dans 55 chansons : 19 occurrences sont étiquetées lieu fictionnel,
+59 argot de lieu réel et 33 lieu réel.
+
+Une seconde passe automatique classe chaque forme brute dans une
+seule des 13 catégories analytiques documentées : lieux génériques,
+France, Amériques, Afrique, Moyen-Orient, Asie, Europe, Russie,
+Océanie, espaces transnationaux ou planétaires, lieux célestes,
+lieux imaginaires et autres ou indéterminés. Les anciennes étiquettes
+et une justification sont conservées. Selon cette grille, « 93 »
+est classé en France et « cité » parmi les lieux génériques. La grille
+est un choix d'analyse : par exemple, elle distingue la Russie et
+place l'Égypte au Moyen-Orient. Ces frontières ne sont pas des
+vérités géographiques universelles.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[height=.65\textheight,keepaspectratio]{pipeline.pdf}
+  \caption{Du repérage à la structuration dans le corpus complet. La branche
+  des échecs reste distincte des observations réussies ; la grille
+  analytique colore la carte sans en déterminer les coordonnées.}
+  \label{fig:pipeline}
+\end{figure}
+
+La recatégorisation facilite une lecture commune des prises, mais ne
+retrouve pas les mentions omises à l'étape initiale. En particulier,
+des lieux génériques peuvent ne pas être détectés si aucun lieu précis
+n'est nommé. Attribuer une seule catégorie par forme peut aussi
+aplatir des usages polysémiques malgré l'examen de contextes. Ces
+deux limites portent respectivement sur le sondage et sur le tri ;
+aucune n'est corrigée par le simple changement de grille.
+
+\subsection{Explorer les cooccurrences sans les réifier}
+
+Pour explorer les relations entre mentions, les chansons réussies,
+y compris celles sans lieu conservé, constituent les documents
+d'une matrice de comptes. Les profils par mention sont pondérés par
+TF-IDF. Parmi les \nAdmissibles{} formes présentes dans au moins deux
+chansons, les 200 plus fréquentes en occurrences sont projetées en
+deux dimensions par UMAP, avec une distance cosinus et une graine
+fixée. La seconde grille fournit seulement les couleurs et la légende :
+elle ne modifie pas les coordonnées. Le schéma de la figure~\ref{fig:pipeline}
+résume cette séparation.
+
+Une proximité dans cette projection suggère une similarité de profils
+de présence dans les chansons ; elle ne prouve ni synonymie, ni
+proximité géographique, ni existence d'un groupe stable. La sélection
+des formes fréquentes et la réduction en deux dimensions produisent
+elles aussi des pertes. Une carte exploratoire appelle des vérifications
+complémentaires, non une lecture causale immédiate.
+
+\section{Résultats exploratoires du corpus complet}
+
+\subsection{Quelles mentions apparaissent le plus souvent ?}
+
+Le tableau~\ref{tab:top-lieux} présente les dix formes brutes les plus
+fréquentes parmi les occurrences conservées. « Paris » apparaît
+8\,081 fois dans 5\,381 chansons ; « Paname », traité séparément, apparaît
+3\,954 fois dans 2\,734 chansons. « Marseille » est relevé 2\,588 fois dans
+1\,666 chansons. Les codes « 93 » et « 9.3 » sont également comptés
+séparément. Ces chiffres ne mesurent pas la prévalence totale des
+lieux correspondants : les variantes ne sont pas regroupées et la
+détection n'a pas encore été évaluée par des humains.
+
+Ce premier classement fait ressortir à la fois des noms de villes,
+des territoires plus larges et des codes départementaux : la « prise »
+n'est donc pas homogène du point de vue de l'échelle spatiale.
+La présence simultanée de « Paris » et de « Paname » montre aussi
+qu'un même référent peut être saisi par plusieurs expressions.
+Additionner leurs nombres de chansons surestimerait le nombre de
+chansons distinctes évoquant Paris si certaines utilisent les deux.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Dix formes brutes les plus fréquentes dans les \nOk{} chansons
+  réussies. Les occurrences incluent les répétitions.}
+  \label{tab:top-lieux}
+  \input{tab_top}
+\end{table}
+
+La figure~\ref{fig:nuage} propose une autre vue des 30 lieux les plus
+fréquents. Contrairement au tableau, elle utilise le nom canonique
+fourni lors de l'annotation lorsqu'il existe, et la mention brute
+sinon. Ce regroupement automatique peut réunir plusieurs formes et
+comporte ses propres erreurs possibles ; les tailles du nuage ne sont
+donc pas directement comparables aux comptes de formes brutes.
+On y observe notamment Paris, Seine-Saint-Denis, France et Marseille,
+mais aussi des noms plus lointains ou imaginaires. La taille indique
+une fréquence relative dans les mentions conservées, non l'importance
+symbolique ou la représentativité de ces lieux dans l'ensemble du rap.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{lieux_rap_nuage_ensemble_full_file_continue_v3_84145_10to4000w.png}
+  \caption{Trente lieux les plus fréquents selon le nom canonique
+  automatique lorsqu'il est disponible, sinon la mention brute.
+  Corpus de \nPilote{} chansons, dont \nOk{} réussies.}
+  \label{fig:nuage}
+\end{figure}
+
+\subsection{Répartition selon la grille analytique}
+
+Le tableau~\ref{tab:categories-lieux} répartit les \nMentions{}
+occurrences selon la catégorie attribuée à chaque forme brute.
+La catégorie « France » rassemble 74\,976 occurrences, soit 50,9\,\% ;
+les Amériques en représentent 10,8\,\%, les lieux imaginaires 6,7\,\%
+et l'Afrique 6,5\,\%. Les lieux génériques en représentent 3,9\,\%.
+Ces parts dépendent à la fois du filet initial et des frontières
+conventionnelles de la grille : elles ne constituent pas une mesure
+indépendante de la place réelle de chaque région ou de chaque type
+de lieu dans les paroles.
+
+Dans cette grille, la moitié environ des occurrences conservées est
+attribuée à la France, sans que cela signifie que la moitié des
+chansons parlent de la France : plusieurs mentions peuvent apparaître
+dans une même chanson. La présence d'espaces imaginaires et de lieux
+génériques rappelle que les références spatiales ne se limitent pas
+à des localités nommées. Enfin, 7\,215 occurrences, soit 4,9\,\%, sont
+classées « autres ou indéterminés » ; elles ne doivent pas être
+automatiquement considérées comme des erreurs, mais constituent
+un ensemble utile à examiner.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Répartition des formes brutes et des occurrences par
+  catégorie analytique automatique. Les parts ont pour dénominateur
+  les \nMentions{} occurrences conservées.}
+  \label{tab:categories-lieux}
+  \input{tab_categories}
+\end{table}
+
+\subsection{Périodes : les volumes et leurs dénominateurs}
+
+La figure~\ref{fig:periodes} distingue les chansons réussies avec
+et sans mention conservée. Le tableau~\ref{tab:periodes} rapporte
+la proportion avec au moins une mention et le nombre moyen
+d'occurrences par chanson, plutôt que de comparer seulement les
+volumes. Pour 2005–2014, 71,4\,\% des 11\,057 chansons réussies ont
+au moins une mention et la moyenne est de 2,51 occurrences ; pour
+2020 et après, les valeurs sont respectivement de 58,0\,\% et 1,62
+parmi 30\,042 chansons. Les chansons sans mention conservée sont
+incluses dans les dénominateurs.
+
+Ces écarts décrivent ce corpus : les périodes diffèrent en taille
+et peuvent aussi différer par leur composition en artistes, en styles
+ou en longueur de textes. Ils ne démontrent donc pas une tendance
+temporelle générale. Les \nSansPeriode{} chansons réussies sans
+période exploitable, représentant \nMentionsSansPeriode{}
+occurrences, sont exclues de ces comparaisons mais restent dans les
+résultats globaux et dans la carte.
+
+L'écart observé de couverture entre 2005–2014 et 2020 et après est
+de 13,5 points de pourcentage. Il coexiste avec une baisse de la
+moyenne observée des occurrences par chanson ; ces deux indicateurs
+répondent toutefois à des questions différentes, présence d'au moins
+une mention pour l'un et volume de mentions pour l'autre. Leur
+comparaison suggère une piste d'enquête sur les conditions de production
+ou de détection des références spatiales, mais ne permet pas de choisir
+entre ces explications.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{lieux_rap_couverture_periodes_full_file_continue_v3_84145_10to4000w.png}
+  \caption{Chansons réussies avec ou sans mention conservée, par
+  période : 67\,965 chansons datées sur \nOk{} réussies. Les hauteurs
+  reflètent aussi les effectifs inégaux des périodes.}
+  \label{fig:periodes}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Couverture et nombre moyen de mentions par chanson
+  réussie, selon la période.}
+  \label{tab:periodes}
+  \input{tab_periodes}
+\end{table}
+
+\subsection{Carte des similarités de profils}
+
+La figure~\ref{fig:carte} présente la projection des 200 formes
+sélectionnées parmi \nAdmissibles{} formes admissibles. Les voisinages
+visuels dans la projection ne sont pas des groupes établis : ils invitent
+à examiner les chansons et les profils d'origine, sans conclure à une
+identité de sens ou à un lien géographique.
+
+Le voisinage de formes associées à des territoires proches peut
+susciter une hypothèse sur des répertoires partagés entre chansons.
+À l'inverse, la proximité apparente de mots issus de catégories
+différentes rappelle que la carte est construite sur leur distribution
+dans les textes, et non sur leurs catégories géographiques. Il faudrait
+revenir aux cooccurrences et aux contextes pour décider ce que ces
+rapprochements signifient.
+
+La taille des mots représente le TF-IDF moyen sur les chansons
+réussies, et non le seul nombre brut d'occurrences. Les couleurs
+indiquent les catégories analytiques appliquées après le calcul des
+coordonnées. Les axes UMAP n'ont pas d'interprétation géographique
+directe ; des étiquettes se chevauchent et les distances dans le plan
+ne restituent qu'imparfaitement les relations initiales. Les formes
+présentes dans une seule chanson et celles hors des 200 retenues ne
+figurent pas sur la carte.
+
+\subsection{Une piste de lecture : l'ici et l'ailleurs}
+
+La diversité des prises invite à explorer une tension entre un
+\emph{ici} d'ancrage et deux figures de l'\emph{ailleurs} : celle
+des origines et celle de l'imaginaire. Des quartiers, des villes
+ou des codes départementaux peuvent contribuer à construire un espace
+de proximité ; d'autres lieux peuvent évoquer une origine familiale,
+personnelle ou culturelle, tandis que des espaces fictifs ou mythiques
+ouvrent un ailleurs imaginé. Dans le corpus, les occurrences attribuées
+à la France représentent 50,9\,\% des prises conservées et celles
+classées comme imaginaires 6,7\,\%. Ces parts montrent la diversité
+des catégories repérées, mais ne mesurent pas la place de l'ici ni
+celle des ailleurs d'origine et d'imaginaire dans les paroles.
+
+L'ici dépend du point de vue construit dans chaque texte ; un lieu
+géographiquement éloigné ne renvoie pas nécessairement à une origine.
+Réciproquement, une origine peut être située en France. Un lieu
+imaginaire peut fonctionner comme refuge, référence culturelle ou
+métaphore ; ces rôles ne se déduisent pas automatiquement de son nom.
+Les catégories géographiques ne permettent donc pas, à elles seules,
+de trancher ces fonctions. Les axes et voisinages de la carte ne
+constituent pas non plus un axe mesuré de proximité ou d'éloignement :
+cette tension est une hypothèse de lecture, non un résultat démontré
+par UMAP.
+
+Pour l'éprouver, il faudrait annoter un échantillon de passages dans
+leur contexte : ancrage de proximité, référence explicite ou suggérée
+à une origine, recours à l'imaginaire et rôle attribué au lieu.
+Une même mention pourrait jouer plusieurs rôles ; les cas ambigus
+devraient rester ouverts et l'origine ne devrait pas être déduite
+de la seule identité de l'artiste. On pourrait ensuite confronter
+ces lectures aux cooccurrences et aux catégories, sans remplacer
+l'analyse des paroles par la seule position des mots sur la carte.
+
+\clearpage
+\begin{landscape}
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\linewidth,height=.90\textheight,keepaspectratio]{lieux_rap_carte_semantique_full_file_continue_v3_84145_10to4000w_top200_min2chansons.png}
+  \caption{Carte exploratoire des similarités de profils de présence
+  des mentions dans les chansons : TF-IDF et projection UMAP à distance
+  cosinus. Les 200 formes affichées sont sélectionnées par fréquence
+  parmi celles présentes dans au moins deux chansons ; les couleurs
+  proviennent de la grille analytique. Corpus de \nOk{} chansons réussies.}
+  \label{fig:carte}
+\end{figure}
+\clearpage
+\end{landscape}
+
+\section{Discussion : comment éprouver les deux fonctions ?}
+
+La distinction proposée fournit un programme de validation, pas une
+évaluation déjà accomplie. Aucun jeu de référence humain n'est
+disponible ici pour mesurer la précision, le rappel ou la qualité de
+recatégorisation. Les \nEchecs{} échecs peuvent en outre être liés à
+des propriétés particulières des textes ; leur exclusion peut donc
+biaiser les résultats.
+
+Une évaluation à venir pourrait combiner :
+\begin{enumerate}
+  \item une annotation humaine de chansons entières, échantillonnées y
+    compris parmi celles sans mention conservée, afin d'identifier les
+    omissions et d'estimer séparément précision et rappel des occurrences ;
+  \item un audit des prises retenues et rejetées, stratifié notamment
+    par filet, fréquence et ambiguïté, avec examen des désaccords ;
+  \item une évaluation indépendante de la grille analytique, comprenant
+    formes polysémiques, catégories rares et cas indéterminés, ainsi
+    que l'examen des désaccords entre annotateurs ;
+  \item une analyse des échecs par rapport aux chansons réussies et
+    une estimation des incertitudes adaptée au plan d'échantillonnage ;
+  \item une comparaison documentée de grilles ou de consignes
+    alternatives et, pour les hypothèses issues de l'exploration,
+    une mise à l'épreuve sur des données distinctes.
+\end{enumerate}
+Les pondérations nécessaires à une estimation globale devront tenir
+compte de la stratification. Examiner seulement les mentions remontées
+ne permettrait pas d'estimer le rappel. De même, un contrôle des
+positions textuelles ne remplace pas l'évaluation de leur sens.
+
+\section{Conclusion}
+
+Sonder et trier désignent deux fonctions analytiquement distinctes
+d'un même travail de connaissance : rendre des indices accessibles,
+puis décider de leur admissibilité et de leur organisation. Le cas
+des lieux du rap montre l'intérêt pratique de séparer les catégories
+de détection d'une grille destinée à l'analyse, tout en rappelant que
+la seconde dépend des limites de la première. La méthode ne garantit
+pas la validité ; elle propose de rendre les choix et leurs conséquences
+visibles, de conserver la trace des exclusions et de soumettre les
+résultats à une validation indépendante.
+
+\paragraph{Statut et données.}
+Document de travail fondé sur le corpus complet sélectionné
+\path{full_file_continue_v3_84145_10to4000w}, ses consignes,
+ses tableaux et la présentation associée. Les chiffres sont descriptifs
+et automatiques ; ils ne constituent pas une validation du dispositif.
+
+\section*{Remerciements}
+
+Les auteurs remercient ACSS-PSL pour la mise à disposition des ressources
+de calcul et pour l'assistance en ingénierie apportée à ce projet.
+
+\section*{Déclaration sur l'usage de l'intelligence artificielle}
+
+Selon la déclaration des auteurs, aucune rédaction directe du texte de cet
+article, aucune exécution des calculs qui le fondent, ni aucune réalisation
+opérationnelle du déploiement de la pile technique nécessaire à l'exécution
+et à la production n'ont été effectuées par les auteurs humains : ces tâches
+ont été confiées aux machines. Cette délégation ne signifie ni absence de
+travail intellectuel humain ni transfert de responsabilité. Les auteurs ont
+lu, pensé, conceptualisé l'étude, structuré le workflow, vérifié les résultats
+intermédiaires et corrigé le processus. Ils endossent la responsabilité du
+texte, des choix méthodologiques et des résultats présentés.
+
+\bibliographystyle{plain}
+\bibliography{sonder_et_trier_references}
+\end{document}

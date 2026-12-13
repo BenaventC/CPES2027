@@ -23,13 +23,13 @@
 \setbeamertemplate{footline}{%
   \hbox{%
     \begin{beamercolorbox}[wd=.82\paperwidth,ht=2.6ex,dp=1ex,leftskip=1em]{author in head/foot}
-      Rap : lieux et espaces \hfill Pilote de 5\,000 chansons
+      Rap : lieux et espaces \hfill Corpus complet
     \end{beamercolorbox}%
     \begin{beamercolorbox}[wd=.18\paperwidth,ht=2.6ex,dp=1ex,center]{date in head/foot}
       \insertframenumber{} / \inserttotalframenumber
     \end{beamercolorbox}}}
 \graphicspath{{../images/}{./}}
-\newcommand{\runimage}[1]{#1_pilot_file_continue_v3_5000_10to4000w}
+\newcommand{\runimage}[1]{#1_full_file_continue_v3_84145_10to4000w}
 \title{Loci du rap français}
 \subtitle{Détecter par NER, structurer par recatégorisation, explorer par UMAP}
 \author[Vuaroqueaux, Kuzaba-Matumona, Benavent]{%
@@ -39,7 +39,7 @@
 \institute{%
   \inst{1} CPES DAC — Lycée Louis-le-Grand / PSL\\
   \inst{2} Université Paris Dauphine–PSL}
-\date{Synthèse du pilote de 5\,000 chansons · décembre 2026}
+\date{Synthèse du corpus complet · décembre 2026}
 
 \begin{document}
 
@@ -47,7 +47,7 @@
   \titlepage
   \centering\footnotesize
   Mistral-Small-3.1-24B-Instruct-2503 · vLLM local\\
-  Résultats automatiques : ni validation humaine, ni résultats du corpus complet.
+  Résultats automatiques, sans validation humaine.
 \end{frame}
 
 \begin{frame}[t]
@@ -100,13 +100,13 @@
   \scriptsize Source Mermaid : \texttt{pipeline.mmd}. Les échecs restent explicites.
 \end{frame}
 
-\begin{frame}{Le périmètre : un pilote de 5\,000 chansons}
+\begin{frame}{Le périmètre : 84\,145 chansons sélectionnées}
   \begin{columns}[T,onlytextwidth]
     \column{.48\textwidth}
       \begin{block}{Sélection et modèle}
         \begin{itemize}
           \item Paroles de \textbf{10 à 4\,000 mots}, non tronquées.
-          \item Échantillonnage déterministe : \textbf{graine 42}.
+          \item Ensemble des chansons sélectionnées, sans échantillonnage.
           \item Mistral Small 3.1 24B, température 0.
           \item Serveur vLLM local ; analyses TF-IDF et UMAP sur CPU.
         \end{itemize}
@@ -125,7 +125,7 @@
       \end{block}
   \end{columns}
   \smallskip\small
-  Échecs : \pctEchecs\,\% des 5\,000 chansons.
+  Échecs : \pctEchecs\,\% des \nPilote{} chansons sélectionnées.
   Couverture : \pctAvec\,\% des \nOk{} chansons réussies.
   Une chanson en échec n'est \textbf{pas} une chanson sans lieu.
 \end{frame}
@@ -151,7 +151,7 @@
 \end{frame}
 
 \begin{frame}{Pourquoi recatégoriser ? Des recouvrements observables}
-  \begin{block}{Sur les formes brutes du pilote}
+  \begin{block}{Sur les formes brutes du corpus complet}
     \nChevauchements{} mentions distinctes apparaissent sous plusieurs catégories NER,
     soit \pctChevauchements\,\% des \nFormes{} formes brutes.
     Ce sont des recouvrements \textbf{entre occurrences d'un terme},
@@ -160,14 +160,14 @@
   \begin{columns}[T,onlytextwidth]
     \column{.49\textwidth}
       \begin{block}{Exemple : « cité »}
-        18 occurrences dans 3 chansons :\\
-        16 \emph{lieux fictionnels}, 2 \emph{lieux réels}.\\
+        111 occurrences dans 55 chansons :\\
+        19 \emph{lieux fictionnels}, 59 \emph{argot de lieu réel}, 33 \emph{lieux réels}.\\
         Nouvelle catégorie : \textbf{lieu générique}.
       \end{block}
     \column{.48\textwidth}
       \begin{block}{Exemple : « 93 »}
-        80 occurrences :\\
-        49 \emph{codes}, 31 \emph{alias départementaux}.\\
+        1\,208 occurrences :\\
+        701 \emph{codes}, 507 \emph{alias départementaux}.\\
         Nouvelle catégorie : \textbf{France}.
       \end{block}
   \end{columns}
@@ -206,10 +206,10 @@
   \centering
   \small\input{tab_periodes}
   \medskip
-  \begin{block}{Lecture descriptive du pilote}
+  \begin{block}{Lecture descriptive du corpus}
     La couverture et les mentions moyennes par chanson sont plus faibles dans
     les deux périodes récentes. Ce constat porte sur les annotations conservées
-    de cet échantillon, \textbf{sans test de tendance ni contrôle de composition}.
+    de ce corpus, \textbf{sans test de tendance ni contrôle de composition}.
   \end{block}
   \small Les répétitions des refrains comptent comme des occurrences.
   Les périodes ont des tailles différentes ; artistes, genres et longueurs peuvent intervenir.
@@ -268,7 +268,7 @@
 \begin{frame}{UMAP : 200 mentions, couleurs de la nouvelle grille}
   \centering
   \includegraphics[width=.99\linewidth,height=.85\textheight,keepaspectratio]
-    {lieux_rap_carte_semantique_pilot_file_continue_v3_5000_10to4000w_top200_min2chansons.png}
+    {lieux_rap_carte_semantique_full_file_continue_v3_84145_10to4000w_top200_min2chansons.png}
 \end{frame}
 
 \begin{frame}{Lire la carte sans surinterpréter}
@@ -277,15 +277,28 @@
       cela ne prouve ni proximité géographique, ni synonymie.
     \item Les couleurs permettent d'examiner si les familles analytiques se concentrent
       ou se mélangent, sans imposer de groupes à UMAP.
-    \item Les 200 termes affichés ne sont pas tout le vocabulaire du pilote :
+    \item Les 200 termes affichés ne sont pas tout le vocabulaire du corpus :
       le seuil de deux chansons et le classement excluent les termes rares.
-    \item « cité » est admissible ; « banlieue » n'a qu'une occurrence conservée
-      et n'apparaît pas sur la carte malgré sa recatégorisation.
+    \item Être admissible ne garantit pas de figurer dans les 200 formes retenues.
     \item Les étiquettes sont aux coordonnées exactes, sans points ni déplacement ;
       des chevauchements visuels restent possibles.
   \end{itemize}
   \medskip\small
   La projection 2D est une approximation ; des groupes visuels ne sont pas des clusters validés.
+\end{frame}
+
+\begin{frame}{Une piste de lecture : l'ici et les ailleurs}
+  \begin{itemize}
+    \item \textbf{Ici} : lieux de proximité et d'ancrage dans le récit.
+    \item \textbf{Ailleurs des origines} : lieux évoquant une origine personnelle,
+      familiale ou culturelle.
+    \item \textbf{Ailleurs de l'imaginaire} : espaces fictifs, mythiques ou symboliques.
+  \end{itemize}
+  \begin{block}{Une hypothèse, pas une mesure}
+    La catégorie géographique et la position sur la carte ne suffisent pas à
+    établir ces fonctions. Il faut relire les passages et annoter leurs contextes ;
+    un même lieu peut jouer plusieurs rôles.
+  \end{block}
 \end{frame}
 
 \begin{frame}{Coût mesuré et reproductibilité}
@@ -294,7 +307,7 @@
     Étape & Éléments & Durée & Exécution\\
     \midrule
     NER, reprises et révision & \nPilote{} chansons & \minutesAnnotation{} min & vLLM local\\
-    Recatégorisation & \nFormes{} termes & \minutesCategorisation{} min & vLLM local\\
+    Recatégorisation, reprise & \nRepriseCategorisation{} termes & \minutesCategorisation{} min & vLLM local\\
     Projection UMAP seule & 200 termes & \secondesUmap{} s & CPU, un thread\\
     \bottomrule
   \end{tabular}
@@ -306,7 +319,8 @@
     \item Checkpoints reprenables, signature du corpus / de la consigne / du modèle,
       justifications et anciens labels conservés.
   \end{itemize}
-  \small Durées des rapports, sans démarrage du serveur ; temps UMAP sans rendu de la figure.
+  \small Durée de recatégorisation : dernière reprise seulement, les 7\,520 termes précédents étant conservés.
+  Durées sans démarrage du serveur ; temps UMAP sans rendu de la figure.
   Les différences de débit ne comparent pas la difficulté intrinsèque des deux tâches.
 \end{frame}
 
@@ -341,10 +355,8 @@
   \medskip
 
   Sources : notebooks \texttt{annotation\_lieux\_rap\_mistral} et
-  \texttt{carte\_semantique\_lieux\_rap\_mistral} ; résultats et rapports du seul pilote
-  \texttt{pilot\_file\_continue\_v3\_5000\_10to4000w}.\\
-  Le suffixe \texttt{full} de la recatégorisation signifie \emph{tous les termes du pilote},
-  jamais le corpus complet de chansons.
+  \texttt{carte\_semantique\_lieux\_rap\_mistral\_full} ;
+  résultats et rapports du corpus complet.
 \end{frame}
 
 \end{document}

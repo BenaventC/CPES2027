@@ -30,6 +30,7 @@ COULEURS = dict(zip(CATEGORIES, [
     "#4B519C", "#9B305C", "#777777",
 ]))
 MODEL = "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+ECHEC_TECHNIQUE = "ECHEC_TECHNIQUE"
 
 
 def collecter_termes(annotations):
@@ -118,6 +119,18 @@ def classifier_lot(lot, consigne, endpoint, headers, model):
     )
     response.raise_for_status()
     choix = response.json()["choices"][0]
+    if choix["finish_reason"] == "length":
+        if len(lot) > 1:
+            milieu = len(lot) // 2
+            tqdm.write(f"Réponse tronquée : nouveau traitement du lot de {len(lot)} termes en deux parties.")
+            return (classifier_lot(lot[:milieu], consigne, endpoint, headers, model)
+                    + classifier_lot(lot[milieu:], consigne, endpoint, headers, model))
+        tqdm.write(f"Échec technique pour la mention {lot[0]['mention']!r} (id {lot[0]['id']}) : réponse tronquée.")
+        return [{
+            "id": lot[0]["id"], "categorie": ECHEC_TECHNIQUE,
+            "justification": "Échec technique : réponse tronquée pour cette mention seule.",
+            "erreur": "length",
+        }]
     if choix["finish_reason"] != "stop":
         raise ValueError(f"Réponse interrompue : {choix['finish_reason']}")
     return valider_reponse(json.loads(choix["message"]["content"]), [t["id"] for t in lot])
@@ -168,7 +181,13 @@ def main():
             indice = record["id"]
             if indice in resultats or not 0 <= indice < len(selection):
                 raise ValueError(f"Identifiant de checkpoint invalide ou dupliqué : {indice}")
-            valider_reponse({"classifications": [record]}, [indice])
+            if "erreur" in record:
+                if (record["erreur"] != "length" or record.get("categorie") != ECHEC_TECHNIQUE
+                        or not isinstance(record.get("justification"), str)
+                        or not record["justification"].strip()):
+                    raise ValueError(f"Échec technique invalide dans le checkpoint : {record!r}")
+            else:
+                valider_reponse({"classifications": [record]}, [indice])
             resultats[indice] = record
     restants = [t for t in selection if t["id"] not in resultats]
     lots = [restants[i:i + args.batch_size] for i in range(0, len(restants), args.batch_size)]
@@ -198,6 +217,7 @@ def main():
             "occurrences": t["occurrences"], "chansons": t["chansons"],
             "labels_annotation": json.dumps(t["labels"], ensure_ascii=False),
             "modele_categorisation": args.model, "signature": signature,
+            "statut_categorisation": "echec_reponse_tronquee" if "erreur" in resultats[t["id"]] else "ok",
         }
         for t in selection
     ]
@@ -210,7 +230,8 @@ def main():
     performance = {
         "timestamp": datetime.now(timezone.utc).isoformat(), "step": "categorisation_lieux_rap",
         "run_label": portee, "requested_n": len(selection), "items_processed": len(restants),
-        "items_failed": 0, "batch_size": args.batch_size, "concurrency": args.concurrency,
+        "items_failed": sum("erreur" in record for record in resultats.values()),
+        "batch_size": args.batch_size, "concurrency": args.concurrency,
         "max_tokens": 4096, "model": args.model, "elapsed_seconds": round(secondes, 3),
         "items_per_second": len(restants) / secondes if secondes else 0,
     }
