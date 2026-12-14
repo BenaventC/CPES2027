@@ -1,0 +1,299 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\tracinglostchars=3
+\usetheme{Boadilla}
+\usepackage{fontspec}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+
+\definecolor{Cramoisi}{HTML}{DC143C}
+\definecolor{Orange}{HTML}{FF8C00}
+\definecolor{Or}{HTML}{B8860B}
+\definecolor{Texte}{HTML}{222222}
+\setbeamercolor{structure}{fg=Cramoisi}
+\setbeamercolor{title}{fg=Cramoisi}
+\setbeamercolor{frametitle}{fg=Cramoisi,bg=white}
+\setbeamercolor{normal text}{fg=Texte,bg=white}
+\setbeamercolor{block title}{fg=white,bg=Cramoisi}
+\setbeamercolor{block body}{fg=Texte,bg=Cramoisi!7}
+\setbeamercolor{alerted text}{fg=Orange!55!black}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamertemplate{footline}{%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.82\paperwidth,ht=2.6ex,dp=1ex,leftskip=1em]{author in head/foot}
+      Rap en bobine \hfill Pilotes de 2\,000 chansons
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.18\paperwidth,ht=2.6ex,dp=1ex,center]{date in head/foot}
+      \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}}}
+\graphicspath{{../images/}}
+\newcommand{\resultatimage}[2]{%
+  \begin{frame}{#1}
+    \centering
+    \includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{#2}
+  \end{frame}}
+\title{Rap en bobine}
+\subtitle{Figures du cinéma et références aux œuvres\\Résultats de deux pilotes de 2\,000 chansons}
+\author{Christophe Benavent}
+\institute{Rap français}
+\date{14 décembre 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+  \centering\footnotesize
+  Mistral Small 3.1 24B · vLLM local\\
+  Annotations automatiques : validité technique distincte de la justesse sémantique.
+\end{frame}
+
+\begin{frame}{Deux protocoles, pas une comparaison contrôlée}
+  \begin{columns}[T,onlytextwidth]
+    \column{.49\textwidth}
+      \begin{block}{A — Paroles et annotations Genius}
+        \small
+        \begin{itemize}
+          \item Pilote du 14 décembre : 2\,000 entrées valides.
+          \item Paroles complètes et annotations associées.
+          \item Deux types d'œuvres : films et séries.
+          \item Une référence validée et dédupliquée n'est pas nécessairement une occurrence brute.
+        \end{itemize}
+      \end{block}
+    \column{.49\textwidth}
+      \begin{block}{B — Figures dans les paroles}
+        \small
+        \begin{itemize}
+          \item Pilote historique du 11 novembre : 2\,000 chansons.
+          \item Paroles seules ; plafond de 12\,000 caractères.
+          \item Six figures, dont personnages et professions.
+          \item Détections par occurrence, répétitions comprises.
+        \end{itemize}
+      \end{block}
+  \end{columns}
+  \medskip
+  \alert{Ni les cohortes ni les unités de comptage ne sont garanties identiques.}
+  Les différences de volumes ne mesurent donc pas un gain de précision ou de rappel.
+\end{frame}
+
+\begin{frame}{A — Sélection et contrôle des sorties}
+  \begin{enumerate}
+    \item Lire les premières lignes du corpus jusqu'à obtenir \textbf{2\,000 entrées valides} :
+      2\,010 examinées, 10 exclues avant inférence.
+    \item Conserver les paroles complètes ; exclure les paroles vides et les entrées
+      dépassant la garde conservatrice de longueur, sans les tronquer.
+    \item Extraire en JSON structuré avec Mistral Small 3.1 24B,
+      température 0, graine 42, sous vLLM.
+    \item Contrôler les lignes non vides et les sources d'annotation ;
+      enregistrer les résultats réussis, y compris les résultats vides.
+    \item Poursuivre après une erreur individuelle, mais conserver explicitement
+      le statut \textbf{non annoté}.
+  \end{enumerate}
+  \medskip\small
+  Cette sélection initiale n'est pas un échantillon aléatoire du corpus.
+  La garde de longueur est fondée sur les octets, pas sur un comptage exact des tokens.
+\end{frame}
+
+\begin{frame}{A — Résultats et bons dénominateurs}
+  \begin{columns}[T,onlytextwidth]
+    \column{.52\textwidth}
+      \begin{block}{Sur les 2\,000 entrées soumises}
+        \begin{tabular}{@{}lr@{}}
+          \toprule
+          Chansons annotées & 1\,992\\
+          Non annotées, exclues de l'analyse & 8\\
+          Avec au moins une référence & 1\,065\\
+          Annotées sans référence & 927\\
+          \midrule
+          Références conservées & 1\,707\\
+          Films & 1\,310\\
+          Séries & 397\\
+          \bottomrule
+        \end{tabular}
+      \end{block}
+    \column{.45\textwidth}
+      \begin{block}{Interprétation}
+        \begin{itemize}
+          \item Réussite technique : \textbf{99,6\,\%}.
+          \item Parmi les 1\,992 annotées, \textbf{53,5\,\%} ont au moins une référence.
+          \item Moyenne : \textbf{0,86 référence} par chanson annotée.
+          \item Les 927 résultats nuls restent dans le dénominateur.
+        \end{itemize}
+      \end{block}
+  \end{columns}
+  \small
+  Un échec a un compte de références \textbf{manquant}, jamais un faux zéro.
+\end{frame}
+
+\begin{frame}{A — Sources des références et portée du résultat}
+  \begin{block}{Champ source des 1\,707 références conservées}
+    \begin{tabular}{@{}lrr@{}}
+      \toprule
+      Source déclarée par le modèle & Références & Part\\
+      \midrule
+      Paroles seules & 1\,353 & 79,3\,\%\\
+      Annotation Genius & 354 & 20,7\,\%\\
+      \bottomrule
+    \end{tabular}
+  \end{block}
+  \medskip
+  \begin{itemize}
+    \item Ces parts décrivent l'attribution de source dans les sorties.
+    \item Elles ne mesurent \textbf{pas} le gain causal apporté par Genius :
+      il faudrait réannoter les mêmes chansons sans annotations.
+    \item Les titres sont comptés comme chaînes complètes, sans fusion manuelle des alias.
+    \item Les nuages montrent les 30 titres les plus fréquents de chaque type d'œuvre.
+  \end{itemize}
+\end{frame}
+
+\resultatimage{A — Films : 30 titres les plus fréquents}
+  {detect_cinema_2_nuage_movie_pilot2000.png}
+\resultatimage{A — Séries : 30 titres les plus fréquents}
+  {detect_cinema_2_nuage_tv_series_pilot2000.png}
+
+\begin{frame}{A — Huit échecs non assimilés à une absence de référence}
+  \begin{block}{Résultat final : 8 chansons sur 2\,000, soit 0,4\,\%}
+    \begin{itemize}
+      \item \textbf{7 sorties au plafond de 60 références}, rejetées par le validateur.
+      \item \textbf{1 sortie interrompue} au budget de génération
+        (\texttt{finish\_reason = length}).
+    \end{itemize}
+  \end{block}
+  \begin{itemize}
+    \item Les réponses brutes rejetées n'ont pas été conservées :
+      répétition, doublons et références distinctes ne peuvent être départagés.
+    \item Ne pas relever aveuglément les plafonds ni accepter une sortie tronquée.
+    \item Les huit lignes restent traçables avec leur motif, au statut \textbf{non annoté}.
+    \item Aucun de ces huit cas ne contribue aux statistiques d'annotation.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{A — Performances mesurées et passage à l'échelle}
+  \begin{columns}[T,onlytextwidth]
+    \column{.49\textwidth}
+      \begin{block}{Une H100, 32 requêtes simultanées}
+        \small
+        \begin{tabular}{@{}lr@{}}
+          Temps d'annotation & 557,2 s\\
+          Soit & 9 min 17 s\\
+          Débit réussi & 3,57 chansons/s\\
+          Soit environ & 214,5 chansons/min\\
+          Reprises du pilote & 3 passes\\
+          Tentatives échouées & 14
+        \end{tabular}
+      \end{block}
+    \column{.48\textwidth}
+      \begin{block}{Extrapolation, pas une garantie}
+        \begin{itemize}
+          \item 85\,023 lignes source : environ \textbf{6 h 36}.
+          \item Prévoir \textbf{7 à 8 heures} par prudence.
+          \item Dépend du profil des textes et des erreurs.
+          \item Corpus complet \textbf{non lancé}.
+        \end{itemize}
+      \end{block}
+  \end{columns}
+  \small
+  Le temps inclut les tentatives et reprises d'annotation ; il exclut les trois
+  chargements du modèle, la sélection, la chauffe et le rendu des figures.
+  Serveur arrêté et GPU libéré après le pilote.
+\end{frame}
+
+\begin{frame}{B — Figures : lecture du pilote historique}
+  \begin{columns}[T,onlytextwidth]
+    \column{.48\textwidth}
+      \begin{block}{10\,911 détections, six catégories}
+        \begin{tabular}{@{}lr@{}}
+          \toprule
+          Personnage & 3\,694\\
+          Réplique ou scène & 2\,586\\
+          Film & 2\,109\\
+          Série & 1\,233\\
+          Acteur ou actrice & 1\,183\\
+          Réalisateur ou réalisatrice & 106\\
+          \bottomrule
+        \end{tabular}
+      \end{block}
+    \column{.49\textwidth}
+      \small
+      \begin{itemize}
+        \item Le rapport historique signale \textbf{17 échecs} sur 2\,000 chansons.
+        \item 1\,879 identifiants distincts apparaissent dans le CSV de détections.
+        \item Le CSV historique de statuts par chanson manque :
+          les détections seules ne reconstruisent pas les résultats nuls et les échecs.
+        \item Aucun taux de couverture par chanson n'est calculé ici.
+      \end{itemize}
+  \end{columns}
+\end{frame}
+
+\resultatimage{B — Répartition des détections par figure}
+  {cinema_detections_par_figure_2000.png}
+
+\begin{frame}{B — Comment lire les nuages par figure}
+  \begin{itemize}
+    \item Un nuage pour chacune des six valeurs du champ \texttt{figure}.
+    \item Les \textbf{30 extraits les plus fréquents} sont conservés entiers,
+      sans découpage en mots.
+    \item Regroupement sans distinction de casse ; affichage de la graphie majoritaire.
+    \item La taille reflète le nombre de détections, \textbf{répétitions comprises}.
+    \item Le titre ou le nom affiché reste celui de l'extrait :
+      ce n'est pas un catalogue d'entités canoniques.
+  \end{itemize}
+  \begin{alertblock}{Ancrage textuel ne signifie pas validité sémantique}
+    10\,753 extraits sur 10\,911 sont marqués retrouvés dans les paroles
+    (98,6\,\%). Un extrait réellement présent peut néanmoins être une fausse
+    référence au cinéma ; 158 ne sont pas marqués vérifiés.
+  \end{alertblock}
+\end{frame}
+
+\resultatimage{B — Films : 30 extraits les plus fréquents}
+  {cinema_nuage_film_2000.png}
+\resultatimage{B — Séries : 30 extraits les plus fréquents}
+  {cinema_nuage_serie_2000.png}
+\resultatimage{B — Personnages : 30 extraits les plus fréquents}
+  {cinema_nuage_personnage_2000.png}
+\resultatimage{B — Acteurs et actrices : 30 extraits les plus fréquents}
+  {cinema_nuage_acteur_2000.png}
+\resultatimage{B — Réalisateurs et réalisatrices : 30 extraits les plus fréquents}
+  {cinema_nuage_realisateur_2000.png}
+\resultatimage{B — Répliques et scènes : 30 extraits les plus fréquents}
+  {cinema_nuage_replique_scene_2000.png}
+
+\begin{frame}{Conclusions provisoires et limites}
+  \begin{block}{Ce que le pilote A établit}
+    Le traitement structuré fonctionne avec reprise et erreurs explicites :
+    1\,992 résultats techniquement valides, 8 exclusions statistiques et
+    1\,707 références à explorer.
+  \end{block}
+  \begin{block}{Ce qui reste à valider}
+    \begin{itemize}
+      \item La précision et le rappel sur un échantillon vérifié manuellement.
+      \item Les allusions implicites, titres ambigus et références inférées à tort.
+      \item Les variantes de titres et la cohérence des catégories.
+      \item La stabilité sur un corpus plus large et une sélection représentative.
+    \end{itemize}
+  \end{block}
+  \small
+  Les nuages sont des descriptions des annotations automatiques,
+  pas une validation des références ni une mesure de leur importance culturelle.
+\end{frame}
+
+\begin{frame}{Remerciements et traçabilité}
+  \begin{block}{Ressources de calcul}
+    Remerciements à \textbf{ACSS-PSL} pour les ressources de calcul mises à disposition.
+  \end{block}
+  \begin{block}{Usage de l'intelligence artificielle}
+    Annotation par Mistral Small 3.1 24B ; code, exécution et préparation
+    de cette présentation assistés par IA. Les résultats sémantiques
+    ne sont pas présentés comme validés humainement.
+  \end{block}
+  \small
+  Sources : notebooks \texttt{detect\_cinema\_2} et \texttt{detect\_cinema\_mistral},
+  CSV des pilotes de 2\,000 chansons, rapports de performance et PNG
+  du dossier \texttt{Rap\_en\_bobine}. Les sorties des autres tailles
+  ont été supprimées ; le journal cumulatif de performances est conservé.
+\end{frame}
+
+\end{document}

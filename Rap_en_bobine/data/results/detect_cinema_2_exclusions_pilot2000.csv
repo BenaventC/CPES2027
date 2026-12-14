@@ -1,0 +1,11 @@
+﻿source_row,genius_song_id,title,motif
+586,10094144.0,La fête,ValueError: Paroles vides.
+909,101496.0,Classique,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+948,10157579.0,ADATA,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+984,101659.0,Lawid & Dinos Punchlinovic vs Lunik & Mic Orni,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1025,101706.0,Répondez-moi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1105,101906.0,Deen Burbigo vs Gaïden,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1172,10199372.0,PLT,ValueError: Paroles vides.
+1459,10256503.0,Grünt #66,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1582,102749.0,Wild Boy (Remix),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1794,103141.0,Vent d’État (version live),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."

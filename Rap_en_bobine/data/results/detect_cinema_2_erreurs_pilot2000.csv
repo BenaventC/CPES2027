@@ -1,0 +1,9 @@
+﻿song_row,genius_song_id,error
+1008,101691.0,ValueError: Plafond de références atteint : résultat potentiellement incomplet.
+976,10164308.0,ValueError: Plafond de références atteint : résultat potentiellement incomplet.
+619,10100196.0,ValueError: Plafond de références atteint : résultat potentiellement incomplet.
+1292,10220432.0,ValueError: Plafond de références atteint : résultat potentiellement incomplet.
+1805,10321940.0,ValueError: Plafond de références atteint : résultat potentiellement incomplet.
+1812,10324003.0,ValueError: Plafond de références atteint : résultat potentiellement incomplet.
+1635,,ValueError: Réponse incomplète : finish_reason='length'
+1847,103309.0,ValueError: Plafond de références atteint : résultat potentiellement incomplet.

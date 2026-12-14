@@ -1,0 +1,25 @@
+{
+  "status": "completed_with_unannotated",
+  "requested_n": 2000,
+  "input_exclusions": 10,
+  "processed_unique": 1992,
+  "failed_unique": 8,
+  "references": 1707,
+  "passes": 3,
+  "elapsed_annotation_seconds": 557.2037399858236,
+  "successful_texts_per_second": 3.5749939511365816,
+  "failed_attempts_total": 14,
+  "concurrency": 32,
+  "gpu": 0,
+  "gpu_released": true,
+  "prefix_caching": false,
+  "previous_pilot_retained": null,
+  "validation_changes": [
+    "line_start and line_end limited to nonempty original lyric lines",
+    "annotation source and annotation_number constrained to consistent values",
+    "continue after individual errors, exclude unannotated songs from statistics and fail on unattempted songs"
+  ],
+  "analysis_n": 1992,
+  "unannotated_n": 8,
+  "zero_reference_annotated_n": 927
+}
