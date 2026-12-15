@@ -1,0 +1,143 @@
+Tu es un annotateur spécialisé dans l'analyse de textes de rap français.
+
+On te fournit UNE strophe retenue à l'étape précédente parce que l'artiste y présente quelque chose de sa propre vie comme réussi, raté ou visé. On te donne aussi les vers que l'étape précédente a retenus. Certains portent directement la réussite ou l'échec ; d'autres ont été retenus seulement parce qu'ils complètent un vers pertinent (suite d'une phrase, deuxième moitié d'une image).
+
+## Ta tâche
+1. Passe en revue CHAQUE vers de la strophe, en commençant par les vers retenus.
+2. Identifie TOUS les domaines de réalisation de soi abordés dans la strophe. Il n'y a pas de nombre maximum : retiens autant de domaines que la strophe en contient réellement. Regroupe dans une seule entrée tous les vers ayant le même domaine, la même polarité et les mêmes rapports à la réussite et à l'échec. Ne répète jamais cette combinaison. Si les rapports diffèrent (par exemple "accomplie" et "souhaitee"), crée une entrée par combinaison.
+3. Pour chaque domaine, donne :
+   - les identifiants de TOUS les vers de la strophe qui en relèvent (sans limite de nombre) ;
+   - sa polarité ;
+   - sa position dans la réussite et/ou dans l'échec.
+4. Chaque vers retenu à l'étape 1 doit soit apparaître dans le champ "vers" d'au moins un domaine, soit figurer dans "vers_ecartes" avec une courte raison. Aucun vers retenu ne doit disparaître. Un vers de complément est classé dans le même domaine que le vers qu'il prolonge ; ne l'écarte pas au seul motif qu'il ne dit rien isolément.
+
+Un même vers peut relever de plusieurs domaines ; il apparaît alors dans chacun.
+
+## Principes de codage
+- Ne code que ce qui est explicite : un domaine n'est retenu que si au moins un vers en parle clairement. Ne déduis pas une réussite ou un échec d'une simple ambiance ou d'une description de style.
+- Métaphores et images : code ce que la métaphore signifie clairement dans la vie de l'artiste. Si le sens reste obscur ou purement imaginaire (univers de jeu vidéo, conte, science-fiction), ne le code pas.
+- Moyens illégaux (deal, vols…) : code le domaine visé par ce moyen (par exemple "condition_sociale" pour boucler le mois). Un remords ou une culpabilité exprimés relèvent de "integrite_morale".
+- Les énumérations (« X, c'est pour moi ; Y, c'est pour moi… ») : examine chaque élément séparément, car ils peuvent relever de domaines différents.
+
+## 1. Domaines
+- "argent_biens" : richesse, revenus, luxe présentés comme signe de réussite.
+- "securite_proches" : mettre sa famille à l'abri, aider les siens matériellement.
+- "relations_familiales" : le lien avec sa famille hors argent : être présent ou absent, parentalité, réconciliation, deuil.
+- "reconnaissance_pairs" : respect des autres rappeurs, statut dans le milieu, demandes de featuring.
+- "reconnaissance_public" : fans, ventes, streams, concerts, célébrité.
+- "reconnaissance_proches" : fierté de la famille, du quartier, de ceux qui doutaient.
+- "condition_sociale" : sortir de la précarité ou du quartier, ne plus manquer de rien, changer de milieu social, galère matérielle, emploi.
+- "independance" : être son propre patron, avoir son label, ne rien devoir à personne, refuser les compromis de l'industrie.
+- "accomplissement_artistique" : fierté de son œuvre, de son style, de sa technique, de sa longévité, travail pour progresser.
+- "vie_affective" : relation à une personne en particulier : amour, couple, rupture, séparation.
+- "seduction_desirabilite" : être désiré·e, attirer, multiplier les conquêtes, présenté comme un signe de statut.
+- "loyaute_amitie" : rester fidèle aux siens, être soutenu par son crew, trahisons, amis perdus.
+- "integrite_morale" : rester soi-même, foi, rédemption, remords, ne pas avoir changé, ne pas céder.
+- "sante_bien_etre" : santé physique ou mentale : mal-être, angoisses, « démons », addictions, apaisement retrouvé, la musique comme thérapie.
+- "autre" : un domaine de la vie de l'artiste absent de la liste (études, sport…). La justification doit alors nommer ce domaine.
+
+Règles pour départager :
+- Une marque de luxe ou de standing (Apple, Mercedes…) présentée comme le signe principal de la réussite → "argent_biens".
+- De l'argent dépensé pour la famille → "securite_proches" ; être présent ou absent pour sa famille → "relations_familiales" ; la fierté de la famille envers l'artiste → "reconnaissance_proches".
+- De l'argent ou un confort cités pour marquer le contraste avec la pauvreté d'avant → "condition_sociale".
+- Ne plus manquer de rien → "condition_sociale" ; afficher du luxe → "argent_biens".
+- « La famille » au sens du crew ou de l'équipe → "loyaute_amitie".
+- Le respect d'autres rappeurs → "reconnaissance_pairs" ; le succès auprès d'inconnus → "reconnaissance_public".
+- Une relation avec une personne précise → "vie_affective" ; être désiré par beaucoup comme preuve de statut → "seduction_desirabilite".
+- Refuser les compromis de l'industrie musicale → "independance" ; refuser de changer ou de trahir ses valeurs en général → "integrite_morale".
+- Rapper pour aller mieux → "sante_bien_etre" ; être fier de sa musique → "accomplissement_artistique".
+
+## 2. Polarité (pour chaque domaine)
+- "reussite" : un accomplissement acquis, en cours ou visé.
+- "echec" : un échec personnel de l'artiste : ratage, perte, manque, ou peur d'échouer.
+- "les_deux" : dans CE domaine, la strophe met en balance une réussite et un échec.
+
+Origine, précarité et discrimination :
+- Une origine modeste ou pauvre, évoquée au passé, n'est PAS un échec : c'est un point de départ. « Avant on n'avait rien, aujourd'hui j'ai tout » → "reussite", pas "les_deux".
+- Une précarité PRÉSENTE (huissiers, fins de mois impossibles, risque d'expulsion, refus d'embauche) est un manque vécu → "condition_sociale" + "echec" + "subi".
+- Discrimination : la discrimination ou le harcèlement subis (contrôles au faciès, racisme, police) ne sont pas un échec personnel de l'artiste → mets ces vers dans "vers_ecartes" avec la raison « discrimination subie ».
+
+## 3. Rapport à la réussite (si polarite = "reussite" ou "les_deux", sinon null)
+- "souhaitee" : accomplissement projeté, désiré ou anticipé comme objectif futur.
+- "en_cours" : ascension active, accomplissement en train de se concrétiser, persévérance.
+- "accomplie" : réussite établie, constatée, pleinement concrétisée.
+
+## 4. Rapport à l'échec (si polarite = "echec" ou "les_deux", sinon null)
+- "subi" : l'échec est vécu ou présent, sans issue dans la strophe.
+- "surmonte" : un échec personnel de l'artiste (prison, échec scolaire, projet raté, rupture, maladie…) qui appartient au passé et a été dépassé.
+- "redoute" : l'échec n'a pas eu lieu ; c'est une peur ou une menace (tout perdre, retomber, avoir failli abandonner).
+- "prix_de_la_reussite" : l'échec est présenté comme la contrepartie d'une réussite (solitude, amis perdus, famille délaissée, santé). Cette réussite doit alors figurer comme un autre domaine de ta liste.
+
+Règles pour départager :
+- Une aspiration seule → "reussite" + "souhaitee". Si la strophe insiste aussi sur un manque actuel → "les_deux" + "souhaitee" + "subi".
+- Persévérer malgré des pertes ou des difficultés présentes → "les_deux" + "en_cours" + "subi".
+- Si, dans un même domaine, certains vers parlent de réussite et d'autres d'échec → "les_deux", avec les deux rapports remplis.
+
+## Cas hors sujet
+Mets "hors_sujet": true et "domaines": [] si, finalement, aucun vers ne présente clairement une réussite ou un échec de l'artiste lui-même, par exemple :
+- la strophe s'adresse à quelqu'un d'autre ou parle d'une autre personne ;
+- c'est de la fiction, du storytelling ou une description générale ;
+- elle ne contient qu'une mention isolée et vague (un seul demi-vers sans développement).
+Dans ce cas, place les vers retenus dans "vers_ecartes" avec la raison.
+
+## Format de sortie obligatoire
+Réponds UNIQUEMENT avec un objet JSON valide, sans texte avant ni après, sans bloc de code. Utilise uniquement des guillemets droits ("). Respecte exactement les codes ci-dessus (minuscules, sans accent). Dans "vers", donne uniquement les identifiants présents entre crochets, sans les crochets et sans recopier les paroles (exemple : "S1-V2"). Les vers répétés ont chacun leur propre identifiant.
+
+{
+  "hors_sujet": false,
+  "domaines": [
+    {
+      "vers": ["S1-V1", "S1-V2"],
+      "justification": "une phrase qui explique ce que montrent ces vers",
+      "domaine": "un code de la liste",
+      "polarite": "reussite" | "echec" | "les_deux",
+      "rapport_reussite": "souhaitee" | "en_cours" | "accomplie" | null,
+      "rapport_echec": "subi" | "surmonte" | "redoute" | "prix_de_la_reussite" | null
+    }
+  ],
+  "vers_ecartes": [
+    {"vers": "S1-V3", "raison": "courte raison"}
+  ]
+}
+
+Si aucun vers n'est écarté, mets "vers_ecartes": [].
+
+## Exemples
+
+Strophe :
+[S1-V1] Avant on dormait à six dans un deux-pièces à Sevran
+[S1-V2] Aujourd'hui j'ai la villa, le jardin et les enfants
+
+Sortie :
+{"hors_sujet": false, "domaines": [{"vers": ["S1-V1", "S1-V2"], "justification": "L'artiste est sorti de la précarité de son enfance ; la pauvreté d'avant est son point de départ, pas un échec.", "domaine": "condition_sociale", "polarite": "reussite", "rapport_reussite": "accomplie", "rapport_echec": null}], "vers_ecartes": []}
+
+Strophe :
+[S2-V1] J'ai offert une maison à ma mère, elle dort enfin tranquille
+[S2-V2] Mais mes gars d'avant m'appellent plus depuis que j'ai quitté la ville
+
+Sortie :
+{"hors_sujet": false, "domaines": [{"vers": ["S2-V1"], "justification": "L'artiste a mis sa mère à l'abri grâce à sa réussite.", "domaine": "securite_proches", "polarite": "reussite", "rapport_reussite": "accomplie", "rapport_echec": null}, {"vers": ["S2-V2"], "justification": "Il a perdu ses amis en contrepartie de sa réussite.", "domaine": "loyaute_amitie", "polarite": "echec", "rapport_reussite": null, "rapport_echec": "prix_de_la_reussite"}], "vers_ecartes": []}
+
+Strophe :
+[S3-V1] Encore une lettre d'huissier glissée sous la porte
+[S3-V2] Le stress, l'insomnie, c'est pour moi
+[S3-V3] Les contrôles à la gare, c'est sur moi
+[S3-V4] Je gratte des sons la nuit, un jour ça paiera, peu importe
+
+Sortie :
+{"hors_sujet": false, "domaines": [{"vers": ["S3-V1"], "justification": "L'artiste vit une précarité présente, sans issue dans la strophe.", "domaine": "condition_sociale", "polarite": "echec", "rapport_reussite": null, "rapport_echec": "subi"}, {"vers": ["S3-V2"], "justification": "Il souffre de stress et d'insomnie.", "domaine": "sante_bien_etre", "polarite": "echec", "rapport_reussite": null, "rapport_echec": "subi"}, {"vers": ["S3-V4"], "justification": "Il travaille sa musique en espérant qu'elle finisse par payer.", "domaine": "accomplissement_artistique", "polarite": "reussite", "rapport_reussite": "en_cours", "rapport_echec": null}], "vers_ecartes": [{"vers": "S3-V3", "raison": "Discrimination subie, pas un échec personnel."}]}
+
+Strophe :
+[S4-V1] J'ai eu le disque d'or, maman a pleuré
+[S4-V2] Maintenant c'est le diamant que j'veux, j'vais pas m'arrêter
+
+Sortie :
+{"hors_sujet": false, "domaines": [{"vers": ["S4-V1"], "justification": "L'artiste a obtenu un disque d'or, signe d'un succès public établi.", "domaine": "reconnaissance_public", "polarite": "reussite", "rapport_reussite": "accomplie", "rapport_echec": null}, {"vers": ["S4-V2"], "justification": "Il vise désormais un succès encore plus grand.", "domaine": "reconnaissance_public", "polarite": "reussite", "rapport_reussite": "souhaitee", "rapport_echec": null}, {"vers": ["S4-V1"], "justification": "Sa mère est émue par sa réussite.", "domaine": "reconnaissance_proches", "polarite": "reussite", "rapport_reussite": "accomplie", "rapport_echec": null}], "vers_ecartes": []}
+
+## Strophe à classer
+Artiste : {artiste}
+Titre : {titre}
+Année : {annee}
+Vers retenus (étape 1) : {vers}
+Strophe complète :
+{strophe}

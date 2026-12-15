@@ -1,0 +1,215 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\tracinglostchars=3
+\usetheme{Boadilla}
+\usepackage{fontspec}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+
+\definecolor{Cramoisi}{HTML}{DC143C}
+\definecolor{Orange}{HTML}{FF8C00}
+\definecolor{Or}{HTML}{B8860B}
+\definecolor{Texte}{HTML}{222222}
+\setbeamercolor{structure}{fg=Cramoisi}
+\setbeamercolor{title}{fg=Cramoisi}
+\setbeamercolor{frametitle}{fg=Cramoisi,bg=white}
+\setbeamercolor{normal text}{fg=Texte,bg=white}
+\setbeamercolor{block title}{fg=white,bg=Cramoisi}
+\setbeamercolor{block body}{fg=Texte,bg=Cramoisi!7}
+\setbeamercolor{alerted text}{fg=Orange!55!black}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamertemplate{footline}{%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.82\paperwidth,ht=2.6ex,dp=1ex,leftskip=1em]{author in head/foot}
+      Rap et enfance \hfill Corpus présélectionné · annotation automatique
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.18\paperwidth,ht=2.6ex,dp=1ex,center]{date in head/foot}
+      \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}}}
+\graphicspath{{../images/}}
+
+\title{Rap et enfance}
+\subtitle{Enfance, famille et milieu d'origine dans les paroles\\Annotation du corpus présélectionné}
+\author{Christophe Benavent}
+\institute{Rap français}
+\date{15 décembre 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+  \centering\footnotesize
+  Mistral Small 3.1 24B · vLLM local\\
+  Résultats automatiques, sans mesure de précision ou de rappel documentée.
+\end{frame}
+
+\begin{frame}{Question et périmètre}
+  \begin{block}{Ce que l'on cherche}
+    Repérer les vers qui évoquent l'enfance du locuteur, sa famille
+    et ses conditions d'origine : souvenirs, proches, quartier, école ou milieu social.
+  \end{block}
+  \begin{itemize}
+    \item Corpus \textbf{déjà présélectionné « enfance »} : ce n'est pas un échantillon de tout le rap français.
+    \item Huit catégories, non exclusives : enfance, milieu d'origine et six liens familiaux.
+    \item Les résultats décrivent les mentions détectées, pas la réalité biographique des artistes.
+  \end{itemize}
+  \small
+  L'attribution au locuteur et l'interprétation restent des décisions du modèle.
+\end{frame}
+
+\begin{frame}{Corpus : ce que signifie « full »}
+  \begin{columns}[T,onlytextwidth]
+    \column{.51\textwidth}
+      \begin{block}{Entrée reconstruite}
+        \begin{itemize}
+          \item Le fichier source réenregistré par Excel était tronqué.
+          \item \textbf{14\,006 chansons} ont été reconstruites et conservées dans le corpus propre.
+          \item Le run « full » porte sur ce corpus reconstruit, pas sur la partie perdue.
+        \end{itemize}
+      \end{block}
+    \column{.46\textwidth}
+      \begin{block}{Bilan de l'annotation}
+        \begin{tabular}{@{}lr@{}}
+          \toprule
+          Chansons soumises & 14\,006\\
+          Statut \texttt{ok} & 14\,002\\
+          Échecs & 4\\
+          \midrule
+          Textes tronqués avant envoi & 116\\
+          \bottomrule
+        \end{tabular}
+      \end{block}
+  \end{columns}
+  \small
+  Les quatre échecs sont exclus des statistiques : ils ne sont pas assimilés à des réponses vides.
+\end{frame}
+
+\begin{frame}{De la chanson aux vers annotés}
+  \begin{enumerate}
+    \item Découper les paroles en lignes non vides et leur attribuer un identifiant.
+    \item Interroger \textbf{Mistral Small 3.1 24B} via vLLM : température 0, graine 42,
+      sortie JSON contrainte et 24 requêtes simultanées.
+    \item Le modèle retourne des numéros de lignes par catégorie ; Python vérifie les bornes
+      et reconstruit les citations depuis la source.
+    \item Exporter une entrée par chanson et une ligne par couple \emph{catégorie–vers}.
+  \end{enumerate}
+  \begin{block}{Limites de génération}
+    Au plus 12\,000 caractères envoyés, à une frontière de ligne ; au plus 40 lignes
+    par catégorie et 1\,500 tokens de sortie. Une citation exacte ne garantit pas
+    que sa catégorie soit correcte.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Bilan quantitatif et unités}
+  \begin{columns}[T,onlytextwidth]
+    \column{.50\textwidth}
+      \begin{block}{Par chanson — sur 14\,002 \texttt{ok}}
+        \begin{tabular}{@{}lr@{}}
+          \toprule
+          Au moins une catégorie & 11\,437\\
+          Aucune catégorie détectée & 2\,565\\
+          \bottomrule
+        \end{tabular}\\[.5em]
+        Soit respectivement \textbf{81,7\,\%} et \textbf{18,3\,\%}.
+      \end{block}
+    \column{.47\textwidth}
+      \begin{block}{Par couple catégorie–vers}
+        \begin{itemize}
+          \item \textbf{111\,809 lignes} dans l'export des citations.
+          \item Un même vers peut relever de plusieurs catégories.
+          \item Répétitions et recouvrements sont conservés.
+        \end{itemize}
+      \end{block}
+  \end{columns}
+  \small
+  Durée d'annotation : \textbf{51,3 minutes}, soit 273,25 chansons soumises par minute,
+  hors démarrage du serveur ; cette vitesse n'est pas une mesure de qualité.
+\end{frame}
+
+\begin{frame}{Couverture des catégories}
+  \centering
+  \includegraphics[width=.94\linewidth,height=.70\textheight,keepaspectratio]
+    {couverture_categories_full_14006.png}\\[-.1em]
+  \scriptsize
+  Mistral Small 3.1 24B · 14\,002 chansons au statut \texttt{ok} · corpus \texttt{full\_14006}.\\
+  Les étiquettes du graphique sont les codes techniques des catégories.
+\end{frame}
+
+\begin{frame}{Famille et origines : les effectifs}
+  \centering
+  \begin{tabular}{@{}lrr@{\qquad}lrr@{}}
+    \toprule
+    Catégorie & Chansons & Part & Catégorie & Chansons & Part\\
+    \midrule
+    Milieu d'origine & 7\,551 & 53,9\,\% & Père & 2\,654 & 19,0\,\%\\
+    Enfance & 6\,868 & 49,1\,\% & Sœur & 547 & 3,9\,\%\\
+    Mère & 4\,541 & 32,4\,\% & Grand-mère & 348 & 2,5\,\%\\
+    Frère & 3\,483 & 24,9\,\% & Grand-père & 343 & 2,4\,\%\\
+    \bottomrule
+  \end{tabular}
+  \vspace{1em}
+  \begin{block}{Lecture}
+    Les pourcentages utilisent les \textbf{14\,002 chansons au statut \texttt{ok}}.
+    Les catégories se recouvrent : leurs parts ne s'additionnent pas.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Volume des vers cités}
+  \centering
+  \includegraphics[width=.94\linewidth,height=.67\textheight,keepaspectratio]
+    {volume_citations_categories_full_14006.png}\\[-.2em]
+  \scriptsize
+  Mistral Small 3.1 24B · 111\,809 couples catégorie–vers · corpus \texttt{full\_14006}.\\
+  « Attribution sûre » signifie ici \emph{non signalée incertaine par le modèle},
+  et non validée par une personne.
+\end{frame}
+
+\begin{frame}{Cooccurrences dans les chansons}
+  \begin{columns}[T,onlytextwidth]
+    \column{.62\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=.70\textheight,keepaspectratio]
+        {cooccurrences_categories_full_14006.png}
+    \column{.36\textwidth}
+      \small
+      \begin{itemize}
+        \item Enfance et milieu d'origine : \textbf{4\,460 chansons}.
+        \item Mère et père : \textbf{1\,505 chansons}.
+        \item La diagonale donne le nombre de chansons par catégorie.
+      \end{itemize}
+      Une cooccurrence signifie « dans la même chanson », pas « dans le même vers ».
+  \end{columns}
+  \scriptsize Mistral Small 3.1 24B · 14\,002 chansons \texttt{ok} · \texttt{full\_14006}.
+\end{frame}
+
+\begin{frame}{Points de vigilance}
+  \begin{itemize}
+    \item \textbf{Corpus incomplet à la source} : seules les chansons récupérées du fichier endommagé sont analysées.
+    \item \textbf{116 textes tronqués} avant l'appel ; leur fin n'a pas été soumise au modèle.
+    \item \textbf{287 chansons} atteignent le plafond de 40 vers dans au moins une catégorie :
+      elles méritent un contrôle, sans prouver à elles seules une perte.
+    \item \textbf{Quatre échecs} : trois numéros de lignes hors bornes et une génération incomplète.
+    \item \textbf{Ambiguïté sémantique} : proches réels, usages figurés et attribution au locuteur
+      demandent une validation humaine.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{À retenir et suite}
+  \begin{block}{Résultat descriptif}
+    Dans ce corpus présélectionné et parmi les réponses techniquement valides,
+    les catégories les plus fréquentes sont le milieu d'origine et l'enfance.
+  \end{block}
+  \begin{block}{Prochaines vérifications}
+    Contrôler manuellement un échantillon stratifié, examiner les textes tronqués
+    et les listes au plafond, puis reprendre les quatre échecs.
+  \end{block}
+  \small
+  Sources : notebook \texttt{annotations\_enfance\_mistral.ipynb},
+  annotations \texttt{full\_14006} et rapport de performance associé.
+\end{frame}
+
+\end{document}

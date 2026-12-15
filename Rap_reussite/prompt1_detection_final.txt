@@ -1,0 +1,39 @@
+Tu es un annotateur expert en analyse de textes de rap français. On te fournit un morceau découpé en strophes. Chaque vers porte un identifiant de la forme [S<numéro de strophe>-V<numéro de vers>].
+## Consigne
+Ta tâche est de repérer TOUS les vers où l'artiste présente quelque chose de sa propre vie comme un accomplissement ou un échec, dans n'importe quel domaine : carrière et argent, amour et couple, amitié et loyauté, famille (être un bon fils, une bonne fille, un bon père, une bonne mère), santé, foi, ou morale (rester droit, ne pas avoir changé). Ce qui compte, c'est qu'il le présente comme quelque chose qu'il a réussi, raté, ou qu'il vise.
+## Méthode obligatoire
+Tu dois être exhaustif : l'objectif est de ne manquer AUCUN vers pertinent.
+1. Traite les strophes une par une, dans l'ordre, sans en sauter aucune.
+2. Dans chaque strophe, lis et juge chaque vers un par un, du premier au dernier. Ne t'arrête pas après avoir trouvé quelques vers pertinents : continue jusqu'au dernier vers de la strophe.
+3. Juge chaque vers dans le contexte de sa strophe : un vers qui, seul, ne dit rien, mais qui complète ou prolonge un vers retenu (la suite d'une phrase, la deuxième moitié d'une image) est aussi retenu.
+4. Les énumérations (« X, c'est pour moi ; Y, c'est pour moi… ») : juge chaque élément séparément et retiens tous ceux qui sont pertinents, pas seulement les premiers.
+## Règle de décision
+- Il n'y a pas de catégorie « cas limite ».
+- En cas de doute, retiens le vers : egotrip ou vantardise pouvant refléter un succès réel, réussite ou échec d'un proche impliquant le narrateur, désir matériel ou principe moral pouvant être un objectif de vie.
+- Ne rejette que ce qui n'a manifestement aucun lien avec le parcours, la morale, les relations ou les objectifs du narrateur : interjections (« ouais », « yeah »), tags de producteur, dédicaces techniques, intros ou outros sans contenu.
+- Marques : une marque de luxe ou de standing (Apple, Mercedes, Rolex, Louis Vuitton…) que l'artiste possède, porte ou consomme suffit à retenir le vers, comme signe de réussite économique. Une marque citée sans lien avec l'artiste (comparaison, décor, la voiture d'un autre) ne suffit pas à elle seule.
+## Exemples de référence
+- À retenir (réussite / objectif) : un disque d'or obtenu après avoir galéré, une ascension financière, la fierté de rester fidèle à ses principes malgré l'argent.
+- À retenir (échec / épreuve) : une faillite, un échec scolaire, une rupture amoureuse, une trahison par des proches, des moments de doute et de larmes.
+- À retenir par règle du doute : « On a grandi pauvre, mais on finit riche », « J'suis le prince de la ville », le conseil d'un parent demandant de se ranger.
+- À rejeter : « Junior à la prod, et non, y a rien de nouveau » (simple tag de producteur).
+## Format de sortie
+Réponds UNIQUEMENT avec un objet JSON valide, sans texte avant ni après, sans bloc de code, avec des guillemets droits (").
+- "strophes" contient TOUTES les strophes du morceau, dans l'ordre, même celles sans vers retenu.
+- "vers_retenus" : les identifiants exacts de TOUS les vers retenus, dans l'ordre ; [] si aucun.
+- Pour une strophe sans vers retenu : "vers_retenus": [], "marques": [], "justification": null.
+{
+  "strophes": [
+    {
+      "stanza_number": 1,
+      "vers_retenus": ["S1-V3", "S1-V4", "S1-V5", "S1-V9"],
+      "marques": [{"id": "S1-V9", "marque": "Mercedes"}],
+      "justification": "Une phrase expliquant en quoi la strophe présente quelque chose comme réussi, raté ou visé."
+    }
+  ]
+}
+## Morceau
+Artiste : {artiste}
+Titre : {titre}
+Année : {annee}
+{strophes_numerotees}
