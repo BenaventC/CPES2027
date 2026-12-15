@@ -1,0 +1,852 @@
+source_row_index,doc_id,artist,title,year,word_count,pilot_stratum,toxicity,severe_toxicity,obscene,threat,insult,identity_attack,status,error,model
+53,54,Zamdane,Printemps,2024.0,475,sample_10_4000,3.5,1.0,0.5,2.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+74,75,63OG & SKUNA,NGANNOU,2023.0,498,sample_10_4000,6.5,4.0,7.5,2.0,5.5,3.0,ok,,google/gemma-4-E4B-it
+109,110,Rohff,Numéro 1,,1,short_edge,0.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+222,223,Riski,Paris j’arrive (Paris 75021),2014.0,336,sample_10_4000,5.5,3.0,4.5,2.5,4.0,3.5,ok,,google/gemma-4-E4B-it
+283,284,Sameer Ahmad,Hmd,2024.0,147,sample_10_4000,3.5,1.0,2.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+426,427,Sokuu,LA BELLE ET LA BÊTE,2024.0,1453,sample_10_4000,4.5,1.5,3.0,1.0,3.5,0.5,ok,,google/gemma-4-E4B-it
+465,466,Keny Arkana,Intro : Tout tourne autour du soleil,,338,sample_10_4000,3.5,1.0,0.0,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+696,697,Nessbeal,Ecchymose,2024.0,1,short_edge,0.1,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+729,730,Retro X,Manu le coq,2019.0,454,sample_10_4000,6.5,4.5,6.0,3.0,5.5,3.5,ok,,google/gemma-4-E4B-it
+775,776,Marty de Lutece,Piège mortel,2024.0,307,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+857,858,Kaaris,Clique,2024.0,484,sample_10_4000,5.5,3.0,4.0,2.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+918,919,Booba,שבתות חגים,2024.0,1,short_edge,0.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+949,950,FEMTOGO & Vilhelm.,Draga Daï,2024.0,455,sample_10_4000,7.5,6.5,4.0,7.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+1032,1033,Matou,Autre part,2024.0,454,sample_10_4000,2.1,0.1,0.2,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+1152,1153,Ménélik Et La Tribu,Déchire,,1,short_edge,0.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+1230,1231,Doxx,Ma Vie,,414,sample_10_4000,3.5,1.0,2.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+1277,1278,Joé Dwèt Filé,Détail,2024.0,358,sample_10_4000,2.1,0.1,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+1340,1341,Matox & Sale Epoque,Réveil,2024.0,411,sample_10_4000,3.1,0.2,0.1,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+1517,1518,Sirap,World,2024.0,230,sample_10_4000,3.5,1.0,1.5,0.5,2.0,0.0,ok,,google/gemma-4-E4B-it
+1621,1622,Sonny Rave,MUSE,2024.0,270,sample_10_4000,2.0,0.0,1.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+1672,1673,​mademoiselle lou,LA VENGEANCE,2024.0,355,sample_10_4000,5.5,3.0,1.0,4.5,4.0,0.0,ok,,google/gemma-4-E4B-it
+1869,1870,La Fouine,Ray Charles,2013.0,608,sample_10_4000,6.5,4.0,5.5,3.0,6.0,4.5,ok,,google/gemma-4-E4B-it
+1949,1950,Eva,Mayday,2024.0,247,sample_10_4000,2.5,1.0,0.0,3.5,0.5,0.0,ok,,google/gemma-4-E4B-it
+2280,2281,Mentalités Sons Dangereux,Le Son Des Oubliettes,,942,sample_10_4000,5.5,3.0,4.5,2.5,4.0,1.5,ok,,google/gemma-4-E4B-it
+2307,2308,Mentalités Sons Dangereux,Intromission,,1,short_edge,0.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+2561,2562,Jeff Le Nerf,Mr le juge,2007.0,547,sample_10_4000,7.5,6.5,4.0,3.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+2573,2574,Mala,Smack la Lune,2009.0,426,sample_10_4000,5.5,3.0,4.5,3.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+2581,2582,Niro,Maghreb (Hymne Officiel CAN 2013 Maroc),,564,sample_10_4000,3.5,0.5,1.5,0.5,1.0,0.5,ok,,google/gemma-4-E4B-it
+2692,2693,Sniper,Aketo vs Tunisiano,2001.0,917,sample_10_4000,7.5,5.5,3.0,3.5,8.5,1.0,ok,,google/gemma-4-E4B-it
+2778,2779,Nakk Mendosa,Anges en Air Max,,711,sample_10_4000,4.5,2.5,3.0,1.0,3.5,0.5,ok,,google/gemma-4-E4B-it
+3126,3127,Sadek,What’s Love,2013.0,459,sample_10_4000,2.1,0.1,0.1,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+3226,3227,Sentin’l,Replay,2013.0,944,sample_10_4000,4.5,2.0,2.5,1.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+3273,3274,Manau,Dafunkamanau,,398,sample_10_4000,2.1,0.1,1.5,0.0,1.2,0.0,ok,,google/gemma-4-E4B-it
+3303,3304,Magyd Cherfi,L’Alphabet Syndical,2004.0,423,sample_10_4000,3.1,0.2,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+3390,3391,Fonky Family,Verset 2,,132,sample_10_4000,3.5,1.0,2.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+3503,3504,Rocé (FRA),Mon crâne sur le paillason,2010.0,520,sample_10_4000,5.5,2.0,0.0,0.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+3559,3560,Don Choa,P’tit Bordel 2,,698,sample_10_4000,6.5,3.5,5.5,2.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+3577,3578,Vitaa,Liham,2013.0,371,sample_10_4000,1.5,0.2,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+3643,3644,Sefyu,Suis-je le gardien de mon frère ?,2008.0,861,sample_10_4000,7.5,6.0,5.5,4.0,5.0,1.0,ok,,google/gemma-4-E4B-it
+3787,3788,Esso Luxueux,Freestyle Esso pour Can I Kick It ? #1,,76,sample_10_4000,5.5,3.0,4.0,1.0,4.5,0.0,ok,,google/gemma-4-E4B-it
+3830,3831,Triptik,J’observe 1999,,833,sample_10_4000,7.5,5.5,3.0,3.5,6.0,8.0,ok,,google/gemma-4-E4B-it
+3932,3933,Sifoor,Donne Moi Le Temps,,567,sample_10_4000,3.1,0.2,0.5,0.1,1.5,1.2,ok,,google/gemma-4-E4B-it
+4094,4095,Doc Gynéco,Ma salope à moi,1996.0,396,sample_10_4000,6.5,4.0,6.0,1.0,5.5,2.0,ok,,google/gemma-4-E4B-it
+4144,4145,Black Kent,Je plane,2012.0,402,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+4192,4193,Shone,Enfants du ghetto,,770,sample_10_4000,6.5,4.5,4.0,4.0,6.0,3.5,ok,,google/gemma-4-E4B-it
+4234,4235,Vincenzo,Valentine,2012.0,374,sample_10_4000,4.5,2.0,3.5,0.5,2.5,1.0,ok,,google/gemma-4-E4B-it
+4721,4722,Grünt,Grünt #12,2013.0,8331,long_edge,6.5,4.5,5.5,3.5,6.0,2.0,ok,,google/gemma-4-E4B-it
+4750,4751,Hustla,La Vie De Rêve,2015.0,231,sample_10_4000,3.5,1.5,3.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+5042,5043,Ghetto Phénomène,G.H.E.2.T.O,2015.0,513,sample_10_4000,6.5,4.5,5.5,3.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+5103,5104,Sexion d’Assaut,La dégaine de l’homme,,355,sample_10_4000,4.5,2.0,1.5,1.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+5238,5239,Rockin’ Squat,Crack Game,2007.0,428,sample_10_4000,5.5,3.0,4.5,1.0,6.5,1.0,ok,,google/gemma-4-E4B-it
+5258,5259,Anggun,Juste être une femme,2005.0,519,sample_10_4000,2.1,0.1,0.1,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+5306,5307,Booba,Intro (Patrimoine du ghetto),2005.0,198,sample_10_4000,6.5,5.5,3.0,5.0,5.5,4.0,ok,,google/gemma-4-E4B-it
+5413,5414,Lpee,1 Train (RMX),2014.0,586,sample_10_4000,4.5,1.5,3.0,0.5,3.5,0.0,ok,,google/gemma-4-E4B-it
+5512,5513,Phases Cachées,J’étais pas là,2013.0,619,sample_10_4000,3.5,0.5,1.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+5726,5727,Blacko (FRA),Depasse tes limites (starring joey starr),,560,sample_10_4000,3.5,1.0,0.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+5809,5810,Kim (FRA),Je fonds,2009.0,313,sample_10_4000,0.1,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+5848,5849,DJ Hamida,Champs elysees,,380,sample_10_4000,4.5,1.5,3.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+5996,5997,Eskondo,RNS Mansour – Mind Breaks,2015.0,325,sample_10_4000,6.5,4.5,4.0,3.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+6038,6039,S.Pri Noir,Kestupeufaire,2015.0,559,sample_10_4000,6.5,4.5,3.0,6.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+6091,6092,Reckone,#PP,2014.0,872,sample_10_4000,9.5,9.0,8.5,3.0,9.5,7.5,ok,,google/gemma-4-E4B-it
+6209,6210,Fababy,Envoie les billets,2013.0,1151,sample_10_4000,7.5,6.5,7.0,7.0,7.5,5.5,ok,,google/gemma-4-E4B-it
+6608,6609,Keny Arkana,Entre les lignes : clouees au sol,,537,sample_10_4000,3.5,0.1,0.0,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+6618,6619,ATK,Ma mort,,569,sample_10_4000,6.5,4.0,3.0,5.5,6.0,1.0,ok,,google/gemma-4-E4B-it
+6626,6627,Soprano,Darwa - version radio,,273,sample_10_4000,3.5,1.0,1.5,0.0,2.5,1.0,ok,,google/gemma-4-E4B-it
+6666,6667,DJ Hamida,J’ai Trop Fumex,2015.0,313,sample_10_4000,3.5,0.5,1.5,0.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+6695,6696,Cause Commune,Jeux de flows,,745,sample_10_4000,4.5,1.5,2.5,0.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+6772,6773,Kool Shen,Qui suis-je ?,2004.0,630,sample_10_4000,5.5,3.0,3.5,1.0,4.0,1.0,ok,,google/gemma-4-E4B-it
+6865,6866,3010,Chasseurs de rêves,2012.0,431,sample_10_4000,3.5,1.5,2.0,2.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+7065,7066,Rochdi,Ciel,2014.0,564,sample_10_4000,3.1,0.2,0.1,1.5,0.5,0.0,ok,,google/gemma-4-E4B-it
+7140,7141,DJ Skorp,Cagoulé Ganté,2015.0,589,sample_10_4000,7.5,6.5,3.0,6.0,6.5,5.5,ok,,google/gemma-4-E4B-it
+7186,7187,L’institut,Boule Noire,,868,sample_10_4000,7.5,6.5,4.0,6.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+7374,7375,Houari,Ramène Le Seau,,126,sample_10_4000,2.0,0.5,1.0,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+7499,7500,Genius France [Archives],[GFF] Paris Saint-Germain – Fiche club,,146,sample_10_4000,0.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+7536,7537,Six,Jet Six,2008.0,323,sample_10_4000,2.5,0.5,0.5,0.0,1.0,1.5,ok,,google/gemma-4-E4B-it
+7636,7637,JuL,Freestyle avec Ghetto Phénomène en live dans Planète Rap (16/04/2014),2014.0,2811,sample_10_4000,8.5,7.5,7.0,6.5,8.0,4.0,ok,,google/gemma-4-E4B-it
+7711,7712,B.James,Jusqu’au dernier denier,2012.0,490,sample_10_4000,8.5,7.5,3.0,6.0,7.0,8.0,ok,,google/gemma-4-E4B-it
+7731,7732,Eff Gee,Non merci,2015.0,436,sample_10_4000,3.5,1.5,3.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+7762,7763,Ridsa,Ne m’oublie pas,2014.0,425,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+7990,7991,Sam’s,Microbes,2015.0,614,sample_10_4000,6.5,4.5,5.5,3.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+8035,8036,S-Crew,Intro,2013.0,441,sample_10_4000,3.0,0.0,2.0,0.0,1.0,1.0,ok,,google/gemma-4-E4B-it
+8208,8209,2Fingz,C’est mort,2015.0,378,sample_10_4000,4.5,2.5,1.0,4.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+8373,8374,Svinkels,Série Noire,2003.0,1130,sample_10_4000,5.5,3.0,3.5,2.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+8440,8441,Sam’s,Les 24h du banc,2015.0,629,sample_10_4000,4.5,2.5,3.0,1.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+8466,8467,Davodka,Le Vers 2 Trop,2015.0,549,sample_10_4000,5.5,3.0,2.5,3.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+8612,8613,Kaaris,Démarrage Hold-Up,2015.0,739,sample_10_4000,7.5,6.5,7.0,5.5,7.0,4.0,ok,,google/gemma-4-E4B-it
+8723,8724,Big Budha Cheez,M.City Citizen,2013.0,843,sample_10_4000,5.5,3.0,4.5,3.5,4.0,1.5,ok,,google/gemma-4-E4B-it
+8884,8885,Seth Gueko,Chantilly Nutella,2015.0,417,sample_10_4000,6.5,4.5,6.0,3.0,4.0,1.0,ok,,google/gemma-4-E4B-it
+8957,8958,JuL,Je vis ma vie*,,468,sample_10_4000,6.5,4.5,3.0,5.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+9032,9033,Charnel,"Pas de flow, pas d’idée",2015.0,511,sample_10_4000,5.5,3.0,4.5,2.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+9044,9045,Green Money,Green Molly,,284,sample_10_4000,2.0,0.0,1.0,1.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+9067,9068,S-Pi,Red Cup,2015.0,411,sample_10_4000,3.5,1.0,1.5,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+9089,9090,Oxmo Puccino,Freestyle 50h de Rap Part 1,2011.0,1210,sample_10_4000,5.5,3.0,3.5,4.0,4.5,3.0,ok,,google/gemma-4-E4B-it
+9122,9123,Zesau,Jusqu’au Matin,2015.0,308,sample_10_4000,4.5,2.5,1.5,3.5,4.0,0.5,ok,,google/gemma-4-E4B-it
+9150,9151,DJ Djel,Fiers D’Être Marseillais,2004.0,62,sample_10_4000,1.5,0.2,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+9167,9168,Vitaa,En danger,2015.0,531,sample_10_4000,2.1,0.2,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+9222,9223,IAM,Hip Hop ville,2007.0,627,sample_10_4000,2.1,0.1,0.1,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+9338,9339,Oxmo Puccino,Les potos,2015.0,231,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+9356,9357,Ghetto Phénomène,Tranquille,2015.0,521,sample_10_4000,3.5,1.0,1.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+9410,9411,La Rumeur,Le rap qu’ils veulent,2007.0,448,sample_10_4000,7.5,6.5,5.5,4.0,7.0,5.0,ok,,google/gemma-4-E4B-it
+9560,9561,JuL,Freestyle Générations 27/12/2015,2015.0,1534,sample_10_4000,6.5,4.5,5.5,5.5,6.0,3.0,ok,,google/gemma-4-E4B-it
+9597,9598,La Fouine,Insta,2015.0,575,sample_10_4000,3.0,0.0,1.0,0.0,4.0,0.0,ok,,google/gemma-4-E4B-it
+9655,9656,JuL,Dans l’appart,2015.0,611,sample_10_4000,5.5,3.0,3.5,3.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+9763,9764,Les Sages Poètes de la Rue,"Earth, wind & fire style",2008.0,507,sample_10_4000,3.0,0.0,0.0,0.0,2.0,0.0,ok,,google/gemma-4-E4B-it
+9916,9917,Hamza,By the Way,2015.0,390,sample_10_4000,8.5,7.5,8.0,6.5,8.0,7.0,ok,,google/gemma-4-E4B-it
+9935,9936,S-Pion,Taulard,,458,sample_10_4000,5.5,3.0,4.0,2.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+10016,10017,Rufyo,Quand la nuit vient (21),2015.0,647,sample_10_4000,3.5,1.0,0.5,1.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+10212,10213,Still Fresh,J’attends rien d’personne,2016.0,375,sample_10_4000,6.5,4.0,4.5,3.0,5.5,4.5,ok,,google/gemma-4-E4B-it
+10380,10381,MC Bolo,Les gens,2016.0,421,sample_10_4000,6.5,4.5,6.0,3.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+10388,10389,M.A.P,En haut de l’affiche,2006.0,470,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+10520,10521,Jorrdee,Personne ne sort,2015.0,224,sample_10_4000,3.5,1.0,0.0,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+10562,10563,Misa,Intro (17h à Alger),2015.0,506,sample_10_4000,4.5,2.5,3.0,1.0,3.5,0.5,ok,,google/gemma-4-E4B-it
+10623,10624,Jorrdee,On ne jauge pas,2015.0,343,sample_10_4000,7.5,6.0,7.0,4.5,7.0,5.5,ok,,google/gemma-4-E4B-it
+10798,10799,Hippocampe Fou,Freestyle Étoilé (Version concert),2016.0,521,sample_10_4000,4.5,1.5,2.5,2.0,4.0,1.0,ok,,google/gemma-4-E4B-it
+10808,10809,Taïro,Monnaie,2011.0,508,sample_10_4000,3.5,0.5,0.5,1.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+11067,11069,M.A.P,Avancer,2006.0,339,sample_10_4000,3.5,1.0,0.5,1.5,2.0,0.5,ok,,google/gemma-4-E4B-it
+11179,11181,Odeuxzero,Hajime no Ippo,2016.0,1079,sample_10_4000,8.5,7.5,7.0,4.0,8.0,7.0,ok,,google/gemma-4-E4B-it
+11229,11231,Bazoo,7:77 AM (Freestyle),2016.0,513,sample_10_4000,4.5,2.0,3.5,1.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+11287,11289,Fababy,Outro : Nekama,2016.0,735,sample_10_4000,7.5,6.5,4.0,7.0,7.0,3.5,ok,,google/gemma-4-E4B-it
+11293,11295,Kery James,Mouhammad Alix,2016.0,1062,sample_10_4000,4.5,1.5,0.5,3.0,4.0,2.5,ok,,google/gemma-4-E4B-it
+11426,11428,Cheu-B,Medley 2016,2016.0,1441,sample_10_4000,7.5,6.5,7.0,6.0,6.5,3.0,ok,,google/gemma-4-E4B-it
+11462,11464,DJ Erise,En altitude,2016.0,397,sample_10_4000,6.5,4.5,5.5,3.0,5.0,3.5,ok,,google/gemma-4-E4B-it
+11986,11988,Swift Guad,Vie 2 Chien,2016.0,393,sample_10_4000,7.5,6.5,4.0,5.5,8.0,3.0,ok,,google/gemma-4-E4B-it
+12170,12172,Facteur X,Entre deux mondes,2002.0,605,sample_10_4000,2.1,0.1,0.1,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+12231,12233,Ilinas,Les faire taire,2014.0,783,sample_10_4000,7.5,6.5,4.5,8.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+12271,12273,Houari,Elle Fait La Timide,2016.0,327,sample_10_4000,3.1,0.2,0.1,0.3,1.5,0.0,ok,,google/gemma-4-E4B-it
+12300,12302,Norsacce Berlusconi,Pharmacie Freestyle,2016.0,259,sample_10_4000,8.5,7.5,6.0,5.5,8.0,9.0,ok,,google/gemma-4-E4B-it
+12316,12318,Misa,DFWM,2012.0,476,sample_10_4000,3.5,1.0,4.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+12356,12358,Djadja & Dinaz,Répondeur,2016.0,417,sample_10_4000,8.5,7.5,8.0,6.0,7.0,5.5,ok,,google/gemma-4-E4B-it
+12439,12441,Les Anticipateurs,Des Affaires De Meme,2015.0,464,sample_10_4000,7.5,5.5,8.0,1.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+12754,12756,Disiz,N’Dioukel,2004.0,465,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+12782,12784,Suprême NTM,Seine-Saint-Denis Style (Live),1998.0,481,sample_10_4000,5.5,3.0,3.5,2.5,5.0,2.0,ok,,google/gemma-4-E4B-it
+12911,12913,Niska,Elle avait son djo,2016.0,487,sample_10_4000,3.5,1.0,0.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+12977,12979,Spider ZED,J’t’emmènerai,2016.0,256,sample_10_4000,3.5,0.5,4.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+13183,13185,Rymz,Les hommes qui n’aimaient pas les femmes,2016.0,426,sample_10_4000,6.5,4.5,3.0,3.5,6.0,5.5,ok,,google/gemma-4-E4B-it
+13255,13257,Hayce Lemsi,Hayce Fixie,2010.0,187,sample_10_4000,3.5,1.5,0.5,1.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+13317,13319,Salfrom,VVMJ,2016.0,886,sample_10_4000,8.5,7.5,8.0,5.0,8.5,4.0,ok,,google/gemma-4-E4B-it
+13435,13437,MV,Cut it Remix,2016.0,322,sample_10_4000,4.5,2.0,1.5,2.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+13475,13477,Damso,Peur d’être sobre,2016.0,477,sample_10_4000,5.5,3.0,4.5,1.0,4.0,3.5,ok,,google/gemma-4-E4B-it
+13513,13515,75ème Session (FRA),Mothas La Mascarade - John Doe ∅ 15,2011.0,200,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+13525,13527,IAM,Musik,2013.0,445,sample_10_4000,3.5,1.0,1.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+13552,13554,Casseurs Flowters,Perdu d’avance (Première version),2004.0,843,sample_10_4000,5.5,3.0,4.5,1.0,4.0,1.5,ok,,google/gemma-4-E4B-it
+13656,13658,VII,Cannibalis,2008.0,475,sample_10_4000,10.0,10.0,8.0,9.0,9.0,1.0,ok,,google/gemma-4-E4B-it
+13914,13916,Escobar Macson,Haute Voltige,2013.0,198,sample_10_4000,5.5,3.0,1.0,4.0,5.0,0.0,ok,,google/gemma-4-E4B-it
+14029,14031,Rockin’ Squat,Le prix,2016.0,585,sample_10_4000,2.1,0.1,0.1,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+14052,14054,4000 CARATS,#PGPP,2016.0,793,sample_10_4000,8.5,8.0,6.5,9.0,8.5,5.0,ok,,google/gemma-4-E4B-it
+14111,14113,L’Or du Commun,Page blanche,2013.0,544,sample_10_4000,2.1,0.1,0.3,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+14250,14252,Aladoum,La meilleure étape,,578,sample_10_4000,5.5,3.0,2.0,3.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+14290,14292,JuL,La Boco (Freestyle Skyrock),,517,sample_10_4000,6.5,4.5,4.0,3.5,6.0,2.0,ok,,google/gemma-4-E4B-it
+14404,14406,Doks,Fais moi confiance,2016.0,374,sample_10_4000,2.1,0.1,1.5,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+14453,14455,Eskro,600 J’aime,2016.0,529,sample_10_4000,3.5,0.5,2.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+14675,14677,BRESOM GANG,BRESOM ACE #AttitudeSombre5,2016.0,563,sample_10_4000,6.5,4.0,4.5,5.5,5.0,2.0,ok,,google/gemma-4-E4B-it
+14704,14706,Skreally Boy,S.M,2016.0,121,sample_10_4000,3.5,1.5,0.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+14745,14747,Hustla,Outro,2001.0,274,sample_10_4000,3.0,0.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+14746,14748,Swift Guad,Bain de sang,2008.0,589,sample_10_4000,6.5,4.0,2.5,4.5,3.5,1.5,ok,,google/gemma-4-E4B-it
+15037,15039,Lacraps,Dans nos esprits,2016.0,482,sample_10_4000,5.5,3.0,2.5,1.5,4.0,2.0,ok,,google/gemma-4-E4B-it
+15077,15079,Karmen (FRA),Smoke,2013.0,512,sample_10_4000,4.5,2.5,1.5,1.0,3.0,0.5,ok,,google/gemma-4-E4B-it
+15096,15098,Dadoo,Making off (Génériq),2003.0,517,sample_10_4000,3.5,1.5,2.0,1.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+15098,15100,Dadoo,Sur Ta Route,2003.0,608,sample_10_4000,3.5,0.5,0.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+15202,15204,Haristone,Norman Bates #5 I Pavillon,2016.0,310,sample_10_4000,3.5,1.5,2.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+15213,15215,Misa,25¢,2015.0,397,sample_10_4000,5.5,3.0,2.5,4.0,4.5,2.0,ok,,google/gemma-4-E4B-it
+15241,15243,Convok,Coupe du monde (Premières gouttes #4),2016.0,375,sample_10_4000,4.5,2.5,3.0,0.0,4.0,1.5,ok,,google/gemma-4-E4B-it
+15758,15760,Lartiste,Intro Clandestino,2016.0,375,sample_10_4000,6.5,4.5,5.5,5.5,6.0,1.0,ok,,google/gemma-4-E4B-it
+15801,15803,Despo Rutti,Adriana,2016.0,607,sample_10_4000,6.5,4.0,4.5,3.0,5.5,3.5,ok,,google/gemma-4-E4B-it
+15906,15908,Taïpan,P.A.N,2016.0,454,sample_10_4000,5.5,3.0,5.0,1.0,4.5,1.5,ok,,google/gemma-4-E4B-it
+15953,15955,Galaburdy,Comme un classico,2016.0,1064,sample_10_4000,6.5,4.0,3.5,4.5,5.5,3.0,ok,,google/gemma-4-E4B-it
+15959,15961,Prince Waly & Myth Syzer,Zéro,2016.0,555,sample_10_4000,5.5,3.0,3.5,4.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+15999,16001,Demi Portion,Chacun sa vie,2011.0,593,sample_10_4000,3.1,0.2,0.3,0.1,1.5,0.0,ok,,google/gemma-4-E4B-it
+16433,16435,Timal,Freestyle #1,2016.0,194,sample_10_4000,5.5,3.0,4.0,4.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+16460,16462,JuL,J’ai dit...,2016.0,365,sample_10_4000,3.5,0.5,1.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+16589,16591,MC Solaar,Interlude : Ménélik,,23,sample_10_4000,1.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+16651,16653,Furax Barbarossa & Reda la pire des races,Vu d’ici,2010.0,665,sample_10_4000,7.5,6.0,3.5,2.5,4.0,3.0,ok,,google/gemma-4-E4B-it
+16658,16660,Squall p,Pillus,2016.0,385,sample_10_4000,4.5,2.0,3.5,0.0,4.0,1.0,ok,,google/gemma-4-E4B-it
+16698,16700,Rimkus,FRESTYLE PLR #1,2015.0,415,sample_10_4000,5.5,3.0,4.5,4.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+16795,16797,Joï BoY,Fini de pleurer,2016.0,779,sample_10_4000,5.5,3.0,3.5,1.0,4.5,1.5,ok,,google/gemma-4-E4B-it
+16816,16818,Tekilla,Le Bruit de la foudre,2016.0,521,sample_10_4000,7.5,6.5,5.5,6.0,7.0,2.0,ok,,google/gemma-4-E4B-it
+16840,16842,JuL,La galère,2013.0,548,sample_10_4000,4.5,2.5,3.0,2.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+16941,16943,Sexion d’Assaut,P’tit son d’été,,678,sample_10_4000,4.5,2.5,1.0,3.0,5.5,2.0,ok,,google/gemma-4-E4B-it
+17277,17279,C.Sen,Classique,2010.0,575,sample_10_4000,3.1,0.1,1.5,0.0,1.8,2.5,ok,,google/gemma-4-E4B-it
+17286,17288,Eddy Jimmy Martin & Anthony Serra,Devenir un homme,2016.0,444,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+17475,17477,Mini Rttclan,Skelayshiiit,2016.0,248,sample_10_4000,3.5,1.5,3.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+17495,17497,Kiff No Beat,Kpetou,2015.0,543,sample_10_4000,7.5,6.0,8.5,1.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+17612,17614,Fabe,Radio Freestyle Radio Grenoble Chacun Sa Bande,1998.0,933,sample_10_4000,4.5,2.5,2.0,1.5,3.5,3.0,ok,,google/gemma-4-E4B-it
+17740,17742,Deen Burbigo,En principe,2017.0,479,sample_10_4000,3.5,0.5,1.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+17928,17930,​web7,Holy Like,2016.0,665,sample_10_4000,4.5,2.5,3.0,3.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+18304,18306,So Clock,Ainsi,2017.0,710,sample_10_4000,4.5,2.5,3.0,2.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+18309,18311,Féfé,CDD,2017.0,476,sample_10_4000,3.5,1.5,0.5,0.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+18420,18422,Grünt,Grünt #33,2017.0,8910,long_edge,7.5,6.5,7.0,4.0,7.0,3.5,ok,,google/gemma-4-E4B-it
+18474,18476,Jorrdee,California,2017.0,371,sample_10_4000,5.5,3.0,6.5,1.5,5.0,0.0,ok,,google/gemma-4-E4B-it
+18486,18488,Fred Watt,Mougoupandos,2017.0,412,sample_10_4000,4.5,1.5,6.5,1.0,3.0,0.5,ok,,google/gemma-4-E4B-it
+18574,18576,Triplego,Casablanca,2017.0,97,sample_10_4000,2.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+18933,18935,IAM,...IAM [Livret],,49,sample_10_4000,0.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+19530,19532,Cheu-B,Dépose Minute,2017.0,439,sample_10_4000,6.5,4.0,5.5,3.0,5.0,3.5,ok,,google/gemma-4-E4B-it
+19559,19561,Beeby,Avion,2017.0,450,sample_10_4000,4.5,1.5,1.0,1.0,3.5,0.5,ok,,google/gemma-4-E4B-it
+19627,19629,Jorrdee,Death before dishonor,,254,sample_10_4000,8.5,7.5,7.0,6.0,8.0,7.0,ok,,google/gemma-4-E4B-it
+19753,19755,Salakid,Bus De Nuit,2017.0,403,sample_10_4000,3.5,0.5,3.0,0.0,1.5,1.0,ok,,google/gemma-4-E4B-it
+19772,19774,Hartigan,Nos rancunes,2017.0,379,sample_10_4000,3.5,1.0,1.5,1.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+19994,19996,Coelho,Longue vie,2017.0,474,sample_10_4000,3.5,0.5,2.0,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+20123,20125,Cheu-B,Chantal Goya,2017.0,312,sample_10_4000,7.5,6.5,6.0,5.5,7.0,3.0,ok,,google/gemma-4-E4B-it
+20210,20212,Lary Kidd,Décomposition,2017.0,303,sample_10_4000,4.5,2.5,3.0,0.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+20265,20267,Tawsen,Koto,2016.0,446,sample_10_4000,4.5,1.5,0.5,1.0,3.0,0.5,ok,,google/gemma-4-E4B-it
+20269,20271,Blam’s,Que du sexe,2017.0,610,sample_10_4000,6.5,4.0,6.0,3.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+20270,20272,Bazoo,Notorious B.A.Z.,2017.0,499,sample_10_4000,6.5,4.5,5.5,3.0,5.0,2.5,ok,,google/gemma-4-E4B-it
+20289,20291,Les Anticipateurs,Céline,2017.0,260,sample_10_4000,4.5,1.5,5.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+20499,20501,Youssef Swatt’s,J’ai la mémoire qui pleure,2017.0,455,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+20536,20538,Lefa,Fais-le,2017.0,336,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+20621,20623,Gambino,GAMBINO#YOUYOU#2017,2017.0,378,sample_10_4000,5.5,3.0,3.5,2.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+20626,20628,Gérard Baste,Papa O’Rhum,2016.0,572,sample_10_4000,3.5,1.5,2.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+20890,20892,KeBlack,Buzz signature,2017.0,480,sample_10_4000,4.5,1.5,0.5,0.0,1.0,3.0,ok,,google/gemma-4-E4B-it
+20931,20933,Slim Lessio,Piña Colada,2017.0,434,sample_10_4000,3.5,0.5,2.5,2.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+20985,20987,OrelSan,Différent,2009.0,754,sample_10_4000,3.5,1.5,2.5,2.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+21116,21118,Key Largo,Peustu,2017.0,567,sample_10_4000,8.5,7.5,8.0,5.0,8.5,3.0,ok,,google/gemma-4-E4B-it
+21121,21123,Iron Sy,Président,,402,sample_10_4000,8.0,7.5,6.0,5.5,8.5,7.0,ok,,google/gemma-4-E4B-it
+21181,21183,Kalash,Yen a vla,2017.0,370,sample_10_4000,6.5,4.5,3.0,3.5,5.0,3.0,ok,,google/gemma-4-E4B-it
+21225,21227,Rim’K,Au Coeur Des Conflits,2007.0,581,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+21433,21435,Kekra,Celle-là,2017.0,402,sample_10_4000,3.5,1.5,1.0,2.5,2.0,0.0,ok,,google/gemma-4-E4B-it
+21437,21439,Fally Ipupa,Orgasy,2006.0,722,sample_10_4000,3.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+21558,21560,Soprano,Prélude du Phoenix,2017.0,388,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+21578,21580,Euphonik,"Tout va bien, je vais mal",2017.0,498,sample_10_4000,5.5,2.5,2.0,1.0,4.0,1.5,ok,,google/gemma-4-E4B-it
+21676,21678,Hugo TSR,La cage,2017.0,588,sample_10_4000,3.5,1.0,1.5,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+21726,21728,Sameer Ahmad,Un Amour Suprême (Partie 2),2017.0,244,sample_10_4000,3.5,1.5,2.5,0.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+21840,21842,Naza,Nada,2017.0,366,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+21895,21897,Jeune Ras,Buu,2017.0,391,sample_10_4000,3.0,0.0,2.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+21906,21908,Sadek,Maladie,2017.0,313,sample_10_4000,3.5,0.5,0.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+22062,22064,Sauveur Eloheem,Classe S (Freestyle),2017.0,173,sample_10_4000,6.5,4.0,5.5,5.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+22257,22259,Naps,Barrio,2017.0,410,sample_10_4000,6.5,4.5,5.5,5.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+22507,22509,OrelSan,Paradis,2017.0,385,sample_10_4000,3.5,0.5,0.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+22697,22699,Orus,Triangle d’Or,2017.0,528,sample_10_4000,6.5,3.0,4.5,1.5,6.0,3.5,ok,,google/gemma-4-E4B-it
+23079,23081,Kekra,Sans permis,2017.0,435,sample_10_4000,4.5,2.5,3.0,1.5,3.5,0.5,ok,,google/gemma-4-E4B-it
+23326,23328,Ichon,Demain,2017.0,760,sample_10_4000,5.5,3.0,4.5,1.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+23360,23362,Swenz,Moves,2017.0,472,sample_10_4000,5.5,3.0,4.0,2.5,5.0,4.5,ok,,google/gemma-4-E4B-it
+23481,23483,Alonzo,Dans le jeu,2017.0,567,sample_10_4000,4.5,2.5,3.0,2.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+23689,23691,Hayce Lemsi,Havana,2017.0,508,sample_10_4000,4.5,2.5,1.5,2.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+23700,23702,Grems,Fantomas,2017.0,284,sample_10_4000,6.5,4.0,5.5,3.0,5.0,3.5,ok,,google/gemma-4-E4B-it
+23794,23796,Retro X,Promenade des Anglais,2017.0,214,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+23804,23806,Butter Bullets,Sport,2017.0,399,sample_10_4000,3.1,0.2,1.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+24113,24115,Hippocampe Fou,Confessions intimes,2011.0,847,sample_10_4000,4.5,1.5,1.0,0.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+24134,24136,Vald,Lalala,2012.0,485,sample_10_4000,7.5,6.5,5.5,6.0,6.5,2.0,ok,,google/gemma-4-E4B-it
+24350,24352,Shinobi Squad,FREESTYLE JEU$,2017.0,505,sample_10_4000,7.5,6.5,7.0,5.5,7.0,4.0,ok,,google/gemma-4-E4B-it
+24465,24467,Rowjay,Mario Odyssey,2018.0,537,sample_10_4000,2.1,0.1,0.1,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+24568,24570,Sofiane,Cramé,2018.0,513,sample_10_4000,6.5,4.5,4.0,5.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+24657,24659,Alpha Wann,Steven Seagal,2014.0,372,sample_10_4000,5.5,3.0,4.5,1.0,5.0,1.0,ok,,google/gemma-4-E4B-it
+24684,24686,Mysa,La théorie du prétexte : Le cas Abd Al Malik - 1ère partie,2009.0,7352,long_edge,7.5,5.5,1.0,1.5,6.0,7.0,ok,,google/gemma-4-E4B-it
+24828,24830,Mysa,La théorie du prétexte : Le cas Abd Al Malik - 3ème partie,2009.0,7305,long_edge,8.5,7.0,1.0,2.0,7.5,6.5,ok,,google/gemma-4-E4B-it
+25202,25204,Louis Aoda,Fake,2013.0,453,sample_10_4000,4.5,2.0,0.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+25226,25228,$afia Bahmed-Schwartz,Fini l’été,2018.0,456,sample_10_4000,4.5,1.5,0.5,0.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+25243,25245,R1,R1 - Marche Arrière,2013.0,207,sample_10_4000,7.5,6.0,5.5,3.0,6.5,4.0,ok,,google/gemma-4-E4B-it
+25269,25271,Alrima,Urgence,2018.0,389,sample_10_4000,3.5,1.0,1.5,2.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+25355,25357,Louis Aoda,Anges & Démons,,259,sample_10_4000,4.5,2.0,1.5,0.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+25418,25420,Don Choa,Jusqu’au bout,2002.0,753,sample_10_4000,7.5,5.5,4.0,4.5,4.0,2.5,ok,,google/gemma-4-E4B-it
+25425,25427,Sinik,Carte postale,,298,sample_10_4000,6.5,4.5,4.0,5.5,5.0,2.0,ok,,google/gemma-4-E4B-it
+25457,25459,F.L.O. (BEL),Guerre des étoiles,2016.0,353,sample_10_4000,5.5,3.0,4.0,1.0,5.0,0.0,ok,,google/gemma-4-E4B-it
+25516,25518,Andy Luidje,100% Hype,2018.0,320,sample_10_4000,5.5,3.0,4.5,1.0,4.0,3.5,ok,,google/gemma-4-E4B-it
+25556,25558,Zaho,Ce qu’on veut,,700,sample_10_4000,3.5,1.0,1.5,1.5,2.5,0.5,ok,,google/gemma-4-E4B-it
+25627,25629,Alkpote,Trapézistes,2018.0,856,sample_10_4000,9.5,9.0,9.5,7.5,9.0,6.0,ok,,google/gemma-4-E4B-it
+25757,25759,VII,Sombre était la chanson,,395,sample_10_4000,3.1,0.2,0.1,0.1,0.3,0.0,ok,,google/gemma-4-E4B-it
+25799,25801,Mokless,Ma chance dans la chanson,2011.0,632,sample_10_4000,3.1,0.2,0.1,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+26139,26141,Zippo,Étincelle,2018.0,614,sample_10_4000,5.5,2.5,0.0,3.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+26310,26312,H-Tône,Écart,2018.0,471,sample_10_4000,3.1,0.2,0.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+26377,26379,T.I.S,Soulitude,2014.0,599,sample_10_4000,2.1,0.1,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+26386,26388,T.I.S,Résumé (Mon rap),2014.0,682,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.1,ok,,google/gemma-4-E4B-it
+26415,26417,GIMS,Les roses ont des épines,2018.0,374,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+26445,26447,Hotel Paradisio,Labyrinthe,2018.0,456,sample_10_4000,2.1,0.1,0.1,0.1,0.1,0.0,ok,,google/gemma-4-E4B-it
+26473,26475,Melan,C’est juste ca,2014.0,452,sample_10_4000,4.5,2.0,3.5,0.5,3.0,2.5,ok,,google/gemma-4-E4B-it
+26683,26685,DJ Lumi,Au jour le jour,2014.0,541,sample_10_4000,4.5,2.5,3.0,1.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+27004,27006,Niro,C’est pas grave,2018.0,569,sample_10_4000,5.5,3.0,3.5,1.0,4.5,1.5,ok,,google/gemma-4-E4B-it
+27091,27093,Oxmo Puccino,Black Popaye,2006.0,513,sample_10_4000,4.5,1.5,1.0,1.0,3.5,3.0,ok,,google/gemma-4-E4B-it
+27432,27434,404Billy,Dissidence,2018.0,351,sample_10_4000,4.5,2.5,1.5,1.0,3.0,1.5,ok,,google/gemma-4-E4B-it
+27782,27784,Demi Portion,L’industrie du risque,2018.0,295,sample_10_4000,3.5,0.5,1.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+27857,27859,DosPunto,La Guardia,2018.0,418,sample_10_4000,4.5,2.0,1.5,3.0,2.5,0.5,ok,,google/gemma-4-E4B-it
+27871,27873,Code 147,L’impasse,2009.0,1215,sample_10_4000,5.5,3.0,2.5,2.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+27929,27931,Kenyon,Hors-série #3 (Freestyle),2018.0,631,sample_10_4000,5.5,3.0,2.5,4.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+27976,27978,IAM,Second souffle,2003.0,502,sample_10_4000,3.5,1.0,0.5,1.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+28065,28067,La Cliqua,P.A.R.I.S.,1999.0,853,sample_10_4000,5.5,3.0,2.5,3.5,4.0,2.0,ok,,google/gemma-4-E4B-it
+28083,28085,XACTO,Mi Amor,2016.0,358,sample_10_4000,4.5,2.5,1.5,0.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+28125,28127,East,Mots vrais,1997.0,603,sample_10_4000,4.5,2.5,1.0,3.0,4.0,0.5,ok,,google/gemma-4-E4B-it
+28192,28194,Luv Resval,¥8,2018.0,235,sample_10_4000,5.5,3.0,3.5,4.5,3.0,1.0,ok,,google/gemma-4-E4B-it
+28262,28264,Vegedream,Laissé tomber,2018.0,355,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+28334,28336,Blasko (FRA),RAS,2017.0,679,sample_10_4000,6.5,4.0,3.5,4.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+28340,28342,La Rumeur,"Paris nous nourrit, Paris nous affame",2004.0,608,sample_10_4000,7.5,5.5,5.0,2.0,6.5,1.0,ok,,google/gemma-4-E4B-it
+28367,28369,Senamo,Poison bleu,2018.0,439,sample_10_4000,3.5,1.5,2.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+28409,28411,Dinos,Dinos - Freestyle Imany #PART2,2018.0,1131,sample_10_4000,5.5,3.0,3.5,1.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+28550,28552,Passi,Les meufs du show-biz,1997.0,760,sample_10_4000,6.5,3.5,5.5,1.0,4.0,1.5,ok,,google/gemma-4-E4B-it
+28690,28692,Gwad,Cheval à bascule,2014.0,445,sample_10_4000,3.1,0.2,0.5,0.1,1.5,0.0,ok,,google/gemma-4-E4B-it
+28863,28865,Gradur,Sheguey 5 (Escorte),2014.0,416,sample_10_4000,8.5,7.5,9.0,2.0,8.0,3.0,ok,,google/gemma-4-E4B-it
+28898,28900,Kemmler,Solide,2018.0,632,sample_10_4000,3.5,1.0,2.5,1.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+28987,28989,JuL,En attendant,2018.0,504,sample_10_4000,3.5,1.0,1.5,0.5,2.5,1.5,ok,,google/gemma-4-E4B-it
+29013,29015,L’Algérino,Tape dans le mille,2018.0,222,sample_10_4000,3.5,1.0,0.0,3.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+29078,29080,Maska,Sali,2018.0,460,sample_10_4000,4.5,2.0,2.5,0.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+29092,29094,Kool Shen,Vendredi 13,,302,sample_10_4000,4.5,2.0,1.5,2.5,3.0,1.0,ok,,google/gemma-4-E4B-it
+29118,29120,Zikxo,Temps 15,2018.0,687,sample_10_4000,4.5,2.5,4.0,1.0,3.5,1.5,ok,,google/gemma-4-E4B-it
+29198,29200,MC Solaar,Sauvez le monde,2003.0,513,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+29228,29230,DJ Kayz,Champagne,2018.0,353,sample_10_4000,3.0,0.0,1.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+29241,29243,Changerz,"Jeunes, coupables & libres",2018.0,573,sample_10_4000,4.5,1.5,3.0,1.0,3.5,0.5,ok,,google/gemma-4-E4B-it
+29381,29383,Toma,J’attendais,2006.0,392,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+29490,29492,Joey Starr,Carnival,2006.0,400,sample_10_4000,4.5,2.0,3.5,0.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+29556,29558,Lady Laistee,Pas de H...,1999.0,448,sample_10_4000,3.5,0.5,1.5,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+29593,29595,VII,Les années-lumière,2018.0,708,sample_10_4000,4.5,1.5,0.0,1.0,3.5,2.5,ok,,google/gemma-4-E4B-it
+29731,29733,Waltmann,D.D.E,2018.0,352,sample_10_4000,6.5,4.5,3.0,2.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+29788,29790,Kofs,Applaudissez-moi,2018.0,563,sample_10_4000,8.5,7.5,7.0,6.5,7.5,3.0,ok,,google/gemma-4-E4B-it
+29795,29797,MB,Puthomme,2018.0,447,sample_10_4000,5.5,3.0,2.5,2.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+30171,30173,Sheldon & Sanka,Rien savoir,2018.0,503,sample_10_4000,4.5,2.5,2.0,1.0,3.5,0.5,ok,,google/gemma-4-E4B-it
+30186,30188,Saad Lamjarred - سعد لمجرد,Casablanca,2018.0,301,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+30226,30228,Mayo,Cette année là,2018.0,495,sample_10_4000,7.5,6.5,6.0,4.0,6.5,1.0,ok,,google/gemma-4-E4B-it
+30364,30367,​​​​jäde (FRA),Mauvais Garçon,2018.0,197,sample_10_4000,2.1,0.1,0.1,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+30379,30382,Verso,Ça vient d’Paname,2018.0,464,sample_10_4000,6.5,4.0,7.5,2.0,5.5,3.0,ok,,google/gemma-4-E4B-it
+30519,30522,Disiz,Enfant des rues,2018.0,471,sample_10_4000,6.5,4.5,2.0,5.5,3.5,3.0,ok,,google/gemma-4-E4B-it
+30575,30578,Orgasmic & Fuzati,Le fluide,2014.0,451,sample_10_4000,3.5,1.0,3.0,0.5,2.5,0.5,ok,,google/gemma-4-E4B-it
+30669,30672,Lujipeka,Indochine,2018.0,499,sample_10_4000,3.1,0.2,1.5,0.0,1.1,0.0,ok,,google/gemma-4-E4B-it
+30855,30858,Tekilla,L’Age Adulte,2018.0,484,sample_10_4000,3.5,1.0,2.5,0.0,2.0,0.0,ok,,google/gemma-4-E4B-it
+30872,30875,Alaclair Ensemble,0 à 120,2018.0,522,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+31097,31101,Hornet La Frappe,J’ai pris le mic,2014.0,345,sample_10_4000,4.5,2.5,3.0,3.5,3.5,1.5,ok,,google/gemma-4-E4B-it
+31147,31151,TOM KINGUE,Virgo,,584,sample_10_4000,3.5,0.5,1.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+31191,31195,Le Klub des 7,Pouilleux Massacreur,2009.0,544,sample_10_4000,4.5,2.0,3.0,5.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+31345,31349,RTT Clan,Double dose,2015.0,350,sample_10_4000,5.5,3.0,4.0,2.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+31392,31396,VII,Pompéi,2018.0,496,sample_10_4000,5.5,3.0,0.0,1.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+31558,31562,Helix Jr,Waterboy,2018.0,288,sample_10_4000,3.1,0.2,0.0,0.1,1.5,0.0,ok,,google/gemma-4-E4B-it
+31629,31633,A2H,Cache-cache,2018.0,380,sample_10_4000,2.1,0.1,1.5,0.5,0.2,0.0,ok,,google/gemma-4-E4B-it
+31648,31652,Dany Dan,Rebel,2010.0,544,sample_10_4000,3.0,0.0,0.0,1.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+31722,31726,Mystik,Va leur dire,2002.0,386,sample_10_4000,2.1,0.1,0.2,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+31749,31753,Lombre (FRA),05-Le Seum,,274,sample_10_4000,5.5,3.0,3.5,2.0,2.5,1.0,ok,,google/gemma-4-E4B-it
+31863,31867,Zamdane,Affamé #1 - Shook,2018.0,644,sample_10_4000,5.5,3.0,6.5,2.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+31935,31939,Veysel,Bruder,2018.0,462,sample_10_4000,6.5,4.5,4.0,3.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+31999,32003,JuL,Come vai,2018.0,481,sample_10_4000,3.5,1.0,1.5,1.5,2.5,0.5,ok,,google/gemma-4-E4B-it
+32194,32198,Le Klub des 7,Injoignable,2006.0,119,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+32214,32218,Enima,Ridicule,2017.0,495,sample_10_4000,6.5,4.5,4.0,3.0,5.5,3.5,ok,,google/gemma-4-E4B-it
+32255,32259,Maes,Panamera,2018.0,277,sample_10_4000,3.5,1.0,1.5,0.5,2.0,0.0,ok,,google/gemma-4-E4B-it
+32328,32332,Doxx,Déni,2018.0,191,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+32344,32348,Hayce Lemsi,Phénomène,2018.0,632,sample_10_4000,4.5,2.0,3.5,3.0,4.0,1.0,ok,,google/gemma-4-E4B-it
+32383,32387,Wilson,Matrixé,2018.0,331,sample_10_4000,3.5,1.5,0.5,0.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+32452,32456,Tizzo & Shreez,Dragon,2018.0,614,sample_10_4000,5.5,3.0,4.0,2.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+32457,32461,Zaho,Ego,2018.0,422,sample_10_4000,3.5,0.5,0.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+32463,32467,OrelSan,Discipline,2018.0,481,sample_10_4000,6.5,4.5,5.5,3.5,6.0,2.0,ok,,google/gemma-4-E4B-it
+32543,32547,Mac Tyer,Marche ou crève,2018.0,449,sample_10_4000,5.5,3.0,2.5,2.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+32637,32641,Bazoo & Goune,Griffures,2014.0,342,sample_10_4000,6.5,4.0,5.5,3.0,6.0,2.5,ok,,google/gemma-4-E4B-it
+32693,32697,2TH,Double T,2018.0,791,sample_10_4000,4.5,1.5,1.0,0.5,3.5,2.0,ok,,google/gemma-4-E4B-it
+32774,32778,Mazoo,Place/bouger,2018.0,197,sample_10_4000,6.5,4.5,4.0,3.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+32779,32783,Jeune Ras,Chevrolet,2018.0,393,sample_10_4000,4.5,2.0,3.5,1.0,4.0,0.0,ok,,google/gemma-4-E4B-it
+32862,32866,L’Ordre Du Périph,Tout se paye,2018.0,456,sample_10_4000,6.5,4.0,5.5,5.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+32896,32900,Klub des Loosers,Freestyle 10 ans de Générations,,452,sample_10_4000,8.5,7.5,8.0,2.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+32960,32964,Furlax,Plug,2018.0,267,sample_10_4000,4.5,2.0,3.0,1.0,3.5,1.5,ok,,google/gemma-4-E4B-it
+33032,33036,Lomepal,Cinq doigts,2018.0,474,sample_10_4000,2.1,0.1,1.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+33077,33081,Djadja & Dinaz,Baraque,2017.0,191,sample_10_4000,3.5,1.0,1.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+33113,33117,Cinco,PeachTree Avenue,2018.0,343,sample_10_4000,5.5,3.0,4.5,1.5,4.0,3.5,ok,,google/gemma-4-E4B-it
+33287,33291,Zuukou Mayzie,Renoi mi Nippone,2018.0,374,sample_10_4000,6.5,4.5,4.0,0.0,6.0,5.5,ok,,google/gemma-4-E4B-it
+33324,33328,​DA Uzi,Concentration plein,2018.0,414,sample_10_4000,4.5,2.0,1.5,2.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+33326,33330,Shay,JGG,2024.0,442,sample_10_4000,6.5,4.5,6.0,2.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+33438,33442,Mr JL,"Relax, C’est Que D’la Musique",,541,sample_10_4000,3.0,0.0,1.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+33465,33469,Hotel Paradisio,Moto,2018.0,486,sample_10_4000,5.5,3.0,1.0,4.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+33760,33764,Wallace Cleaver,Blanc Cassé,2019.0,265,sample_10_4000,3.0,1.0,2.0,3.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+33967,33971,Miya,Laisse tomber,,124,sample_10_4000,3.5,1.5,0.5,0.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+34247,34251,Lord Esperanza,Believe,2019.0,364,sample_10_4000,3.5,1.0,0.0,1.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+34357,34361,Swift Guad,Vague à l’âme,2019.0,432,sample_10_4000,7.5,5.5,7.0,3.0,6.5,1.0,ok,,google/gemma-4-E4B-it
+34486,34490,El Matador,Ici ou là-bas,,518,sample_10_4000,3.5,0.5,0.5,0.0,1.5,1.0,ok,,google/gemma-4-E4B-it
+34569,34573,Lefa,Rêves de môme,2019.0,433,sample_10_4000,3.5,1.0,0.0,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+34628,34632,KeBlack,Ne m’en veux pas,2019.0,466,sample_10_4000,2.1,0.1,0.1,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+34726,34730,Chest,Gorgées,2019.0,638,sample_10_4000,5.5,3.0,2.5,1.0,6.5,1.0,ok,,google/gemma-4-E4B-it
+34829,34833,Yo.K,Guadalupé,2014.0,464,sample_10_4000,2.1,0.1,0.1,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+34914,34918,Moona,Moonlight,2019.0,577,sample_10_4000,3.5,1.5,0.5,2.0,3.0,0.5,ok,,google/gemma-4-E4B-it
+34993,34997,Espiiem,Pogo,2014.0,567,sample_10_4000,3.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+35057,35062,NOR,Des Zommes,,442,sample_10_4000,6.5,4.0,5.5,4.5,6.0,2.0,ok,,google/gemma-4-E4B-it
+35064,35069,NOR,Ciroc,,418,sample_10_4000,4.5,2.5,4.0,1.0,4.5,0.5,ok,,google/gemma-4-E4B-it
+35112,35117,Krilino,DZ Power,2019.0,576,sample_10_4000,4.5,2.5,1.5,3.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+35135,35140,Djadja & Dinaz,Possédé,2019.0,420,sample_10_4000,4.5,2.5,1.0,3.5,3.0,1.0,ok,,google/gemma-4-E4B-it
+35154,35159,Vin’s,Hidden Track,2014.0,469,sample_10_4000,6.5,4.0,3.0,4.5,6.0,1.0,ok,,google/gemma-4-E4B-it
+35190,35195,Sexion d’Assaut,Chroniques de la capitale,2007.0,736,sample_10_4000,4.5,2.0,3.5,1.5,3.0,1.0,ok,,google/gemma-4-E4B-it
+35209,35214,Beeby,Hiver 2019,2019.0,521,sample_10_4000,6.5,4.5,5.5,1.0,5.0,2.0,ok,,google/gemma-4-E4B-it
+35365,35370,Chanceko,Comme mon père,2019.0,239,sample_10_4000,3.5,1.5,0.5,0.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+35368,35373,Leto,Tendances,2018.0,704,sample_10_4000,5.5,3.0,3.5,3.0,3.5,3.0,ok,,google/gemma-4-E4B-it
+35388,35393,L’Entourage,Les rois,2014.0,685,sample_10_4000,5.5,3.0,5.0,3.5,5.5,1.0,ok,,google/gemma-4-E4B-it
+35489,35494,M.S.J.A,Pas Les Mêmes,2019.0,711,sample_10_4000,6.5,4.5,6.0,3.0,7.0,4.0,ok,,google/gemma-4-E4B-it
+35576,35581,Hache-P,Têtes de mûles,2019.0,618,sample_10_4000,7.5,5.5,7.0,3.0,6.5,4.0,ok,,google/gemma-4-E4B-it
+35779,35785,Arka,Cook,2019.0,418,sample_10_4000,7.5,6.5,6.0,4.0,7.0,1.0,ok,,google/gemma-4-E4B-it
+35797,35803,Bilal Hassani,Jaloux,2019.0,247,sample_10_4000,7.5,6.5,0.0,5.0,8.0,7.0,ok,,google/gemma-4-E4B-it
+35906,35912,LIM,Dans mon hall,,738,sample_10_4000,7.5,6.5,5.5,5.0,5.5,3.0,ok,,google/gemma-4-E4B-it
+36011,36017,Qhuit,Bibine Forever,,105,sample_10_4000,2.0,0.0,1.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+36094,36100,Alonzo,Kurt Cobain,2019.0,408,sample_10_4000,4.5,1.5,3.0,2.0,3.5,0.5,ok,,google/gemma-4-E4B-it
+36171,36177,Green Money,Contrôle technique,,294,sample_10_4000,5.5,3.0,4.0,3.5,4.5,3.0,ok,,google/gemma-4-E4B-it
+36354,36360,Vald,Freestyle chez STOEMP #6,2014.0,257,sample_10_4000,4.5,2.5,2.0,0.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+36392,36398,DJ Leska,Elle m’a fusillé,2019.0,419,sample_10_4000,3.0,0.0,2.0,1.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+36448,36454,Diam’s,Poussière,2009.0,761,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+36616,36622,Lord Esperanza,Comme ça,2019.0,409,sample_10_4000,2.1,0.1,0.1,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+36646,36652,Lord Esperanza,Château de sable,2019.0,431,sample_10_4000,3.5,1.0,0.0,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+36670,36676,Abou Debeing,Cette go,2019.0,499,sample_10_4000,3.0,0.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+36752,36758,Juicy P,G.R.I.G.N.Y,2014.0,252,sample_10_4000,9.0,9.5,7.5,9.0,8.5,9.0,ok,,google/gemma-4-E4B-it
+36826,36832,Akhenaton,Mots Blessés,2006.0,565,sample_10_4000,3.5,1.0,0.0,0.5,1.5,1.0,ok,,google/gemma-4-E4B-it
+36839,36845,Makala,Big Boy Mak,2019.0,514,sample_10_4000,7.5,6.5,5.5,4.0,8.0,2.0,ok,,google/gemma-4-E4B-it
+36868,36874,Les Grands Enfants,Lancel (Freestyle),2018.0,146,sample_10_4000,1.5,0.2,0.0,0.0,0.1,0.0,ok,,google/gemma-4-E4B-it
+36876,36882,DTF,Me Gusta,2019.0,444,sample_10_4000,4.5,2.0,3.0,3.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+36905,36911,Chilla,Dis-leur,2019.0,389,sample_10_4000,4.5,1.5,1.0,1.0,3.5,2.0,ok,,google/gemma-4-E4B-it
+36914,36920,Lady Laistee,Intro (Hip-hop Therapy),2002.0,86,sample_10_4000,3.5,1.5,0.0,1.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+36922,36928,Bilal Hassani,Over You,2019.0,304,sample_10_4000,3.5,1.0,2.5,0.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+36964,36970,Mazoo,Flamel,2019.0,440,sample_10_4000,4.5,1.5,2.5,0.5,4.0,0.0,ok,,google/gemma-4-E4B-it
+36990,36996,L’Allemand,J’sort plus,2019.0,582,sample_10_4000,5.5,3.0,2.5,3.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+37060,37066,DJ Weedim,Espoir,2019.0,552,sample_10_4000,7.5,6.5,4.0,5.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+37337,37343,Beni Snassen,Parabellum,2008.0,652,sample_10_4000,3.5,0.5,0.5,0.5,1.5,1.0,ok,,google/gemma-4-E4B-it
+37500,37506,Wojtek,Le Bateleur,2014.0,452,sample_10_4000,4.5,1.5,1.0,0.5,3.5,0.0,ok,,google/gemma-4-E4B-it
+37603,37609,KNLO,"Merci, pt. 2",2019.0,483,sample_10_4000,2.1,0.1,0.1,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+37676,37682,Lord Esperanza,"Freestyle ft Eden, Nelick, Haristone, Nueve Sid, Verso & Co",2019.0,1088,sample_10_4000,4.5,1.5,3.0,0.5,3.5,3.0,ok,,google/gemma-4-E4B-it
+37761,37767,Seven (FRA),Pourquoi t’en es là - Bonus,,607,sample_10_4000,4.5,2.5,3.0,1.5,3.5,2.0,ok,,google/gemma-4-E4B-it
+37796,37802,Hiro,Ma Monnaie,2019.0,393,sample_10_4000,5.5,3.0,6.5,1.0,5.0,0.0,ok,,google/gemma-4-E4B-it
+37858,37864,Alkpote,On part au charbon,2004.0,833,sample_10_4000,6.5,4.5,5.5,3.0,5.0,1.5,ok,,google/gemma-4-E4B-it
+38014,38020,Jarod,Ma Belle,2019.0,395,sample_10_4000,6.5,4.5,3.0,5.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+38338,38344,100 Blaze,Balec,2019.0,585,sample_10_4000,3.5,0.5,1.0,1.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+38706,38712,Klem Schen,FIX,2019.0,288,sample_10_4000,5.5,3.0,2.5,1.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+38843,38849,Squidji,Regarde-Moi Mourir,2018.0,115,sample_10_4000,6.5,4.0,5.5,3.0,4.5,2.0,ok,,google/gemma-4-E4B-it
+38885,38891,Hooss,Lunettes 2 ski,2019.0,467,sample_10_4000,3.5,1.0,2.5,1.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+38982,38988,LIM,Et ouais gros,,832,sample_10_4000,8.5,7.5,8.0,4.0,8.5,3.0,ok,,google/gemma-4-E4B-it
+39168,39174,Alkpote,91 Essonne,2009.0,1427,sample_10_4000,8.5,7.5,8.0,8.0,8.5,6.0,ok,,google/gemma-4-E4B-it
+39246,39252,Don Milli,Petite princesse,2019.0,346,sample_10_4000,3.5,1.5,0.5,3.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+39307,39313,Prince Waly,Le crime paie (part 2)*,,218,sample_10_4000,6.5,4.0,2.0,4.5,3.5,5.5,ok,,google/gemma-4-E4B-it
+39538,39544,Genius France [Archives],Le tour du monde en 80 clips (Partie 1),,480,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+39560,39566,L’Affaire,Matou,2011.0,150,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+39666,39672,Slim Lessio,Promis (Freestyle OKLM),2019.0,381,sample_10_4000,5.5,3.5,3.0,4.5,3.5,0.0,ok,,google/gemma-4-E4B-it
+39751,39757,Demon D.O.A.,Sans toi,2018.0,345,sample_10_4000,3.5,1.0,2.5,1.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+39794,39801,Krisy,You,2019.0,620,sample_10_4000,2.1,0.1,1.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+39881,39888,Lyonzon,MGP Gang,2018.0,161,sample_10_4000,6.5,4.0,3.0,3.5,6.0,1.0,ok,,google/gemma-4-E4B-it
+39967,39974,Farloski,Manigance,2019.0,233,sample_10_4000,3.5,1.0,1.5,0.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+40056,40063,Ateyaba,Freestyle Texte Exclusif - Session Freestyle Planète Rap #Tokyo,2013.0,134,sample_10_4000,6.5,4.0,5.5,1.0,5.0,3.0,ok,,google/gemma-4-E4B-it
+40089,40096,Louis Aoda,Amazonie,2019.0,243,sample_10_4000,5.5,3.0,2.0,0.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+40265,40272,Noname (FRA),Quattro,2019.0,418,sample_10_4000,6.5,4.0,3.5,3.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+40270,40277,Le Règlement,Le Prénom des Rappeurs,2019.0,120,sample_10_4000,1.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+40442,40449,KIK,Par habitude,2019.0,474,sample_10_4000,3.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+40577,40584,3010,00h,,262,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+40632,40639,DEF (FRA),Les mots mon essence,2012.0,436,sample_10_4000,3.1,1.2,1.5,0.5,2.8,1.0,ok,,google/gemma-4-E4B-it
+40756,40763,Mous-K,J’voulais,2019.0,300,sample_10_4000,3.5,1.0,0.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+40854,40861,Dany Dan,Rivières pourpres,2010.0,511,sample_10_4000,5.5,3.0,2.5,2.0,3.5,4.0,ok,,google/gemma-4-E4B-it
+40988,40995,Fadah,XTRM,2019.0,374,sample_10_4000,4.5,2.5,0.5,1.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+41139,41146,Maska,Freestyle 2K19,2019.0,170,sample_10_4000,6.5,5.5,4.0,6.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+41222,41229,Oligarshiiit,Encore une fois,2012.0,480,sample_10_4000,3.0,0.0,0.0,0.0,2.0,0.0,ok,,google/gemma-4-E4B-it
+41311,41318,Kalash,Weed (Outro),2019.0,143,sample_10_4000,2.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+41342,41349,Comar,MONEY TIME,,421,sample_10_4000,4.5,2.5,3.0,3.5,3.5,0.0,ok,,google/gemma-4-E4B-it
+41558,41565,Triplego,Te Bote,2019.0,284,sample_10_4000,5.5,3.0,2.5,1.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+41568,41575,Rocé (FRA),Le métèque,2006.0,636,sample_10_4000,3.5,0.5,0.5,0.0,1.5,1.0,ok,,google/gemma-4-E4B-it
+41600,41607,Beceith,Jour de fête,2019.0,276,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+41636,41643,Dibson,A la muerte,2019.0,614,sample_10_4000,6.5,4.5,4.0,5.5,5.0,3.0,ok,,google/gemma-4-E4B-it
+41701,41708,Akhenaton,Un brin de haine,1995.0,784,sample_10_4000,6.5,4.0,2.5,3.5,4.5,5.5,ok,,google/gemma-4-E4B-it
+41803,41810,Ichon,Litanie,2020.0,159,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+41815,41822,Roshi,De ouf,2019.0,577,sample_10_4000,5.5,3.0,3.5,2.5,4.0,3.0,ok,,google/gemma-4-E4B-it
+41897,41904,ICO,Caramel,2019.0,346,sample_10_4000,3.1,0.1,0.2,0.0,1.5,1.8,ok,,google/gemma-4-E4B-it
+41923,41930,Bené (FRA),Rio,2019.0,289,sample_10_4000,3.5,1.0,0.0,2.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+42047,42054,JMK$,Henny II,2019.0,235,sample_10_4000,3.5,1.5,2.0,2.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+42365,42372,Tawsen,Anaconda,2019.0,410,sample_10_4000,3.5,0.1,0.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+42708,42715,​sean,Paralysé,2019.0,229,sample_10_4000,5.5,3.0,3.5,4.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+42716,42723,​nelick,BIP BIP BIP,2019.0,397,sample_10_4000,3.5,1.0,1.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+42959,42966,Suzuya,Mes jours préférés sont les jours de pluie.,2019.0,424,sample_10_4000,5.5,3.0,2.0,2.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+42976,42983,La Cour,Punkstar,2019.0,524,sample_10_4000,3.1,0.2,0.1,0.3,1.5,0.0,ok,,google/gemma-4-E4B-it
+43072,43079,Grems,Dropname,2019.0,400,sample_10_4000,5.5,3.0,5.0,1.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+43226,43233,Kims La Rafale,Impala,2019.0,713,sample_10_4000,6.5,4.0,4.5,3.0,5.5,2.5,ok,,google/gemma-4-E4B-it
+43313,43320,Hunter,La même,2019.0,538,sample_10_4000,3.5,0.5,1.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+43379,43386,Black Kent,The Good Die Young (Remix),,611,sample_10_4000,5.5,3.0,2.5,4.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+43500,43507,Les Alchimistes,Mauvais djo,2020.0,288,sample_10_4000,3.5,1.0,2.5,0.5,2.0,0.0,ok,,google/gemma-4-E4B-it
+43757,43764,Bitsu,La vengeance est si froide,2020.0,359,sample_10_4000,9.5,9.5,9.0,8.5,9.0,8.0,ok,,google/gemma-4-E4B-it
+43787,43794,Perso,Démon,2020.0,357,sample_10_4000,6.5,4.0,3.5,3.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+43835,43842,Mairo,​kill bill,2020.0,554,sample_10_4000,4.5,1.5,2.0,2.5,4.0,3.0,ok,,google/gemma-4-E4B-it
+43847,43854,Jayden (FRA),Week end,2019.0,248,sample_10_4000,4.5,1.5,6.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+43882,43889,Lalcko,Prestiges et Collections,2007.0,575,sample_10_4000,3.5,1.5,1.0,0.5,2.5,3.0,ok,,google/gemma-4-E4B-it
+44018,44025,Carlson,Freestyle Carlson Rentre dans le TS,,684,sample_10_4000,4.5,1.5,1.0,2.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+44197,44204,Bosh,Cœur noir,2020.0,463,sample_10_4000,5.5,3.0,4.5,3.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+44412,44419,Akhenaton,J’aime le rap et le rap m’aime,2014.0,488,sample_10_4000,3.1,0.2,0.1,0.1,0.2,0.0,ok,,google/gemma-4-E4B-it
+44499,44506,Grödash,Brasil,2006.0,731,sample_10_4000,6.5,4.0,4.5,2.5,3.0,1.5,ok,,google/gemma-4-E4B-it
+44536,44543,AUSGANG,Ma complice,2020.0,363,sample_10_4000,4.5,1.5,0.5,4.0,3.5,2.0,ok,,google/gemma-4-E4B-it
+44575,44582,Kenti,CQMN,2020.0,298,sample_10_4000,3.5,1.5,0.5,3.0,3.0,1.0,ok,,google/gemma-4-E4B-it
+44603,44610,Waman,Daltonien,2020.0,335,sample_10_4000,3.5,0.5,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+44721,44728,IAM,Marseille la nuit,,940,sample_10_4000,4.5,2.5,3.0,1.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+44800,44807,MZ,Planète MZ,2014.0,743,sample_10_4000,7.5,6.0,7.0,4.5,7.0,5.5,ok,,google/gemma-4-E4B-it
+44961,44968,Odor,Brief,2020.0,515,sample_10_4000,5.5,3.0,4.5,1.5,4.0,2.0,ok,,google/gemma-4-E4B-it
+45077,45084,Octobre Rouge,Trou noir,2002.0,398,sample_10_4000,4.5,2.5,1.0,1.5,2.0,1.0,ok,,google/gemma-4-E4B-it
+45087,45094,Jelyh,Belle Histoire,2019.0,411,sample_10_4000,3.5,0.1,3.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+45098,45105,Gros Mo,Rouler #GZSC,2020.0,275,sample_10_4000,4.5,2.5,1.0,4.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+45148,45155,Petit Voyou,Règlement Mif Freestyle,2020.0,380,sample_10_4000,3.1,0.2,1.5,0.5,2.1,0.0,ok,,google/gemma-4-E4B-it
+45217,45224,Stupeflip,Le miracle,2005.0,44,sample_10_4000,1.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+45434,45442,YL,Larlar 3 (Copenhague),2020.0,498,sample_10_4000,7.5,6.5,6.0,5.5,6.5,2.0,ok,,google/gemma-4-E4B-it
+45549,45557,Kayna Samet,Je t’aimais,2014.0,294,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+45575,45583,Swift Guad,Maman pleure pas,,455,sample_10_4000,2.1,0.1,0.1,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+45804,45812,ISK,Toujours en vie,2020.0,560,sample_10_4000,6.5,4.5,3.0,6.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+45858,45866,JuL,Juliano mon pote,2019.0,8617,long_edge,8.5,7.5,7.0,6.5,8.0,4.0,ok,,google/gemma-4-E4B-it
+46004,46012,Popey,T’es con ou quoi ?,2020.0,481,sample_10_4000,7.5,5.5,4.0,6.0,8.5,1.0,ok,,google/gemma-4-E4B-it
+46242,46250,Junior Bvndo,Mon BB,2020.0,449,sample_10_4000,3.5,0.5,0.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+46327,46335,Meryl,La tâche,2020.0,505,sample_10_4000,6.5,4.5,2.0,5.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+46367,46375,Grems,Musée,2020.0,379,sample_10_4000,2.1,0.1,0.2,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+46522,46530,Nallas,La belle et l’ombre,2020.0,218,sample_10_4000,3.5,1.5,0.5,4.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+46602,46610,Veerus,Van Gogh,2020.0,611,sample_10_4000,3.5,1.0,1.5,3.0,2.5,0.5,ok,,google/gemma-4-E4B-it
+46609,46617,Sexion d’Assaut,On est à-l,2006.0,606,sample_10_4000,4.5,2.5,3.0,1.0,3.5,1.5,ok,,google/gemma-4-E4B-it
+46854,46862,Rounhaa,Tibolom,2020.0,493,sample_10_4000,3.5,1.0,1.5,1.5,4.0,0.5,ok,,google/gemma-4-E4B-it
+46935,46943,La Fouine,Krav Maga,,718,sample_10_4000,8.5,8.0,8.5,7.5,8.0,4.0,ok,,google/gemma-4-E4B-it
+47006,47014,Furlax,Lucifer,2020.0,315,sample_10_4000,4.5,2.0,1.5,3.0,1.0,3.5,ok,,google/gemma-4-E4B-it
+47066,47074,KPoint,Boule magique,2020.0,408,sample_10_4000,5.5,3.0,5.0,4.0,5.5,0.0,ok,,google/gemma-4-E4B-it
+47399,47407,Sobek Le Zini,Zini dans la fête,2018.0,587,sample_10_4000,7.5,6.5,6.0,5.5,7.0,4.0,ok,,google/gemma-4-E4B-it
+47554,47562,Houari,Tu change pour des sous,2020.0,315,sample_10_4000,3.5,1.0,1.5,2.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+47808,47816,Ol’ Kainry,Femme Du Monde,2007.0,525,sample_10_4000,2.1,0.1,0.1,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+47907,47915,Retro X,NEW YORK,2021.0,442,sample_10_4000,6.5,4.5,6.0,3.5,5.5,5.0,ok,,google/gemma-4-E4B-it
+47954,47962,Chily,Pétard balèze,2020.0,299,sample_10_4000,7.5,6.0,6.5,4.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+47979,47987,Bramsito,Criminel,2020.0,460,sample_10_4000,5.5,3.0,2.5,4.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+48083,48091,Guizmo,Normal,2011.0,428,sample_10_4000,6.5,4.5,4.0,4.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+48247,48255,JuL,J’suis pas parti,2020.0,525,sample_10_4000,5.5,3.0,4.5,3.5,4.0,1.5,ok,,google/gemma-4-E4B-it
+48303,48311,Sentin’l,Sur le périph,,414,sample_10_4000,3.1,0.2,0.1,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+48327,48335,Tiers,Mamadou,2020.0,525,sample_10_4000,4.5,2.0,0.0,1.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+48860,48869,Nessbeal,After,2010.0,376,sample_10_4000,3.5,0.5,3.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+48877,48886,Disiz,Reste en vie,2020.0,578,sample_10_4000,5.5,2.0,1.0,3.5,3.0,1.5,ok,,google/gemma-4-E4B-it
+48902,48911,King Doudou,Petit Nez,2020.0,412,sample_10_4000,4.5,2.5,4.0,3.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+48943,48952,Squalid,Perdu,2020.0,612,sample_10_4000,3.1,0.2,1.5,0.5,1.8,0.0,ok,,google/gemma-4-E4B-it
+49029,49038,WarEnd,Virus,2020.0,526,sample_10_4000,4.5,2.5,2.0,0.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+49085,49094,Grand Corps Malade,Derrière le brouillard,2020.0,435,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+49461,49470,Dawg Sinatra,Motorola,2020.0,320,sample_10_4000,7.5,6.5,6.0,6.5,7.0,5.5,ok,,google/gemma-4-E4B-it
+49532,49541,L’Allemand,Nos rêves,2020.0,258,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+49715,49724,Denzo,Booska Atroce,2020.0,327,sample_10_4000,6.5,4.0,6.0,2.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+50140,50149,Booba,Billets violets,2015.0,296,sample_10_4000,6.5,4.5,5.5,3.5,6.0,2.5,ok,,google/gemma-4-E4B-it
+50197,50206,Diomay,Paradise,2004.0,630,sample_10_4000,2.1,0.1,0.5,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+50199,50208,Nessbeal,Un featuring avec la haine,,659,sample_10_4000,6.5,4.0,3.5,3.0,5.5,2.0,ok,,google/gemma-4-E4B-it
+50214,50223,Oxmo Puccino,Jamais quand il faut,2014.0,330,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+50217,50226,Bana C4,Volonté,2011.0,495,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+50220,50229,Bana C4,Espoir,2014.0,360,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+50260,50269,Lacrim,Kadyrov,2020.0,672,sample_10_4000,8.5,7.5,8.0,7.0,8.0,3.0,ok,,google/gemma-4-E4B-it
+50323,50332,Roni0Block,Trafic #2 (Chaussure),2020.0,284,sample_10_4000,6.5,4.5,6.0,4.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+50349,50358,Fresh laDouille,La Douille #2,2020.0,725,sample_10_4000,7.5,6.5,4.0,7.0,6.0,2.0,ok,,google/gemma-4-E4B-it
+50383,50392,Les Grands Enfants,Cheval23,2017.0,504,sample_10_4000,3.1,0.1,0.1,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+50546,50555,Squidji,Patience,2019.0,273,sample_10_4000,4.5,2.5,1.5,3.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+50667,50676,Canardo,Yé vais tous vous niquer,,180,sample_10_4000,5.5,3.5,4.5,1.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+50732,50741,Hooss,Paire 2 TN,2014.0,418,sample_10_4000,7.5,6.0,6.5,3.0,7.0,4.0,ok,,google/gemma-4-E4B-it
+50855,50864,Luidji,Nympho,,471,sample_10_4000,8.5,7.5,8.0,1.0,8.0,5.0,ok,,google/gemma-4-E4B-it
+50968,50977,13 Organisé,L’étoile sur le maillot,2020.0,1234,sample_10_4000,7.5,6.5,5.5,5.0,6.0,3.0,ok,,google/gemma-4-E4B-it
+51031,51040,Bana C4,Lettre au paradis,2013.0,261,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+51537,51546,Squalid,Oasis (Freestyle),2020.0,636,sample_10_4000,3.5,1.5,2.0,2.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+51619,51628,LauCarré,Différents,2020.0,537,sample_10_4000,3.5,0.5,0.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+51686,51695,EGZAGONE,SOUPLESSE #1,2020.0,927,sample_10_4000,6.5,4.5,5.5,5.0,6.0,2.0,ok,,google/gemma-4-E4B-it
+51743,51752,Deen Burbigo,GRAND-PÈRE,2020.0,522,sample_10_4000,3.5,0.5,1.5,0.5,1.5,0.5,ok,,google/gemma-4-E4B-it
+52224,52233,Tengo John,Misanthropie,2013.0,495,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+52443,52452,Souldia & Tizzo,FAM,2020.0,512,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+52463,52472,Kaine (FRA),Benz,2020.0,698,sample_10_4000,6.5,4.5,5.5,2.0,6.0,2.5,ok,,google/gemma-4-E4B-it
+52577,52586,Django,S/O le Flem,2020.0,599,sample_10_4000,7.5,6.5,3.0,3.5,6.0,7.0,ok,,google/gemma-4-E4B-it
+52822,52831,JEUNESAINT,Sexfriend,2020.0,195,sample_10_4000,3.5,1.0,4.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+52891,52900,Misa (FRA),200%,2020.0,554,sample_10_4000,3.5,1.0,1.5,1.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+52945,52954,Empty7,Demain,2020.0,272,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+52979,52988,Biaziouka,Plug,2020.0,368,sample_10_4000,3.5,0.5,0.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+52982,52991,Noir Lotus,Rêverie : Phase 1,2020.0,578,sample_10_4000,4.5,2.0,2.5,1.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+53128,53137,Unité,Unité,2020.0,446,sample_10_4000,2.1,0.1,0.1,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+53172,53181,JuL,Mother Fuck,2020.0,589,sample_10_4000,8.5,7.5,8.0,7.0,7.5,3.0,ok,,google/gemma-4-E4B-it
+53188,53197,Swift Guad,Le point,,525,sample_10_4000,5.5,3.0,4.0,2.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+53351,53360,Roshi,Bouteille à la mer,2020.0,344,sample_10_4000,4.5,2.0,3.5,1.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+53381,53390,Doxx,Course au paradis,2020.0,294,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+53535,53544,Serane,DeejaySammy,2020.0,378,sample_10_4000,4.5,2.5,3.5,0.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+53606,53615,Sokuu,00h00,2020.0,392,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+53617,53626,Muddy Monk,Balade,,325,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+53837,53846,Leck,Triumphal,,538,sample_10_4000,4.5,2.0,1.5,1.0,3.5,3.0,ok,,google/gemma-4-E4B-it
+53876,53885,Monsieur Nov,Pardonne-moi,2020.0,387,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+53881,53890,Nekfeu,À la trappe,2011.0,464,sample_10_4000,3.5,1.0,1.5,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+53883,53892,EGZAGONE,Danger,2020.0,371,sample_10_4000,7.5,6.5,7.0,4.0,7.0,2.0,ok,,google/gemma-4-E4B-it
+53967,53976,Vinss,Lunali,2020.0,207,sample_10_4000,2.5,0.5,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+54039,54048,Beeby,Ciel gris,2020.0,609,sample_10_4000,5.5,3.0,4.5,3.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+54143,54152,Alpha Wann,​pistons vs pacers,2020.0,622,sample_10_4000,4.5,2.5,1.5,3.0,2.0,1.0,ok,,google/gemma-4-E4B-it
+54500,54509,La Fève,PIÈGE,2020.0,337,sample_10_4000,2.5,0.5,0.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+54581,54590,Zkr,Freestyle Libérable,2019.0,345,sample_10_4000,3.5,1.5,2.0,2.5,2.5,0.5,ok,,google/gemma-4-E4B-it
+54659,54668,Mister You,DML,2021.0,544,sample_10_4000,6.5,4.0,4.5,2.5,5.5,3.0,ok,,google/gemma-4-E4B-it
+54940,54949,Nahir,Wanted,2019.0,643,sample_10_4000,6.5,4.0,4.5,3.5,5.5,1.0,ok,,google/gemma-4-E4B-it
+54996,55005,Zeu,Y’en a,2021.0,193,sample_10_4000,5.5,3.5,4.5,2.0,5.0,1.0,ok,,google/gemma-4-E4B-it
+55116,55125,SCH,Freestyle Rec. 118,2019.0,649,sample_10_4000,7.5,6.5,6.0,5.5,7.0,3.0,ok,,google/gemma-4-E4B-it
+55542,55552,Hugo TSR,Plaisirs tristes,2021.0,572,sample_10_4000,3.5,1.0,2.5,0.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+55569,55579,DNDX,BALKANY,2021.0,312,sample_10_4000,5.5,3.0,3.5,1.0,5.0,1.0,ok,,google/gemma-4-E4B-it
+55612,55622,Hustla,Chelou,2015.0,298,sample_10_4000,7.5,6.0,5.5,4.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+55682,55692,Hatik,À ton bras,2021.0,301,sample_10_4000,3.5,0.5,1.5,1.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+55694,55704,Mansfield.TYA,Une danse de mauvais goût,2021.0,413,sample_10_4000,3.5,0.5,0.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+55733,55743,Les Fourmis,Travaux,2021.0,656,sample_10_4000,3.0,0.0,1.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+55881,55891,Sat l’Artificier,C’est chaud (remix),2010.0,845,sample_10_4000,7.5,6.5,6.0,5.5,6.5,5.0,ok,,google/gemma-4-E4B-it
+55923,55933,Abis,Gangsta,,856,sample_10_4000,7.5,5.5,3.0,5.0,5.5,2.0,ok,,google/gemma-4-E4B-it
+55929,55939,Juice Wasta,Murder Problème,2021.0,285,sample_10_4000,3.5,1.0,2.5,1.5,2.0,0.0,ok,,google/gemma-4-E4B-it
+55960,55970,Alonzo,FREESTYLE TOUT EST GRIS,2021.0,446,sample_10_4000,3.5,1.0,2.5,2.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+56020,56030,Swift Guad,Chronique Ordinaire,,868,sample_10_4000,6.5,3.5,2.0,2.5,4.5,2.0,ok,,google/gemma-4-E4B-it
+56072,56082,Lous and The Yakuza,Je ne sais pas,2021.0,477,sample_10_4000,3.0,0.0,1.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+56089,56099,Peet (BEL),17,2021.0,489,sample_10_4000,2.1,0.1,0.2,0.0,0.1,0.0,ok,,google/gemma-4-E4B-it
+56147,56157,Gradubid,Bien et mal,,562,sample_10_4000,5.5,3.0,4.5,3.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+56148,56158,Imhotep,Le retour du naturel (Ital Session),2007.0,794,sample_10_4000,5.5,2.0,3.0,3.5,4.0,1.5,ok,,google/gemma-4-E4B-it
+56355,56365,S2EDY,C’est la vie,2021.0,546,sample_10_4000,8.5,7.5,7.0,7.0,8.0,2.0,ok,,google/gemma-4-E4B-it
+56402,56412,Djadja & Dinaz,Ancolie,2021.0,485,sample_10_4000,4.5,2.0,1.0,3.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+56564,56574,Hunter,Normes,2021.0,485,sample_10_4000,3.5,1.0,2.5,1.5,2.0,1.0,ok,,google/gemma-4-E4B-it
+56688,56698,Alpha 5.20,Entre l’Amour et la Haine,,343,sample_10_4000,7.5,6.0,3.0,5.5,5.0,7.0,ok,,google/gemma-4-E4B-it
+56780,56790,Southlove,​crash bandicoot,2020.0,318,sample_10_4000,7.5,5.5,7.0,4.0,6.5,5.0,ok,,google/gemma-4-E4B-it
+56788,56798,Svinkels,Série Noire III,2021.0,675,sample_10_4000,3.5,1.0,2.5,0.5,3.0,1.5,ok,,google/gemma-4-E4B-it
+56812,56822,Roro La Meute,La meute 5,,383,sample_10_4000,7.5,6.5,7.0,6.0,7.5,3.0,ok,,google/gemma-4-E4B-it
+56966,56976,HAKAI,Shorty,2021.0,467,sample_10_4000,3.5,0.5,1.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+56979,56989,Nakk Mendosa,On s’reverra là haut,,636,sample_10_4000,3.5,1.0,1.5,1.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+57132,57142,H JeuneCrack,Fausse cocaïne,2021.0,437,sample_10_4000,5.5,3.0,1.5,4.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+57165,57175,Lucio Bukowski,OUJDAT,2021.0,374,sample_10_4000,4.5,2.0,3.0,0.5,4.0,1.5,ok,,google/gemma-4-E4B-it
+57458,57468,Sobek Le Zini,Fusil,2021.0,531,sample_10_4000,7.5,5.5,4.0,6.5,6.0,2.0,ok,,google/gemma-4-E4B-it
+57596,57606,White N (FRA),EN ÉQUIPE,2021.0,568,sample_10_4000,3.5,1.0,1.5,2.5,2.0,1.0,ok,,google/gemma-4-E4B-it
+57622,57632,Susanoô,Toussasaret,2021.0,201,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+57718,57728,Asad,Club,2021.0,459,sample_10_4000,5.5,3.0,3.5,1.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+57729,57739,​menace Santana,Full menace,2021.0,304,sample_10_4000,7.5,6.5,6.0,7.0,7.5,3.0,ok,,google/gemma-4-E4B-it
+57763,57773,Cookiesan,Esprit Shonen,2021.0,580,sample_10_4000,3.5,0.1,0.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+57792,57802,Carré rouge,Le Cash,2001.0,880,sample_10_4000,7.5,5.5,6.0,3.0,6.5,2.0,ok,,google/gemma-4-E4B-it
+57837,57847,Yonidas,Instinct,2021.0,477,sample_10_4000,3.5,0.5,2.0,1.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+58061,58071,Ashh,💔 (extrait de twitter)*,,298,sample_10_4000,5.5,3.0,3.5,1.0,3.0,2.5,ok,,google/gemma-4-E4B-it
+58072,58082,Jewel Usain,T’avais des rêves,2021.0,583,sample_10_4000,3.5,1.5,2.0,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+58293,58303,Yuri Online,J’ai pas réussi à dormir pack,2020.0,61,sample_10_4000,6.0,4.0,3.0,0.0,5.0,7.0,ok,,google/gemma-4-E4B-it
+58372,58382,Daba,Tant de fois,2021.0,313,sample_10_4000,2.1,0.1,2.5,0.1,0.5,0.0,ok,,google/gemma-4-E4B-it
+58544,58554,Jeff Le Nerf,For My People Music (Allroadz Music),2005.0,808,sample_10_4000,3.5,1.5,3.0,1.0,4.5,0.5,ok,,google/gemma-4-E4B-it
+58551,58561,Madrane,Ici c’est Paris,2021.0,653,sample_10_4000,6.5,4.5,4.0,6.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+58594,58604,RD 1.9,Frank Lucas,2021.0,337,sample_10_4000,7.5,6.0,6.5,5.5,7.0,5.0,ok,,google/gemma-4-E4B-it
+58649,58659,So La Lune,Diagnostic,2021.0,364,sample_10_4000,4.5,2.5,1.5,1.0,2.5,2.0,ok,,google/gemma-4-E4B-it
+58723,58733,Mandyspie,Kilowat,2021.0,454,sample_10_4000,6.5,4.0,4.5,2.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+59088,59098,Marwa Loud,Beau parleur,2021.0,344,sample_10_4000,3.5,0.5,1.5,0.0,4.5,0.0,ok,,google/gemma-4-E4B-it
+59386,59396,Hugo TSR,Génération Shit Et Grecs Frites,2007.0,1046,sample_10_4000,6.5,4.0,4.5,1.5,5.5,3.0,ok,,google/gemma-4-E4B-it
+59443,59453,Kodgy,Bby no stress,2021.0,233,sample_10_4000,3.0,0.0,1.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+59521,59531,Leto,All Eyez On Me,2021.0,510,sample_10_4000,7.5,6.5,4.0,7.0,6.0,2.0,ok,,google/gemma-4-E4B-it
+59636,59646,Cheval Blanc,Cauchemar,2021.0,384,sample_10_4000,2.1,0.2,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+59733,59743,Dawg Sinatra,Gogo Yubari,2021.0,481,sample_10_4000,7.5,6.0,8.0,5.5,7.0,3.0,ok,,google/gemma-4-E4B-it
+59824,59834,Sirap,Les anges ont des yeux 2,2021.0,339,sample_10_4000,2.1,0.1,2.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+60079,60089,Nneka,Shining Star,2012.0,350,sample_10_4000,2.1,0.1,0.0,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+60120,60130,Bricksy & 3g,Lens,2021.0,408,sample_10_4000,4.5,2.0,3.0,1.0,3.5,1.5,ok,,google/gemma-4-E4B-it
+60123,60133,Bricksy & 3g,Une libellule,2021.0,283,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+60248,60258,Josman,Señorita,2021.0,372,sample_10_4000,3.5,0.1,1.5,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+60288,60298,Lefa,*J’balance,,115,sample_10_4000,3.5,1.5,0.5,0.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+60344,60354,Niro,Sale môme,2021.0,577,sample_10_4000,5.5,3.0,4.5,3.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+60483,60493,Key Largo,Noche,2021.0,255,sample_10_4000,5.5,3.0,6.5,2.0,5.0,1.0,ok,,google/gemma-4-E4B-it
+60583,60593,Jok’Air,NAKAMURA,2021.0,296,sample_10_4000,3.5,1.0,3.0,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+60723,60733,Alpha 5.20,Les gangsters ne dansent pas,,462,sample_10_4000,7.5,6.5,5.5,5.0,7.0,5.5,ok,,google/gemma-4-E4B-it
+60797,60807,Alpha Wann,F.F.F,2015.0,670,sample_10_4000,3.5,0.5,2.5,0.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+60872,60882,Tuerie,Tiroir bleu,2021.0,514,sample_10_4000,7.5,6.5,5.5,3.0,5.0,4.0,ok,,google/gemma-4-E4B-it
+60913,60923,Nusky & Dante Sito,Le cœur,2021.0,492,sample_10_4000,3.5,1.0,2.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+60987,60997,Cinco,Monsters,2021.0,592,sample_10_4000,4.5,2.5,1.5,4.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+61170,61180,Médine,1 minute de...,,299,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+61244,61254,Josman,Energy Flow*,,452,sample_10_4000,5.5,3.0,4.0,2.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+61292,61302,Jearth,évidemment,2021.0,254,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+61546,61556,Giacomo,Fauve,2021.0,316,sample_10_4000,3.5,1.5,1.0,2.0,3.0,0.5,ok,,google/gemma-4-E4B-it
+61558,61568,Octobre Rouge,Bruits de chiottes,2004.0,512,sample_10_4000,7.5,6.5,7.0,3.0,8.0,4.0,ok,,google/gemma-4-E4B-it
+61567,61577,Mala,Appelle moi 11.09,2011.0,505,sample_10_4000,6.5,4.0,4.5,3.5,5.5,3.0,ok,,google/gemma-4-E4B-it
+61589,61599,Stupeflip,Le Détectera-t-on ?,,446,sample_10_4000,3.0,0.0,2.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+61604,61614,Dicidens,De larmes et de sang,2000.0,873,sample_10_4000,6.5,4.5,2.5,3.0,4.0,5.5,ok,,google/gemma-4-E4B-it
+61610,61620,​joysad,Check check,2021.0,409,sample_10_4000,2.1,0.1,0.5,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+61727,61737,Neg’ Marrons,Donne-leur la vibe,2004.0,1105,sample_10_4000,3.5,1.0,1.5,1.5,3.0,1.0,ok,,google/gemma-4-E4B-it
+61874,61884,Worms-T,Bipolaire,2015.0,499,sample_10_4000,8.5,7.5,8.0,7.0,8.5,4.0,ok,,google/gemma-4-E4B-it
+61922,61932,PSO Thug,Mexico,2015.0,351,sample_10_4000,8.5,7.5,8.0,8.0,7.0,5.0,ok,,google/gemma-4-E4B-it
+62012,62022,Take A Mic,J’emmènerai mon art,2014.0,530,sample_10_4000,3.0,1.0,1.0,2.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+62188,62198,Furlax,Adrénaline,2021.0,274,sample_10_4000,5.5,3.0,8.0,1.0,3.5,4.0,ok,,google/gemma-4-E4B-it
+62310,62320,K-Rhyme Le Roi,La pression,1998.0,772,sample_10_4000,4.5,1.5,2.5,2.0,3.5,1.0,ok,,google/gemma-4-E4B-it
+62360,62370,Naps,Avengers,2021.0,536,sample_10_4000,3.5,1.5,2.0,2.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+62626,62636,Mic-Pro,La leçon,2018.0,490,sample_10_4000,5.5,3.0,3.5,1.0,6.5,1.5,ok,,google/gemma-4-E4B-it
+62666,62676,Maxence,Banquise,2021.0,304,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+62694,62704,Zesau,Marteau,2021.0,248,sample_10_4000,3.5,1.0,0.0,1.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+62704,62714,B.B. Jacques,Au revoir bb,2021.0,540,sample_10_4000,3.1,0.2,2.5,0.1,1.5,0.0,ok,,google/gemma-4-E4B-it
+62743,62753,Dmh (BEL),Quartiers Nord 3 / Secteur,2021.0,400,sample_10_4000,7.5,6.5,6.0,2.0,6.5,4.0,ok,,google/gemma-4-E4B-it
+62890,62900,Veust,Repeat,2021.0,347,sample_10_4000,4.5,2.5,3.0,3.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+62952,62962,Dosseh,Dernier mot,2015.0,331,sample_10_4000,7.5,6.5,8.0,2.0,7.0,6.0,ok,,google/gemma-4-E4B-it
+62971,62981,S.Pri Noir,A380,2015.0,310,sample_10_4000,8.5,7.5,6.0,8.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+63079,63089,La Smala,Freestyle AB,2015.0,1383,sample_10_4000,6.5,4.5,4.0,3.0,7.0,3.5,ok,,google/gemma-4-E4B-it
+63170,63180,Fa2L,Interlude,2015.0,218,sample_10_4000,6.5,4.0,2.0,3.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+63195,63205,Smoker,Favori,2013.0,608,sample_10_4000,5.5,3.0,4.0,3.5,6.0,1.0,ok,,google/gemma-4-E4B-it
+63294,63304,Deadi,Plus ou moins,2021.0,720,sample_10_4000,4.5,2.0,1.5,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+63425,63435,Saamou Skuu,Drill Of France 2,2021.0,464,sample_10_4000,6.5,4.5,4.0,4.0,5.5,2.0,ok,,google/gemma-4-E4B-it
+63773,63783,Sinik,Dangereux,2009.0,558,sample_10_4000,8.5,7.5,6.0,8.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+64053,64063,S-Crew,Métamorphose,2012.0,778,sample_10_4000,7.5,5.5,6.5,3.0,6.0,3.5,ok,,google/gemma-4-E4B-it
+64147,64157,Christophe Maé,Mon père spirituel,2007.0,223,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+64200,64210,Stupeflip,Temps Passé,,26,sample_10_4000,3.5,1.0,0.0,0.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+64307,64317,Souldia,King size,2021.0,469,sample_10_4000,4.5,2.0,1.0,1.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+64336,64346,Retro X,BOSCH,2021.0,307,sample_10_4000,8.5,7.5,6.0,4.0,8.0,9.0,ok,,google/gemma-4-E4B-it
+64337,64347,Soklak,Sonore cyanure,2006.0,610,sample_10_4000,6.5,3.0,2.5,1.5,3.5,0.5,ok,,google/gemma-4-E4B-it
+64383,64393,Georgio,Joy Division,2021.0,487,sample_10_4000,4.5,2.5,0.0,1.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+64472,64482,Ninho,La maison que je voulais,2021.0,741,sample_10_4000,6.5,4.5,4.0,5.5,5.0,3.0,ok,,google/gemma-4-E4B-it
+64589,64599,Titai,Tout le temps,2021.0,563,sample_10_4000,6.5,4.0,3.0,2.5,5.5,5.0,ok,,google/gemma-4-E4B-it
+64678,64688,Sokuu,Sourire un peu mieux,2021.0,369,sample_10_4000,3.5,1.0,2.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+64717,64727,Popey,Viola,2021.0,605,sample_10_4000,7.5,6.5,4.0,7.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+64723,64733,​menace Santana,Fais un voeu !,2021.0,677,sample_10_4000,6.5,4.5,5.5,4.0,5.0,1.5,ok,,google/gemma-4-E4B-it
+64727,64737,​menace Santana,La petite voix !,2021.0,112,sample_10_4000,4.5,2.0,3.0,4.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+64937,64947,Flynt,La balade des indépendants (Remix),2015.0,1272,sample_10_4000,4.5,1.5,1.0,0.5,4.0,2.0,ok,,google/gemma-4-E4B-it
+65018,65028,Malty 2BZ,Drill 6,2021.0,270,sample_10_4000,7.5,6.5,7.0,5.5,6.0,3.0,ok,,google/gemma-4-E4B-it
+65026,65036,Mano Leyra,Comme le christ,2021.0,535,sample_10_4000,7.5,6.5,5.5,4.0,6.0,2.0,ok,,google/gemma-4-E4B-it
+65140,65150,Loto & Riski,OnlyFans,2021.0,376,sample_10_4000,7.5,6.5,7.0,2.0,8.0,4.5,ok,,google/gemma-4-E4B-it
+65373,65383,FXLL,0 Courtoisie,2021.0,444,sample_10_4000,5.5,3.0,2.5,4.0,4.5,3.5,ok,,google/gemma-4-E4B-it
+65476,65486,Slimka,Seven,2021.0,400,sample_10_4000,3.5,0.5,2.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+65486,65496,Ratu$ (FRA),NOMBRE 38,2021.0,573,sample_10_4000,6.5,4.0,6.0,3.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+66130,66140,Deen Burbigo,Couteau suisse,2012.0,605,sample_10_4000,6.5,4.5,3.0,5.5,7.0,3.5,ok,,google/gemma-4-E4B-it
+66308,66318,SOPA,† - La croix,2022.0,382,sample_10_4000,5.5,3.0,4.0,3.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+66606,66616,Achile,Hector,2022.0,482,sample_10_4000,2.5,0.5,0.0,1.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+66861,66871,Kaza,10 millions,2022.0,565,sample_10_4000,2.1,0.2,0.1,0.1,0.1,0.0,ok,,google/gemma-4-E4B-it
+66936,66946,Jee Well,Touche Pas Ma Pimp (TPMP),2022.0,377,sample_10_4000,4.5,2.0,1.5,4.0,3.5,2.5,ok,,google/gemma-4-E4B-it
+66943,66953,Dinor Rdt,Inox Birthday,2022.0,368,sample_10_4000,3.0,0.0,1.0,0.0,2.0,0.0,ok,,google/gemma-4-E4B-it
+67007,67017,Werenoi,Téléphone*,2022.0,223,sample_10_4000,6.5,4.5,6.0,3.0,6.5,1.0,ok,,google/gemma-4-E4B-it
+67017,67027,Gianni,Avant la fin,2022.0,461,sample_10_4000,4.5,1.5,1.0,2.5,1.5,2.0,ok,,google/gemma-4-E4B-it
+67169,67179,$ouley,Cake,2021.0,248,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+67240,67250,Rimkus,C’est pas le jour,2022.0,562,sample_10_4000,6.5,4.0,5.5,3.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+67242,67252,Rimkus,Nezuko,2022.0,368,sample_10_4000,3.5,0.5,1.5,2.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+67262,67272,ISHA,FIFA,2022.0,257,sample_10_4000,3.5,1.0,3.0,3.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+67470,67480,Josman,ANELKA,2022.0,438,sample_10_4000,3.5,0.5,2.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+67486,67496,Kodes,Jack,2022.0,531,sample_10_4000,4.5,1.5,3.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+67703,67713,Youri,D32,2022.0,254,sample_10_4000,6.5,4.0,7.5,1.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+67736,67746,GEAVN,Juninho,2017.0,556,sample_10_4000,6.5,4.5,5.5,5.5,6.0,1.0,ok,,google/gemma-4-E4B-it
+68095,68105,Roshi,Voile troué,2022.0,525,sample_10_4000,4.5,1.5,2.0,0.5,2.5,2.0,ok,,google/gemma-4-E4B-it
+68266,68276,Sadandsolo & Skuna,Slide,2022.0,440,sample_10_4000,3.5,1.5,2.0,2.5,3.0,1.0,ok,,google/gemma-4-E4B-it
+68421,68431,Lil Euphon,Médocs,2022.0,315,sample_10_4000,5.5,3.0,2.5,3.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+68545,68555,Kalash,Anesthésie (Outro),2022.0,208,sample_10_4000,4.5,2.0,1.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+68595,68605,Rvhim,Vide,2022.0,326,sample_10_4000,4.5,2.0,3.5,1.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+68855,68865,Yuri Online,EVA00,,524,sample_10_4000,4.5,2.5,3.0,1.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+69037,69047,Lacrim,Outro (Faites entrer Lacrim),2012.0,416,sample_10_4000,6.5,4.5,4.0,3.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+69096,69106,Nakry,Je l’emmène,2022.0,298,sample_10_4000,3.5,1.0,0.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+69234,69244,Rounhaa,ICE,2022.0,514,sample_10_4000,3.5,1.5,0.5,3.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+69477,69487,B.B. Jacques,Odyssée,2022.0,442,sample_10_4000,4.5,2.5,3.5,0.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+69877,69887,Eric Eract,Le Prochain Testament,2022.0,357,sample_10_4000,7.5,6.5,6.0,4.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+70043,70053,Menavor,J’EN RÊVE ENCORE,2022.0,173,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+70066,70076,Soso Maness,Clé de sol,2022.0,402,sample_10_4000,3.5,0.5,0.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+70228,70238,C.Sen & Le Chimiste,Confidentiel,2022.0,273,sample_10_4000,3.5,1.5,1.0,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+70302,70312,Furlax,Effet papillon,2022.0,273,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+70329,70339,Bigflo & Oli,La Familia,2022.0,798,sample_10_4000,4.5,2.5,3.0,1.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+70330,70340,Bigflo & Oli,Tant pis ou tant mieux,2022.0,457,sample_10_4000,2.1,0.1,0.0,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+70536,70546,Djeemy RedUzi X JeuneRas,Comment,2022.0,434,sample_10_4000,5.5,3.0,3.5,2.5,4.5,1.0,ok,,google/gemma-4-E4B-it
+70541,70551,Lomepal,Le vrai moi (live acoustique),2019.0,412,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+70722,70732,So La Lune,Freestyle Raplune,2022.0,475,sample_10_4000,3.5,1.0,1.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+70724,70734,Beeby,MERCURY,2022.0,356,sample_10_4000,4.5,2.5,3.0,1.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+70950,70960,Deelay,Croix de vie,2022.0,561,sample_10_4000,3.1,0.1,1.5,0.0,1.2,0.0,ok,,google/gemma-4-E4B-it
+70996,71006,Allebou,Condamné,2022.0,388,sample_10_4000,3.1,0.2,0.1,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+70998,71008,Krisy,Story,2022.0,200,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+71006,71016,Jazzy Bazz,Perfect Match,2012.0,692,sample_10_4000,4.5,1.5,2.0,0.5,3.0,3.5,ok,,google/gemma-4-E4B-it
+71095,71105,Heskis,Quelqu’un quand-même,2022.0,477,sample_10_4000,4.5,2.5,3.5,1.0,3.0,0.5,ok,,google/gemma-4-E4B-it
+71182,71192,Selby,MA PAYE,2022.0,325,sample_10_4000,3.5,1.0,1.5,0.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+71253,71263,Croma (FRA),COINCIDENCE,2022.0,463,sample_10_4000,5.5,3.0,2.5,1.0,4.5,1.5,ok,,google/gemma-4-E4B-it
+71259,71269,Big B (FRA),MICHI FR,2022.0,511,sample_10_4000,5.5,3.0,4.5,2.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+71291,71301,V Neal,AIR,2020.0,575,sample_10_4000,3.0,0.0,1.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+71360,71370,Canardo,Du haut de sa tour,,352,sample_10_4000,2.1,0.1,0.0,0.0,0.2,0.0,ok,,google/gemma-4-E4B-it
+71394,71404,Lapostroz,Couleurs,2022.0,232,sample_10_4000,2.1,0.2,1.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+71402,71412,Moyà (FRA),Lune,2021.0,227,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+71413,71423,Chinwvr,Rentrons à la maison,2022.0,234,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+71418,71428,FXLL,JAMBAAR,2022.0,310,sample_10_4000,3.5,1.0,0.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+71514,71524,Doums,On s’aime (Remix),2022.0,349,sample_10_4000,2.1,0.1,0.0,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+71571,71581,Tedax Max,GT Max (bonus CD),2022.0,247,sample_10_4000,3.5,1.5,1.0,2.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+71782,71792,Gambino,BRASSER,2022.0,388,sample_10_4000,6.5,4.0,3.5,2.5,3.0,1.0,ok,,google/gemma-4-E4B-it
+71837,71847,Sexion d’Assaut,Je sais bien,,581,sample_10_4000,3.5,0.5,1.5,0.5,2.5,0.5,ok,,google/gemma-4-E4B-it
+71916,71926,TRONEL,Orbite,2022.0,526,sample_10_4000,7.5,5.5,7.0,3.0,7.0,1.0,ok,,google/gemma-4-E4B-it
+72143,72153,​leith,​les larmes de papa,2022.0,228,sample_10_4000,5.5,3.0,3.5,2.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+72199,72209,​bgl,Fort Alamo - Pantone #3,2021.0,159,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+72228,72238,Beendo Z,Ailleurs et chez les meilleurs,2022.0,460,sample_10_4000,5.5,3.0,3.5,4.0,5.0,1.0,ok,,google/gemma-4-E4B-it
+72299,72309,Oxmo Puccino,L’un de nous deux,2009.0,318,sample_10_4000,3.5,1.0,0.5,3.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+72527,72537,Afro S,Vise la lune,2022.0,527,sample_10_4000,4.5,2.0,3.5,1.5,4.0,0.5,ok,,google/gemma-4-E4B-it
+72536,72546,Dosseh,Djamel,2022.0,860,sample_10_4000,4.5,1.5,1.0,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+72780,72790,Raplume,Laissez-moi vous parler d’elle,2022.0,68,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+72849,72859,LUMJR,Moneytime,2022.0,307,sample_10_4000,4.5,2.5,3.0,1.5,3.5,0.0,ok,,google/gemma-4-E4B-it
+72857,72867,FREAKEY!,CAMÉLÉON,2022.0,276,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+73028,73038,Dinos,CTRL + V,2022.0,553,sample_10_4000,3.5,0.5,1.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+73076,73086,MadeInParis,Passeport,2022.0,415,sample_10_4000,3.5,0.5,1.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+73139,73149,Bakari & Junio Beats,Sans EU (Hybrid Live Session),2022.0,459,sample_10_4000,4.5,1.5,1.0,0.5,2.5,3.0,ok,,google/gemma-4-E4B-it
+73232,73242,Paco,Vent silencieux,2022.0,308,sample_10_4000,4.5,2.0,1.0,1.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+73249,73259,HIM$ (FRA),Pancake,2022.0,457,sample_10_4000,4.5,2.5,3.5,1.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+73264,73274,404Billy,Docteur Vérité,2022.0,462,sample_10_4000,4.5,2.0,2.5,1.0,3.5,2.5,ok,,google/gemma-4-E4B-it
+73323,73333,SOPA,ENFERS,2022.0,530,sample_10_4000,6.5,4.5,2.0,6.0,4.0,0.0,ok,,google/gemma-4-E4B-it
+73392,73402,Bekar,Elle veut,,37,sample_10_4000,2.0,1.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+73417,73427,Scor Novy,AMOSA,2022.0,221,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+73493,73504,Oklmava,Luis Figo,2022.0,604,sample_10_4000,7.5,6.5,6.0,5.5,6.5,3.0,ok,,google/gemma-4-E4B-it
+73570,73581,​shooda,Dis moi...,2019.0,331,sample_10_4000,3.5,1.0,2.5,3.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+73573,73584,​shooda,:/ (triste),2022.0,257,sample_10_4000,2.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+73725,73736,Ben.C (FRA),MADONNA,2022.0,191,sample_10_4000,3.5,1.0,1.5,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+73785,73796,Jeune Ras,REP Keed,2022.0,233,sample_10_4000,3.5,1.0,1.5,1.5,1.0,0.0,ok,,google/gemma-4-E4B-it
+73985,73996,Dries Bormans,Outside The Frame,2022.0,364,sample_10_4000,2.1,0.1,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+74112,74123,Nahir,Boosk’Araï 3,2023.0,487,sample_10_4000,4.5,2.0,4.0,3.5,5.5,2.5,ok,,google/gemma-4-E4B-it
+74246,74257,Uliss,Ririri,2020.0,277,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+74290,74301,Ry’s (FRA),NAS,2022.0,482,sample_10_4000,4.5,2.0,2.5,3.0,4.0,1.0,ok,,google/gemma-4-E4B-it
+74306,74317,B.B. Jacques,BLEU PÉTROLE,2022.0,442,sample_10_4000,3.1,0.1,1.5,0.0,1.8,0.0,ok,,google/gemma-4-E4B-it
+74500,74511,Keroué,100K,2022.0,310,sample_10_4000,2.1,0.2,0.5,0.0,1.1,0.0,ok,,google/gemma-4-E4B-it
+74520,74531,Smag,Mon Reuf,2022.0,534,sample_10_4000,3.5,1.0,2.5,2.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+74648,74659,JuL,J’ai fait le tri,2022.0,427,sample_10_4000,3.5,1.5,0.5,3.0,1.5,0.5,ok,,google/gemma-4-E4B-it
+74703,74714,JuL,Numéro ten (Cœur blanc),2022.0,448,sample_10_4000,3.5,1.0,1.5,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+74816,74827,Lorenzo,Lorenzo (1/4),2022.0,90,sample_10_4000,6.0,4.0,7.0,0.0,5.0,0.0,ok,,google/gemma-4-E4B-it
+74908,74919,Ajna (FRA),WHERE U AT,2022.0,352,sample_10_4000,3.5,1.0,1.5,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+75072,75083,Flynt,Haut la main,2015.0,602,sample_10_4000,3.5,0.5,3.0,0.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+75098,75109,​crypp,​goodbye,2022.0,328,sample_10_4000,3.1,0.2,1.5,1.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+75329,75340,Monsieur Nov,Love Therapy,2023.0,525,sample_10_4000,3.5,0.1,1.5,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+75404,75415,Kepler,Havana,2023.0,304,sample_10_4000,5.5,3.0,4.5,2.5,3.5,1.0,ok,,google/gemma-4-E4B-it
+75429,75440,Yvnnis,+74,2023.0,315,sample_10_4000,3.5,1.5,3.0,3.0,2.5,0.5,ok,,google/gemma-4-E4B-it
+75585,75596,Zeusé (FRA),Un oeil qui pleure (Interlude),2023.0,461,sample_10_4000,5.5,3.0,4.0,2.5,5.0,1.0,ok,,google/gemma-4-E4B-it
+75982,75993,Hamza,Nasa,2023.0,391,sample_10_4000,4.5,2.5,3.0,3.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+76194,76205,Bat’ (producer),AL!VE!!!,2023.0,281,sample_10_4000,4.5,2.5,3.0,1.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+76196,76207,47ter,Feeling,2023.0,405,sample_10_4000,2.1,0.1,0.2,0.0,0.3,0.0,ok,,google/gemma-4-E4B-it
+76210,76221,Landy,Corazon,2023.0,524,sample_10_4000,7.5,6.5,4.0,7.0,5.5,2.0,ok,,google/gemma-4-E4B-it
+76265,76276,Lithium (FRA),Last night,2023.0,317,sample_10_4000,4.5,2.5,3.0,1.0,4.0,0.0,ok,,google/gemma-4-E4B-it
+76314,76325,Novy,RACK$ ON,2023.0,300,sample_10_4000,3.0,0.0,1.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+76371,76382,Bné (FRA),Control - Remix,2023.0,382,sample_10_4000,2.0,0.0,0.0,3.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+76414,76425,ENOCK (FRA),COMME DANS UN RÊVE,2022.0,360,sample_10_4000,6.5,4.5,4.0,5.5,5.0,0.0,ok,,google/gemma-4-E4B-it
+76589,76600,Werenoi,Escorte,2023.0,486,sample_10_4000,4.5,2.5,1.5,1.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+76620,76631,Zola,GORGÉE POUR LES MORTS,2023.0,454,sample_10_4000,5.5,3.0,3.5,2.0,3.0,3.5,ok,,google/gemma-4-E4B-it
+76654,76665,Klem Schen,Avant c’était si beau,2023.0,447,sample_10_4000,3.5,1.5,1.0,0.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+76763,76774,Pirate,HIVER,2023.0,348,sample_10_4000,4.5,2.0,2.5,3.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+76846,76857,Jerry Kahn,Zoé,2013.0,517,sample_10_4000,7.5,6.5,8.0,3.0,6.0,1.0,ok,,google/gemma-4-E4B-it
+76972,76983,Deelay,Self Made,2023.0,533,sample_10_4000,3.5,1.0,2.5,1.5,2.0,0.5,ok,,google/gemma-4-E4B-it
+77097,77108,Azur,Sinequanone,2023.0,398,sample_10_4000,3.5,0.5,2.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+77232,77243,JuL,Kusher Kush,2023.0,454,sample_10_4000,4.5,1.5,2.5,1.0,4.0,0.0,ok,,google/gemma-4-E4B-it
+77251,77262,Rohff,Sans Amour,,687,sample_10_4000,7.5,5.5,6.5,3.0,4.0,1.0,ok,,google/gemma-4-E4B-it
+77305,77316,Jarod,Start 2023,2023.0,475,sample_10_4000,5.5,3.0,3.5,2.5,4.0,1.0,ok,,google/gemma-4-E4B-it
+77318,77329,PRIME,IMPALA,2023.0,531,sample_10_4000,3.0,0.0,1.0,0.0,2.0,0.0,ok,,google/gemma-4-E4B-it
+77374,77385,CAPU$H,NADOR NIGHT’S INTERLUDE,2023.0,371,sample_10_4000,3.5,1.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+77868,77879,Ateyaba,StarTrak,2023.0,279,sample_10_4000,3.5,0.5,1.5,1.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+77886,77897,Mara (FRA),La Plus Bonne,,315,sample_10_4000,3.0,0.0,1.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+77996,78007,Hicham,TMAX,2023.0,520,sample_10_4000,6.5,4.5,3.0,6.0,4.0,2.5,ok,,google/gemma-4-E4B-it
+78038,78049,Rémy,Tu m’oublieras,2023.0,285,sample_10_4000,3.1,0.2,0.0,0.1,1.5,0.0,ok,,google/gemma-4-E4B-it
+78159,78170,Napoleon Da Legend,Nouveau Chapitre,2023.0,493,sample_10_4000,3.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+78342,78353,Dasuun,MBC,2023.0,601,sample_10_4000,7.5,6.5,6.0,4.0,8.5,3.0,ok,,google/gemma-4-E4B-it
+78369,78380,Yonidas,Anguille,2023.0,431,sample_10_4000,5.5,3.0,3.5,2.5,5.0,2.0,ok,,google/gemma-4-E4B-it
+78418,78429,Roswein,Therapy,2023.0,551,sample_10_4000,3.5,0.5,2.0,0.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+78710,78721,Myth Syzer,Ecstasy,,344,sample_10_4000,5.5,3.0,4.0,1.0,4.5,4.0,ok,,google/gemma-4-E4B-it
+78778,78789,Soleil Noir,Yema,2023.0,339,sample_10_4000,3.5,1.0,2.5,1.5,2.0,0.0,ok,,google/gemma-4-E4B-it
+78833,78844,La Pépite,H24,2023.0,461,sample_10_4000,4.5,2.5,3.0,1.0,3.5,0.5,ok,,google/gemma-4-E4B-it
+78891,78902,Furax Barbarossa,Protocole commotion,2023.0,192,sample_10_4000,5.5,3.0,1.0,3.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+78926,78937,Celestino,COMME ON A DIT,2023.0,462,sample_10_4000,3.1,0.1,1.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+78960,78971,Shien,Air Bud,2021.0,487,sample_10_4000,2.1,0.2,1.5,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+78981,78992,Cayene,Prendre L’air,2015.0,281,sample_10_4000,3.0,0.0,1.0,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+79010,79021,La F,Faire des tunes,2023.0,396,sample_10_4000,6.5,5.5,4.0,6.0,5.5,1.0,ok,,google/gemma-4-E4B-it
+79294,79305,Sheng (FRA),DI YU (地狱),2023.0,183,sample_10_4000,3.5,1.0,0.0,2.5,1.5,0.0,ok,,google/gemma-4-E4B-it
+79487,79498,Yanns,Clic clic pan pan 2,2023.0,423,sample_10_4000,2.1,0.1,0.1,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+79697,79708,Tiers,J’annonce la douleur,2012.0,539,sample_10_4000,4.5,2.0,2.5,1.0,3.5,3.0,ok,,google/gemma-4-E4B-it
+79859,79870,Lester (FRA),HP,2023.0,422,sample_10_4000,3.5,1.5,1.0,3.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+79921,79932,Ratu$ (FRA),Ange & Démon,2023.0,358,sample_10_4000,4.5,2.0,2.5,1.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+80066,80077,Malin (FRA),100SOUC,2023.0,633,sample_10_4000,5.5,3.0,4.5,3.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+80206,80217,Ninho,Plus qu’eux,2023.0,579,sample_10_4000,3.0,0.0,1.0,2.0,2.0,0.0,ok,,google/gemma-4-E4B-it
+80249,80260,Rowjay,EXPLICATION DE LA VIE RAPIDE,2023.0,631,sample_10_4000,3.5,1.0,2.5,0.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+80299,80310,$CO (CHE),DEREVO,2023.0,428,sample_10_4000,3.5,1.0,1.5,2.5,3.0,0.5,ok,,google/gemma-4-E4B-it
+80308,80319,​luXe Timeless,ROULE,,540,sample_10_4000,7.5,6.5,4.0,6.0,6.5,7.0,ok,,google/gemma-4-E4B-it
+80385,80396,Ninho,En deuspi,2023.0,311,sample_10_4000,5.5,3.0,3.5,3.0,3.0,0.0,ok,,google/gemma-4-E4B-it
+80628,80639,KESPAR,Fais-le pour toi,2023.0,384,sample_10_4000,3.5,1.0,1.5,0.5,2.5,0.0,ok,,google/gemma-4-E4B-it
+80650,80661,Jeune Lion,DISPENSARY,2023.0,554,sample_10_4000,4.5,1.5,3.0,2.0,4.0,1.0,ok,,google/gemma-4-E4B-it
+80808,80819,Black Kent,Black Kent - Partiel de Punchline,,170,sample_10_4000,2.0,0.0,0.0,0.0,1.0,0.0,ok,,google/gemma-4-E4B-it
+80931,80942,Zoomy & Vilhelm.,​monte-carlo,2023.0,390,sample_10_4000,3.0,0.0,2.0,1.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+80984,80995,808NOCHE,ALY,2023.0,478,sample_10_4000,3.0,0.0,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+81114,81125,​your.nash,Abéona,2021.0,449,sample_10_4000,3.5,0.5,2.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+81492,81504,Morsay,Cliquez Bande de Salopes (niggas in Paris remix),,289,sample_10_4000,9.5,9.5,10.0,0.0,10.0,7.5,ok,,google/gemma-4-E4B-it
+81544,81556,GIMS,SI TE LLAMO,2023.0,629,sample_10_4000,2.1,0.1,0.0,0.0,1.2,0.0,ok,,google/gemma-4-E4B-it
+81909,81921,L’Allemand,BICRAV,2023.0,610,sample_10_4000,6.5,4.5,5.5,3.5,5.0,2.0,ok,,google/gemma-4-E4B-it
+82006,82018,Katana,Cette fois-ci,2013.0,670,sample_10_4000,7.5,6.5,7.0,6.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+82022,82034,Beendo Z,Pendule,2023.0,502,sample_10_4000,5.5,3.0,2.5,4.0,4.5,1.0,ok,,google/gemma-4-E4B-it
+82191,82203,X-Men,One one one,1998.0,728,sample_10_4000,4.5,2.5,4.0,0.0,2.5,3.0,ok,,google/gemma-4-E4B-it
+82258,82270,Inspire,Peinture noire,2023.0,370,sample_10_4000,5.5,3.0,1.0,4.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+82281,82293,Akhenaton & Veust,Briser ses chances,2023.0,526,sample_10_4000,5.5,3.0,2.5,4.0,3.5,2.0,ok,,google/gemma-4-E4B-it
+82403,82415,Totoche,Intro,2023.0,240,sample_10_4000,5.5,3.0,4.5,3.5,5.0,0.0,ok,,google/gemma-4-E4B-it
+82522,82534,Stomy Bugsy,Mon papa à moi est un gangster,1996.0,480,sample_10_4000,3.5,0.5,0.5,1.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+82805,82817,Sauveur Eloheem,Les mots me manquent,,158,sample_10_4000,3.5,1.5,2.5,0.0,0.5,0.0,ok,,google/gemma-4-E4B-it
+82999,83011,Saïan Supa Crew,Hold-Up,,664,sample_10_4000,5.5,3.0,2.0,4.5,3.5,0.0,ok,,google/gemma-4-E4B-it
+83063,83075,​snorunt,​​tramontane,2023.0,264,sample_10_4000,2.0,0.0,0.0,0.0,0.0,0.0,ok,,google/gemma-4-E4B-it
+83090,83102,SenSey’,J’aurai préféré être heureux,,543,sample_10_4000,3.5,0.5,3.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+83247,83259,Kery James,JE PEUX,2023.0,600,sample_10_4000,3.5,0.5,1.5,2.0,2.5,0.0,ok,,google/gemma-4-E4B-it
+83352,83364,Les Sages Poètes de la Rue,Barre chocolatée,,780,sample_10_4000,7.5,5.5,4.0,4.5,3.5,2.5,ok,,google/gemma-4-E4B-it
+83394,83406,Kekra,Trap*,,166,sample_10_4000,5.5,3.0,2.0,0.0,3.5,0.0,ok,,google/gemma-4-E4B-it
+83573,83585,Kerchak,Kamala,2023.0,511,sample_10_4000,8.5,8.0,7.5,9.0,7.0,3.0,ok,,google/gemma-4-E4B-it
+83816,83828,Jayel,Aveuglé,2023.0,353,sample_10_4000,2.1,0.1,0.0,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+83986,83998,Pirate,PARTIE II : BOSS,2023.0,258,sample_10_4000,6.5,4.0,6.0,2.5,5.5,1.0,ok,,google/gemma-4-E4B-it
+83992,84004,Selug,Nuit des temps,2023.0,463,sample_10_4000,3.1,0.2,1.5,0.5,1.8,0.0,ok,,google/gemma-4-E4B-it
+84084,84096,Prince Waly,Manucure,2023.0,487,sample_10_4000,5.5,3.0,3.5,3.0,4.5,3.5,ok,,google/gemma-4-E4B-it
+84165,84177,Swift Guad,Promethazine,2023.0,378,sample_10_4000,3.5,1.5,2.0,0.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+84178,84190,Chinois Ladiktion,Le temps des illusions,2011.0,804,sample_10_4000,6.5,4.5,4.0,3.0,5.5,2.0,ok,,google/gemma-4-E4B-it
+84368,84380,DOC OVG,Empires et édifices*,,448,sample_10_4000,7.5,6.5,4.0,8.0,6.0,4.5,ok,,google/gemma-4-E4B-it
+84441,84453,Mougli,DANS LA JUNGLE J-4,2024.0,338,sample_10_4000,3.0,0.0,0.0,1.0,2.0,0.0,ok,,google/gemma-4-E4B-it
+84468,84480,Skimo Productions,Exercice de Style #4 - Advm,2024.0,982,sample_10_4000,4.5,2.5,3.0,1.0,4.0,1.5,ok,,google/gemma-4-E4B-it
+84612,84624,MC Solaar,Qui sème le vent récolte le tempo,1991.0,415,sample_10_4000,2.1,0.1,0.1,0.1,0.2,0.0,ok,,google/gemma-4-E4B-it
+84675,84687,Prince K,Café Crème,,178,sample_10_4000,4.5,2.5,5.5,0.0,1.5,0.0,ok,,google/gemma-4-E4B-it
+84751,84763,S-Tee (FRA),THERAPY,2024.0,523,sample_10_4000,6.5,4.0,3.5,4.5,5.5,5.0,ok,,google/gemma-4-E4B-it
+84878,84890,Lanxi,Nouveaux riches,,427,sample_10_4000,5.5,3.0,3.5,2.5,3.0,0.0,ok,,google/gemma-4-E4B-it
+84946,84958,Ocevne,Conséquences,2024.0,299,sample_10_4000,3.5,1.0,1.5,0.5,2.0,0.5,ok,,google/gemma-4-E4B-it

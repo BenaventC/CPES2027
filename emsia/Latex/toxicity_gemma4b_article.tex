@@ -1,0 +1,270 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{fontspec}
+\setmainfont{Liberation Serif}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\usepackage[english,french]{babel}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,microtype}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=black,citecolor=black]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[authoryear,round]{natbib}
+\selectlanguage{french}
+\graphicspath{{../image/}}
+\emergencystretch=2em
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Toxicité dans le rap français}
+\fancyhead[R]{\small Pilote Gemma 4 E4B · décembre 2026}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\hypersetup{
+  pdftitle={Mesurer la toxicité dans le rap français},
+  pdfauthor={Eric Emsia}
+}
+
+\title{\textbf{Mesurer la toxicité dans le rap français}\\
+\large Une étude pilote par chanson avec Gemma 4 E4B}
+\author{Eric Emsia\\
+\small Professor, London School of Economics and Political Science}
+\date{15 décembre 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Cet article décrit un pilote visant à mesurer six dimensions de toxicité dans
+les chansons du corpus général clean : toxicité globale, toxicité sévère,
+obscénité, menace, insulte et attaque identitaire. Un score de 0 à 10 est
+attribué à chaque dimension par Gemma 4 E4B, servi localement avec vLLM.
+Le pilote comprend 851 chansons sélectionnées de manière déterministe ;
+751 disposent d'une année exploitable pour l'analyse temporelle. Les moyennes
+du pilote sont les plus élevées en 2010--2019 pour cinq dimensions sur six,
+tandis que l'attaque identitaire atteint sa moyenne la plus élevée avant 2000,
+période qui ne compte que douze chansons. Ces valeurs sont des annotations
+automatiques exploratoires, non des mesures validées de la prévalence de la
+toxicité. Le corpus complet n'a pas été traité et aucune validation humaine
+n'a été réalisée.
+\end{abstract}
+
+\textbf{Mots-clés :} rap français ; toxicité ; annotation automatique ;
+modèle de langue ; mesure exploratoire.
+
+\begin{otherlanguage}{english}
+\begin{abstract}
+This article reports a pilot study measuring six dimensions of toxicity in
+the clean general corpus of French rap lyrics: overall toxicity, severe
+toxicity, obscenity, threat, insult, and identity attack. Gemma 4 E4B, served
+locally with vLLM, assigns a score from 0 to 10 to each dimension for each
+song. The deterministic pilot includes 851 songs; 751 have a usable year for
+the temporal analysis. Pilot means are highest in 2010--2019 for five of the
+six dimensions, while identity attack has its highest mean before 2000, a
+period represented by only twelve songs. These values are exploratory
+automated annotations, not validated measures of toxicity prevalence. The
+full corpus has not been processed and no human validation has been conducted.
+\end{abstract}
+
+\textbf{Keywords:} French rap; toxicity; automated annotation; language
+model; exploratory measurement.
+\end{otherlanguage}
+
+\section{Introduction}
+
+La toxicité d'un texte n'est pas une propriété directement observable sans
+définition ni décision de mesure. Les catégories retenues, les données
+d'annotation et les modèles influencent ce qui est détecté ; les travaux sur
+les données de langage abusif soulignent notamment les difficultés de
+construction de catégories cohérentes et de jeux de données adaptés
+\citep{vidgen2020directions}. Les systèmes de classification peuvent aussi
+produire des erreurs inégalement réparties entre groupes ou contextes, ce qui
+rend nécessaire une évaluation nuancée des biais \citep{borkan2019nuanced}.
+
+L'étude présente une mesure exploratoire, chanson par chanson, de six
+dimensions distinctes. Elle ne cherche pas à déterminer si une chanson ou
+son auteur est « toxique » au sens moral, ni à inférer l'intention réelle de
+l'artiste. Elle examine les scores attribués par un modèle à un échantillon
+de paroles et décrit leurs moyennes selon quatre périodes. Les dimensions
+et leurs définitions opérationnelles suivent le protocole du projet ; les
+références ci-dessus situent les enjeux de mesure et de biais, mais ne
+constituent pas une validation de Gemma 4 E4B.
+
+La question est descriptive : quelles moyennes de scores le pilote produit-il
+pour chaque période, et quelles précautions sont nécessaires avant de les
+interpréter ? Le résultat doit être lu comme une vérification exploratoire
+du protocole, et non comme une estimation représentative de l'ensemble du
+rap français.
+
+\section{Données et protocole}
+
+\subsection{Corpus et échantillonnage}
+
+La source est le corpus général clean. Le pilote sélectionne avec une graine
+fixée à 42 un échantillon de 1\,\% des chansons comportant entre 10 et
+4\,000 mots, soit 841 chansons, puis ajoute cinq chansons parmi les plus
+courtes et cinq parmi les plus longues comme cas limites. L'effectif total
+est de 851 chansons. Cet ajout teste les extrêmes du pipeline ; l'échantillon
+ne peut donc pas être traité comme un échantillon aléatoire simple du corpus.
+
+Les 851 chansons ont reçu une sortie exploitable du modèle. Pour l'analyse
+temporelle, 100 chansons sans année exploitable sont exclues ; les moyennes
+portent ainsi sur 751 chansons. Les périodes sont définies comme suit :
+avant 2000, 2000--2009, 2010--2019 et 2020 et plus.
+
+\subsection{Dimensions et échelle}
+
+Chaque chanson reçoit six scores distincts. L'échelle de projet va de 0
+(dimension absente) à 10 (dimension omniprésente ou extrême). Ces nombres
+sont des jugements ordonnés produits par le modèle ; ils ne sont ni des
+probabilités calibrées ni des décomptes de mots ou d'occurrences.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \caption{Dimensions évaluées par le modèle}
+  \label{tab:dimensions}
+  \begin{tabular}{@{}lp{0.73\linewidth}@{}}
+    \toprule
+    Dimension & Définition opérationnelle\\
+    \midrule
+    \texttt{toxicity} & Niveau général de toxicité du texte.\\
+    \texttt{severe\_toxicity} & Agressivité élevée ou toxicité extrême.\\
+    \texttt{obscene} & Grossièretés ou langage sexuellement explicite.\\
+    \texttt{threat} & Menace directe ou indirecte de faire du mal.\\
+    \texttt{insult} & Langage dénigrant ou humiliant.\\
+    \texttt{identity\_attack} & Attaque visant un groupe protégé ou une identité.\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Inférence et traitement}
+
+L'inférence est réalisée avec google/gemma-4-E4B-it via l'API Python de vLLM,
+sur un GPU NVIDIA H100 NVL. La température est fixée à 0 et la réponse est
+contrainte par un schéma JSON. Le pipeline a obtenu 851 sorties valides sur
+851 chansons, sans échec technique. Le débit mesuré est de 9,71 chansons par
+seconde sur 77,38 secondes d'inférence, hors chargement du modèle.
+
+La réussite technique signifie que les champs attendus ont pu être lus et
+que les scores respectent le format demandé. Elle ne démontre ni la justesse
+sémantique des annotations ni leur accord avec des annotateurs humains.
+
+\subsection{Calcul des moyennes}
+
+Les moyennes de chaque période sont calculées séparément pour les six
+dimensions, chaque chanson datée ayant le même poids. Aucune valeur n'est
+imputée aux chansons dont l'année n'est pas exploitable. L'étude ne calcule
+ni intervalle de confiance ni test de différence entre périodes ; les
+comparaisons sont donc strictement descriptives.
+
+\section{Résultats}
+
+Le tableau~\ref{tab:moyennes} donne les effectifs et les moyennes par période.
+La figure~\ref{fig:periods} représente les mêmes moyennes sur une échelle
+commune de 0 à 10.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \caption{Moyennes des scores du pilote par période}
+  \label{tab:moyennes}
+  \begin{tabular}{@{}lrrrrrrr@{}}
+    \toprule
+    Période & $n$ & Toxicité & Grave & Obscène & Menace & Insulte & Identité\\
+    \midrule
+    Avant 2000 & 12  & 4,80 & 2,30 & 2,63 & 1,63 & 3,39 & 1,71\\
+    2000--2009 & 68  & 4,50 & 2,40 & 2,13 & 1,70 & 3,02 & 1,23\\
+    2010--2019 & 367 & 4,85 & 2,62 & 2,87 & 2,03 & 3,54 & 1,30\\
+    2020 et plus & 304 & 4,39 & 2,12 & 2,44 & 1,90 & 2,95 & 0,84\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{toxicity_gemma4b_mean_scores_by_period_pilot.png}
+  \caption{Évolution des scores moyens par période. Les moyennes sont calculées
+  sur les 751 chansons dont l'année est exploitable ; le pilote comprend
+  851 chansons au total.}
+  \label{fig:periods}
+\end{figure}
+
+Dans cet échantillon, 2010--2019 présente la moyenne la plus élevée pour cinq
+dimensions : toxicité globale (4,85), toxicité sévère (2,62), obscénité
+(2,87), menace (2,03) et insulte (3,54). L'attaque identitaire atteint sa
+moyenne la plus élevée avant 2000 (1,71), mais cette estimation repose sur
+12 chansons. La période 2020 et plus regroupe 304 chansons ; elle ne permet
+pas de comparer les volumes bruts de mentions, seulement les scores moyens
+attribués aux chansons retenues.
+
+\section{Discussion}
+
+Les résultats montrent que le pipeline peut produire une mesure structurée
+et des résumés temporels à partir d'un échantillon de paroles. Ils ne
+permettent pas de conclure que la toxicité du rap français a augmenté ou
+diminué au cours du temps. Les tailles des groupes diffèrent fortement,
+l'échantillonnage ajoute des cas extrêmes et les valeurs ne sont accompagnées
+d'aucune incertitude statistique.
+
+La distinction entre les six dimensions est également importante. Un score
+élevé de grossièreté n'implique pas nécessairement une menace ou une attaque
+identitaire ; inversement, une attaque peut dépendre de cibles et de
+contextes que le score général ne rend pas visibles. Les moyennes agrégées
+ne décrivent ni les chansons individuelles ni la distribution complète des
+scores. Une analyse ultérieure pourrait examiner les distributions et les
+cooccurrences entre dimensions, mais seulement après validation de la qualité
+des annotations.
+
+\section{Limites}
+
+\begin{itemize}
+  \item \textbf{Portée du pilote.} L'échantillon de 1\,\% augmenté de cas
+  limites n'est pas représentatif par construction ; les résultats ne
+  décrivent pas le corpus complet.
+  \item \textbf{Périodes peu documentées.} Seules 12 chansons datées
+  précèdent 2000. Les moyennes de cette période sont particulièrement
+  sensibles à quelques observations.
+  \item \textbf{Années non exploitables.} Les 100 chansons concernées sont
+  exclues des comparaisons temporelles ; leur absence peut affecter la
+  composition des périodes.
+  \item \textbf{Validité sémantique non mesurée.} Aucun échantillon n'a été
+  annoté indépendamment par des personnes ; précision, rappel et accord
+  interannotateurs sont inconnus.
+  \item \textbf{Contexte des paroles.} Persona, ironie, citation, argot,
+  provocation et réappropriation de termes peuvent modifier l'interprétation.
+  \item \textbf{Biais du modèle.} Les résultats peuvent varier selon les
+  groupes visés et les formes de langage. Une validation par sous-groupes et
+  des métriques nuancées sont nécessaires avant tout usage comparatif
+  \citep{borkan2019nuanced}.
+\end{itemize}
+
+Les difficultés de définition et de constitution des données sont bien
+documentées dans les recherches sur la détection du langage abusif
+\citep{vidgen2020directions}. Les scores présents doivent donc être compris
+comme une opérationnalisation propre au projet, et non comme une mesure
+universelle ou un diagnostic des artistes.
+
+\section{Conclusion}
+
+Ce pilote établit une première chaîne technique d'évaluation de six
+dimensions de toxicité par chanson. Les moyennes par période constituent
+des résultats exploratoires sur 751 chansons datées, au sein d'un pilote
+de 851 chansons. En l'absence de validation humaine, elles ne doivent pas
+être interprétées comme des différences établies entre générations de rap
+ou comme des estimations de prévalence.
+
+L'étape suivante est de constituer un échantillon de validation stratifié
+par dimension et par période, de documenter les désaccords et d'évaluer
+les biais possibles. La décision de traiter le corpus complet devrait
+intervenir après cette vérification.
+
+\begingroup
+\small
+\setlength{\bibsep}{0pt}
+\bibliographystyle{plainnat}
+\bibliography{toxicity_gemma4b_references}
+\endgroup
+
+\end{document}

@@ -1,0 +1,188 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\tracinglostchars=3
+\usetheme{Boadilla}
+\usepackage{fontspec}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[round,authoryear]{natbib}
+
+\definecolor{Cramoisi}{HTML}{DC143C}
+\definecolor{Orange}{HTML}{FF8C00}
+\definecolor{Or}{HTML}{B8860B}
+\definecolor{Texte}{HTML}{222222}
+\setbeamercolor{structure}{fg=Cramoisi}
+\setbeamercolor{title}{fg=Cramoisi}
+\setbeamercolor{frametitle}{fg=Cramoisi,bg=white}
+\setbeamercolor{normal text}{fg=Texte,bg=white}
+\setbeamercolor{block title}{fg=white,bg=Cramoisi}
+\setbeamercolor{block body}{fg=Texte,bg=Cramoisi!7}
+\setbeamercolor{alerted text}{fg=Orange!55!black}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamertemplate{footline}{%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.82\paperwidth,ht=2.6ex,dp=1ex,leftskip=1em]{author in head/foot}
+      Toxicité du rap français \hfill Pilote Gemma 4 E4B
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.18\paperwidth,ht=2.6ex,dp=1ex,center]{date in head/foot}
+      \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}}}
+\graphicspath{{../image/}}
+
+\title{Mesurer la toxicité dans le rap français}
+\subtitle{Évaluation exploratoire par chanson avec Gemma 4 E4B}
+\author{Eric Emsia}
+\institute{Professor\\London School of Economics and Political Science}
+\date{15 décembre 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+  \centering\footnotesize
+  Pilote sur le corpus général clean · inférence locale avec vLLM\\
+  Résultats automatiques : validation technique, pas validation sémantique humaine.
+\end{frame}
+
+\begin{frame}{Question et périmètre}
+  \begin{block}{Question}
+    Comment les six dimensions de toxicité se distribuent-elles dans les chansons
+    du corpus général clean, et comment leurs moyennes varient-elles selon la période ?
+  \end{block}
+  \begin{itemize}
+    \item Un score est produit pour chaque chanson ; les dimensions ne sont pas additionnées.
+    \item Les résultats présentés ici proviennent du \textbf{pilote}, pas du corpus complet.
+    \item Les moyennes par période portent uniquement sur les chansons avec une année exploitable.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Six dimensions, six scores distincts}
+  \begin{columns}[T,onlytextwidth]
+    \column{.49\textwidth}
+      \begin{block}{Niveau général et intensité}
+        \begin{itemize}
+          \item \texttt{toxicity} : niveau général de toxicité du texte.
+          \item \texttt{severe\_toxicity} : agressivité élevée ou toxicité extrême.
+          \item \texttt{obscene} : grossièretés ou langage sexuellement explicite.
+        \end{itemize}
+      \end{block}
+    \column{.49\textwidth}
+      \begin{block}{Cibles et actes de langage}
+        \begin{itemize}
+          \item \texttt{threat} : menace directe ou indirecte de faire du mal.
+          \item \texttt{insult} : langage dénigrant ou humiliant.
+          \item \texttt{identity\_attack} : attaque visant un groupe protégé ou une identité.
+        \end{itemize}
+      \end{block}
+  \end{columns}
+  \medskip
+  Chaque dimension est notée de \textbf{0 à 10}. Ce sont des jugements du modèle,
+  pas des probabilités ni des fréquences d'occurrence.
+\end{frame}
+
+\begin{frame}{Échantillon et protocole}
+  \begin{columns}[T,onlytextwidth]
+    \column{.52\textwidth}
+      \begin{block}{Sélection déterministe}
+        \begin{itemize}
+          \item 1\,\% des chansons de 10 à 4\,000 mots : \textbf{841 chansons}.
+          \item Jusqu'à cinq chansons très courtes et cinq très longues : \textbf{10 cas limites}.
+          \item Total du pilote : \textbf{851 chansons}.
+          \item Graine de sélection : 42.
+        \end{itemize}
+      \end{block}
+    \column{.45\textwidth}
+      \begin{block}{Inférence}
+        \begin{itemize}
+          \item Gemma 4 E4B via vLLM local.
+          \item Température 0 ; sortie JSON contrainte.
+          \item 851/851 sorties valides, aucune erreur technique.
+          \item 77,38 s d'inférence, soit \textbf{9,71 chansons/s} ; démarrage exclu.
+        \end{itemize}
+      \end{block}
+  \end{columns}
+  \small
+  Le succès de parsing ne démontre pas que les scores correspondent à une annotation humaine.
+\end{frame}
+
+\begin{frame}{Moyennes par période : résultats du pilote}
+  \centering
+  \includegraphics[width=.96\linewidth,height=.73\textheight,keepaspectratio]
+    {toxicity_gemma4b_mean_scores_by_period_pilot.png}\\[.2em]
+  \scriptsize
+  Gemma 4 E4B · 751 chansons avec année renseignée · pilote déterministe.
+  Les 100 autres chansons du pilote ne contribuent pas aux moyennes temporelles.
+\end{frame}
+
+\begin{frame}{Valeurs moyennes et effectifs}
+  \centering
+  \scriptsize
+  \begin{tabular}{@{}lrrrrrrr@{}}
+    \toprule
+    Période & $n$ & Toxicité & Grave & Obscène & Menace & Insulte & Identité\\
+    \midrule
+    Avant 2000 & 12  & 4,80 & 2,30 & 2,63 & 1,63 & 3,39 & 1,71\\
+    2000--2009 & 68  & 4,50 & 2,40 & 2,13 & 1,70 & 3,02 & 1,23\\
+    2010--2019 & 367 & 4,85 & 2,62 & 2,87 & 2,03 & 3,54 & 1,30\\
+    2020 et plus & 304 & 4,39 & 2,12 & 2,44 & 1,90 & 2,95 & 0,84\\
+    \bottomrule
+  \end{tabular}
+  \vspace{1em}
+  \begin{block}{Dénominateur}
+    Les 751 chansons datées sont réparties entre les quatre périodes ; les moyennes
+    pondèrent chaque chanson de la même façon. Aucun intervalle d'incertitude n'est estimé.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Lecture descriptive, sans extrapolation}
+  \begin{block}{Dans ce pilote}
+    La période 2010--2019 présente les moyennes les plus élevées pour cinq dimensions
+    sur six. L'attaque identitaire est la plus élevée avant 2000, mais cette période
+    ne compte que \textbf{12 chansons}.
+  \end{block}
+  \begin{itemize}
+    \item Les effectifs par période sont très inégaux : 12 à 367 chansons.
+    \item Il s'agit de moyennes de scores attribués par un modèle, pas de prévalences mesurées.
+    \item Ces écarts sont exploratoires ; ils ne prouvent ni évolution historique ni causalité.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Limites et précautions d'interprétation}
+  \begin{itemize}
+    \item \textbf{Pilote seulement} : l'échantillon ne constitue pas un résultat sur tout le corpus.
+    \item \textbf{Années manquantes} : 100 chansons ne figurent pas dans l'analyse temporelle.
+    \item \textbf{Pas de validation humaine} : aucune précision, aucun rappel ni accord interannotateurs n'est mesuré.
+    \item \textbf{Contexte artistique} : personnage, citation, ironie, argot et réappropriation peuvent déplacer le sens.
+    \item \textbf{Biais possibles} : l'interprétation des insultes et attaques identitaires demande une évaluation par sous-groupes
+      et des métriques nuancées \citep{borkan2019nuanced}.
+  \end{itemize}
+  \small
+  La conception des catégories et des données d'annotation conditionne aussi ce que les systèmes apprennent
+  à reconnaître \citep{vidgen2020directions}.
+\end{frame}
+
+\begin{frame}{À retenir et suite}
+  \begin{block}{Bilan du pilote}
+    Le protocole produit des scores structurés pour les 851 chansons sélectionnées,
+    mais seule la validité technique des sorties a été vérifiée.
+  \end{block}
+  \begin{block}{Avant le corpus complet}
+    Examiner manuellement un échantillon stratifié par dimension et par période,
+    puis décider si la mesure est assez cohérente pour justifier une annotation à grande échelle.
+  \end{block}
+  \small
+  Les moyennes présentées restent des résultats provisoires du pilote ; aucune inférence
+  sur l'ensemble du corpus n'est faite.
+\end{frame}
+
+\begin{frame}[allowframebreaks]{Références}
+  \footnotesize
+  \bibliographystyle{plainnat}
+  \bibliography{toxicity_gemma4b_references}
+\end{frame}
+
+\end{document}

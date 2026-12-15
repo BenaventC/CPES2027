@@ -1,0 +1,2 @@
+timestamp,step,run_label,requested_n,items_processed,items_succeeded,items_failed,batch_size,concurrency,max_tokens,model,elapsed_seconds,items_per_second,gpu_visible_index,gpu_name,peak_memory_gib,eta_full_corpus_seconds_linear,eta_method
+2026-12-15T18:53:17.310320+00:00,toxicity_gemma4b,pilot1pct_10to4000w_plus_edges_10,10,10,10,0,4,4,128,google/gemma-4-E4B-it,3.14,3.1845,1,NVIDIA H100 NVL,0.0,26695.85,extrapolation linéaire à partir du débit mesuré de cette étape
