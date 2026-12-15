@@ -25,7 +25,7 @@
 \setbeamertemplate{footline}{%
   \hbox{%
     \begin{beamercolorbox}[wd=.82\paperwidth,ht=2.6ex,dp=1ex,leftskip=1em]{author in head/foot}
-      Rap en bobine \hfill Pilotes de 2\,000 chansons
+      Rap en bobine \hfill A complet · B pilote historique n=2\,000
     \end{beamercolorbox}%
     \begin{beamercolorbox}[wd=.18\paperwidth,ht=2.6ex,dp=1ex,center]{date in head/foot}
       \insertframenumber{} / \inserttotalframenumber
@@ -37,10 +37,10 @@
     \includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{#2}
   \end{frame}}
 \title{Rap en bobine}
-\subtitle{Figures du cinéma et références aux œuvres\\Résultats de deux pilotes de 2\,000 chansons}
+\subtitle{Figures du cinéma et références aux œuvres\\Run complet d'annotation et pilote historique}
 \author{Christophe Benavent}
 \institute{Rap français}
-\date{14 décembre 2026}
+\date{15 décembre 2026}
 
 \begin{document}
 
@@ -57,8 +57,8 @@
       \begin{block}{A — Paroles et annotations Genius}
         \small
         \begin{itemize}
-          \item Pilote du 14 décembre : 2\,000 entrées valides.
-          \item Paroles complètes et annotations associées.
+          \item Run complet achevé le 15 décembre : 84\,265 entrées retenues.
+          \item 83\,810 chansons annotées ; 455 restent non annotées.
           \item Deux types d'œuvres : films et séries.
           \item Une référence validée et dédupliquée n'est pas nécessairement une occurrence brute.
         \end{itemize}
@@ -79,48 +79,45 @@
   Les différences de volumes ne mesurent donc pas un gain de précision ou de rappel.
 \end{frame}
 
-\begin{frame}{A — Sélection et contrôle des sorties}
+\begin{frame}{A — Run complet : sélection et contrôle}
   \begin{enumerate}
-    \item Lire les premières lignes du corpus jusqu'à obtenir \textbf{2\,000 entrées valides} :
-      2\,010 examinées, 10 exclues avant inférence.
-    \item Conserver les paroles complètes ; exclure les paroles vides et les entrées
-      dépassant la garde conservatrice de longueur, sans les tronquer.
-    \item Extraire en JSON structuré avec Mistral Small 3.1 24B,
-      température 0, graine 42, sous vLLM.
-    \item Contrôler les lignes non vides et les sources d'annotation ;
-      enregistrer les résultats réussis, y compris les résultats vides.
-    \item Poursuivre après une erreur individuelle, mais conserver explicitement
-      le statut \textbf{non annoté}.
+    \item Sur 85\,023 chansons du corpus, exclure avant inférence
+      192 paroles vides et 566 contextes trop longs.
+    \item Soumettre les \textbf{84\,265 entrées retenues}, sans tronquer les paroles.
+    \item Réutiliser 1\,992 résultats du pilote et traiter 82\,273 nouvelles chansons
+      avec Mistral Small 3.1 24B, température 0, graine 42 et 32 requêtes simultanées.
+    \item Enregistrer les résultats valides, y compris les chansons sans référence ;
+      conserver les 455 échecs au statut \textbf{non annoté}.
   \end{enumerate}
   \medskip\small
-  Cette sélection initiale n'est pas un échantillon aléatoire du corpus.
-  La garde de longueur est fondée sur les octets, pas sur un comptage exact des tokens.
+  Les 758 exclusions avant inférence et les 455 échecs du modèle sont distincts.
+  Aucun échec n'est assimilé à une absence de référence.
 \end{frame}
 
 \begin{frame}{A — Résultats et bons dénominateurs}
   \begin{columns}[T,onlytextwidth]
     \column{.52\textwidth}
-      \begin{block}{Sur les 2\,000 entrées soumises}
+      \begin{block}{Sur les 84\,265 entrées retenues}
         \begin{tabular}{@{}lr@{}}
           \toprule
-          Chansons annotées & 1\,992\\
-          Non annotées, exclues de l'analyse & 8\\
-          Avec au moins une référence & 1\,065\\
-          Annotées sans référence & 927\\
+          Chansons annotées & 83\,810\\
+          Non annotées, exclues de l'analyse & 455\\
+          Avec au moins une référence & 49\,037\\
+          Annotées sans référence & 34\,773\\
           \midrule
-          Références conservées & 1\,707\\
-          Films & 1\,310\\
-          Séries & 397\\
+          Références conservées & 81\,212\\
+          Films & 62\,285\\
+          Séries & 18\,927\\
           \bottomrule
         \end{tabular}
       \end{block}
     \column{.45\textwidth}
       \begin{block}{Interprétation}
         \begin{itemize}
-          \item Réussite technique : \textbf{99,6\,\%}.
-          \item Parmi les 1\,992 annotées, \textbf{53,5\,\%} ont au moins une référence.
-          \item Moyenne : \textbf{0,86 référence} par chanson annotée.
-          \item Les 927 résultats nuls restent dans le dénominateur.
+          \item Réussite technique : \textbf{99,5\,\%}.
+          \item Parmi les annotées, \textbf{58,5\,\%} ont au moins une référence.
+          \item Moyenne : \textbf{0,97 référence} par chanson annotée.
+          \item Les 34\,773 résultats nuls restent dans le dénominateur.
         \end{itemize}
       \end{block}
   \end{columns}
@@ -129,13 +126,13 @@
 \end{frame}
 
 \begin{frame}{A — Sources des références et portée du résultat}
-  \begin{block}{Champ source des 1\,707 références conservées}
+  \begin{block}{Champ source des 81\,212 références conservées}
     \begin{tabular}{@{}lrr@{}}
       \toprule
       Source déclarée par le modèle & Références & Part\\
       \midrule
-      Paroles seules & 1\,353 & 79,3\,\%\\
-      Annotation Genius & 354 & 20,7\,\%\\
+      Paroles seules & 61\,525 & 75,8\,\%\\
+      Annotation Genius & 19\,687 & 24,2\,\%\\
       \bottomrule
     \end{tabular}
   \end{block}
@@ -145,60 +142,58 @@
     \item Elles ne mesurent \textbf{pas} le gain causal apporté par Genius :
       il faudrait réannoter les mêmes chansons sans annotations.
     \item Les titres sont comptés comme chaînes complètes, sans fusion manuelle des alias.
-    \item Les nuages montrent les 30 titres les plus fréquents de chaque type d'œuvre.
+    \item Les nuages du run complet montrent les 30 titres les plus fréquents
+      de chaque type d'œuvre.
   \end{itemize}
 \end{frame}
 
 \resultatimage{A — Films : 30 titres les plus fréquents}
-  {detect_cinema_2_nuage_movie_pilot2000.png}
+  {detect_cinema_2_nuage_movie_full.png}
 \resultatimage{A — Séries : 30 titres les plus fréquents}
-  {detect_cinema_2_nuage_tv_series_pilot2000.png}
+  {detect_cinema_2_nuage_tv_series_full.png}
 
-\begin{frame}{A — Huit échecs non assimilés à une absence de référence}
-  \begin{block}{Résultat final : 8 chansons sur 2\,000, soit 0,4\,\%}
+\begin{frame}{A — Échecs non assimilés à une absence de référence}
+  \begin{block}{455 chansons non annotées sur 84\,265, soit 0,54\,\%}
     \begin{itemize}
-      \item \textbf{7 sorties au plafond de 60 références}, rejetées par le validateur.
-      \item \textbf{1 sortie interrompue} au budget de génération
-        (\texttt{finish\_reason = length}).
+      \item \textbf{408 délais d'attente} du serveur vLLM, après 300 secondes.
+      \item \textbf{47 erreurs \texttt{ValueError}} ; les motifs restent dans le CSV d'erreurs.
     \end{itemize}
   \end{block}
   \begin{itemize}
-    \item Les réponses brutes rejetées n'ont pas été conservées :
-      répétition, doublons et références distinctes ne peuvent être départagés.
-    \item Ne pas relever aveuglément les plafonds ni accepter une sortie tronquée.
-    \item Les huit lignes restent traçables avec leur motif, au statut \textbf{non annoté}.
-    \item Aucun de ces huit cas ne contribue aux statistiques d'annotation.
+    \item Ces erreurs sont distinctes des \textbf{758 exclusions avant inférence}
+      (192 paroles vides, 566 contextes trop longs).
+    \item Les 455 chansons restent traçables avec leur motif, au statut \textbf{non annoté}.
+    \item Elles ne contribuent pas aux statistiques d'annotation et ne comptent jamais comme zéro.
   \end{itemize}
 \end{frame}
 
-\begin{frame}{A — Performances mesurées et passage à l'échelle}
+\begin{frame}{A — Performances mesurées sur le run complet}
   \begin{columns}[T,onlytextwidth]
     \column{.49\textwidth}
-      \begin{block}{Une H100, 32 requêtes simultanées}
+      \begin{block}{GPU 0 — H100 NVL, 32 requêtes simultanées}
         \small
         \begin{tabular}{@{}lr@{}}
-          Temps d'annotation & 557,2 s\\
-          Soit & 9 min 17 s\\
-          Débit réussi & 3,57 chansons/s\\
-          Soit environ & 214,5 chansons/min\\
-          Reprises du pilote & 3 passes\\
-          Tentatives échouées & 14
+          Durée d'annotation & 6 h 01 min\\
+          Résultats du pilote réutilisés & 1\,992\\
+          Nouvelles chansons soumises & 82\,273\\
+          Nouvelles annotations réussies & 81\,818\\
+          Échecs & 455\\
+          Débit réussi & 3,78 chansons/s
         \end{tabular}
       \end{block}
     \column{.48\textwidth}
-      \begin{block}{Extrapolation, pas une garantie}
+      \begin{block}{Run terminé}
         \begin{itemize}
-          \item 85\,023 lignes source : environ \textbf{6 h 36}.
-          \item Prévoir \textbf{7 à 8 heures} par prudence.
-          \item Dépend du profil des textes et des erreurs.
-          \item Corpus complet \textbf{non lancé}.
+          \item Fin le 15 décembre à \textbf{01 h 17}.
+          \item Au total, 83\,810 chansons annotées sur 84\,265 retenues.
+          \item Les exports complets ont été écrits.
+          \item Serveur arrêté, workers terminés et GPU libéré.
         \end{itemize}
       \end{block}
   \end{columns}
   \small
-  Le temps inclut les tentatives et reprises d'annotation ; il exclut les trois
-  chargements du modèle, la sélection, la chauffe et le rendu des figures.
-  Serveur arrêté et GPU libéré après le pilote.
+  Durée mesurée dans le rapport du run ; 758 entrées ont été exclues avant
+  l'inférence et ne font pas partie des 84\,265 chansons retenues.
 \end{frame}
 
 \begin{frame}{B — Figures : lecture du pilote historique}
@@ -262,10 +257,10 @@
   {cinema_nuage_replique_scene_2000.png}
 
 \begin{frame}{Conclusions provisoires et limites}
-  \begin{block}{Ce que le pilote A établit}
+  \begin{block}{Ce que le run complet A établit}
     Le traitement structuré fonctionne avec reprise et erreurs explicites :
-    1\,992 résultats techniquement valides, 8 exclusions statistiques et
-    1\,707 références à explorer.
+    83\,810 chansons annotées, 455 échecs exclus des statistiques et
+    81\,212 références à explorer.
   \end{block}
   \begin{block}{Ce qui reste à valider}
     \begin{itemize}
@@ -291,9 +286,10 @@
   \end{block}
   \small
   Sources : notebooks \texttt{detect\_cinema\_2} et \texttt{detect\_cinema\_mistral},
-  CSV des pilotes de 2\,000 chansons, rapports de performance et PNG
-  du dossier \texttt{Rap\_en\_bobine}. Les sorties des autres tailles
-  ont été supprimées ; le journal cumulatif de performances est conservé.
+  exports du run complet et du pilote A de 2\,000 chansons, résultats du pilote
+  historique B, rapports de performance et figures du dossier
+  \texttt{Rap\_en\_bobine}. Les portées restent séparées ; le journal cumulatif
+  de performances est conservé.
 \end{frame}
 
 \end{document}

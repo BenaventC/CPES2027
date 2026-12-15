@@ -1,0 +1,759 @@
+﻿source_row,genius_song_id,title,motif
+586,10094144.0,La fête,ValueError: Paroles vides.
+909,101496.0,Classique,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+948,10157579.0,ADATA,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+984,101659.0,Lawid & Dinos Punchlinovic vs Lunik & Mic Orni,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1025,101706.0,Répondez-moi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1105,101906.0,Deen Burbigo vs Gaïden,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1172,10199372.0,PLT,ValueError: Paroles vides.
+1459,10256503.0,Grünt #66,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1582,102749.0,Wild Boy (Remix),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+1794,103141.0,Vent d’État (version live),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2191,104284.0,Dernier MC (Remix),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2194,104387.0,Langage De Vie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2478,109644.0,A.C. Milan,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2559,111387.0,Autopsie 5,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2639,113007.0,Freestyle Daymolition,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2655,113263.0,T.L.T,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2677,113737.0,Meurtre Par Strangulation,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2763,116093.0,Constat amer,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2810,117405.0,Protest song,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2827,117911.0,Requiem pour un massacre,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2834,118086.0,Soul Choc,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2848,118292.0,Dodo la Saumure,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+2914,119610.0,La Rue Puis La Prison,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3041,1229533.0,Générique 2 fin,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3195,127962.0,Lève les draps,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3199,127967.0,Farang Seth,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3241,128556.0,Doggy Style,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3332,131711.0,Du coq à l’âne,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3359,132392.0,Blokkk identitaire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3429,134273.0,Le code noir,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3570,137566.0,Le freestyle de la cigarette fumante,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3643,139497.0,Suis-je le gardien de mon frère ?,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3670,140340.0,Contre nous,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3810,145675.0,16'30 contre la censure,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3840,146409.0,Papa ce soir (Remix),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+3897,147321.0,Transe-Lucide,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4001,150816.0,VQ2PQ,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4011,150888.0,Post Scriptum,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4013,150915.0,Vent d’État,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4063,152041.0,Requiem pour encre fine,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4207,155848.0,R.A.P.,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4332,161630.0,#25 télé rap,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4436,1669307.0,Demain c’est nous,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4518,170345.0,Turfu,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4619,1741754.0,Freestyle Skyrock (21/04/2015),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4666,174390.0,Des Fins...,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4721,177046.0,Grünt #12,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4927,1786215.0,Polémiquement incorrect 2,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+4958,1787102.0,La promesse,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5168,181603.0,Wojtek vs Lawid,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5208,1823754.0,Un homme et un microphone N°2,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5277,183666.0,Freestyle Skyrock (La fierté des nôtres),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5324,184669.0,Ma France à moi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5398,1864279.0,Gala Gala,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5434,1868408.0,Société Secrète,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5563,1908766.0,#Faisgafatwa,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5569,1911558.0,Lala,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5620,192111.0,El padre,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5791,195642.0,Blackapar vs Obia le Chef,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5905,1994956.0,La promesse (Remix),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+5977,2016749.0,Tempête,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6048,2020476.0,Le Horla,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6079,2024698.0,Le Monde Ne Suffit Pas (Pochette),ValueError: Paroles vides.
+6085,2025196.0,ANTOlogie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6096,2026725.0,Laisse aller,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6099,2026844.0,Être humain,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6108,2027246.0,Rêve d’avoir des rêves,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6109,2027249.0,Risibles amours,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6110,2027250.0,Princesse,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6209,204516.0,Envoie les billets,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6232,205002.0,Ligne 17,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6527,2104994.0,Gros freestyle de Nekfeu en live dans Planète Rap,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6592,2122161.0,Cosy Bang Bang (Pochette),ValueError: Paroles vides.
+6627,212845.0,Genius France FAQ,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6638,2129497.0,"Nekfeu, S-Crew, S.Pri Noir… en freestyle dans Planète Rap","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6700,2135903.0,Wojtek vs Maadou,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6721,2138273.0,Enorme freestyle de Nekfeu en live dans Planète Rap !,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6731,213863.0,La fête des mères,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6758,2144161.0,Grünt #25,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6786,214549.0,Paradis ou enfer,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6898,2155952.0,Différents,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6902,2156074.0,La Tempête,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6945,2157533.0,Gizeh,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+6974,2162827.0,L’Or des Rois,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7077,217501.0,Le sale boulot,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7129,2207628.0,The Tourist,ValueError: Paroles vides.
+7132,220872.0,RTC,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7158,221366.0,Freddy Gruesum vs Wojtek,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7192,222869.0,Pharaon Reviens,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7256,2250377.0,Anarchie (Pochette),ValueError: Paroles vides.
+7289,2254785.0,Longue vie (Pilule Rouge),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7364,2265109.0,Alternance aoûtienne,ValueError: Paroles vides.
+7365,2265111.0,Avec le temps (dub),ValueError: Paroles vides.
+7429,2270007.0,Devenir un Genius,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7532,2277826.0,Hermano Salvatore vs Freddy Gruesum,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7537,2278356.0,Sans forcer 94.0,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7636,2282924.0,Freestyle avec Ghetto Phénomène en live dans Planète Rap (16/04/2014),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7637,2282925.0,Gros freestyle avec la Liga One et Ghetto Phénomène en live dans Planète Rap (17/04/2014),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7639,2282931.0,Grosse session freestyle de Jul en live dans Planète Rap (18/04/2014),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7642,2282939.0,Jul et la Liga One en live dans Planète Rap (11/12/2014),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7645,2282948.0,Freestyle de Jul avec Liga One en live dans Planète Rap (12/12/2014),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7913,2299096.0,"Les anges déchus, les gens déçus","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+7968,230322.0,Ciroc,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8005,230437.0,L’Affaire Numéro 14 : #SauveQuiPeut,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8107,2310106.0,Dans ta rue,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8197,2312299.0,Intro,ValueError: Paroles vides.
+8216,2313195.0,Attila,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8376,2321280.0,Premières cendres,ValueError: Paroles vides.
+8643,2331370.0,Du disque dur au disque d’or,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8725,2333816.0,Grünt #26,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8798,2336459.0,Sur Paname,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8805,2336469.0,Le M,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8806,2336470.0,Rebenga,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8809,2336473.0,Dans la soucoupe,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+8811,2336558.0,Liquide,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9007,2343609.0,Plume,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9013,2343622.0,Mal aimé,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9016,2343685.0,A7,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9034,2344781.0,Dom Pérignon,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9196,235558.0,Convictions suicidaires,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9201,235607.0,De l’ombre à la lumière,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9256,2363546.0,Marquis de Florimont,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9273,2365702.0,4G,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9274,2365711.0,Comme les autres,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9296,2366328.0,Freestyle Radio Phoenix,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9322,2368943.0,Inachevés,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9370,237110.0,Les rappeurs sont des chattes,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9384,2371835.0,Lion,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9488,2376888.0,Éléphant,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9491,2376891.0,Les prélis,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9495,2376896.0,Zone 51,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9589,2380324.0,Talion,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9590,2380326.0,92i Veyron,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9634,2382390.0,Comme en 46,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9646,2382500.0,Machine à écrire #REMIX,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9661,2383410.0,AK 47 Monologue,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9843,239006.0,U.B.,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+9844,2390097.0,Mise à flow,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10040,2397478.0,"Freestyle de Nekfeu, 17 minutes","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10098,2400146.0,Interludela I,ValueError: Paroles vides.
+10099,2400148.0,Interludela II,ValueError: Paroles vides.
+10192,2403841.0,Vivre ou mourir ensemble,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10203,2404496.0,Freestyle Skyrock,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10386,2411301.0,Ok Cool (Jurassicparkremix),ValueError: Paroles vides.
+10387,2411303.0,Ok Cool (Rotterdamremix),ValueError: Paroles vides.
+10391,2411363.0,JDC,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10447,2412923.0,Chutes,ValueError: Paroles vides.
+10448,2412926.0,Soho,ValueError: Paroles vides.
+10666,2421777.0,Les princes,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10667,2421815.0,Rappeur 2 Force,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10675,2422083.0,Freestyle d’anthologie - Le Rohff Game,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10734,2423991.0,Ultra parisien,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+10844,2427794.0,I Hate Love (Bonus Track),ValueError: Paroles vides.
+11153,2433805.0,L’amour du risque,ValueError: Paroles vides.
+11166,2434057.0,Noir c’est noir,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+11234,2435912.0,Grünt #27,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+11289,2437458.0,Encore Une Intro,ValueError: Paroles vides.
+11291,2437500.0,La vie est belle,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+11294,2437553.0,Mouhammad Alix,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+11319,2438562.0,Wojtek vs Louvar,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+11676,2450323.0,Grünt #28,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+11878,2456249.0,Grünt #19,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+11882,2456383.0,DA,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+11924,2457781.0,L’hiver approche,ValueError: Paroles vides.
+12016,2460121.0,Freestyle d’anthologie - La Cuenta,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+12038,2460698.0,Qu’est-ce que tu veux boy ?,ValueError: Paroles vides.
+12084,2461510.0,Anarchie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+12204,2464424.0,Too hot for TV (Instru),ValueError: Paroles vides.
+12205,2464427.0,France à fric (Instru),ValueError: Paroles vides.
+12295,246589.0,Ah ouais ? (Interlude)*,ValueError: Paroles vides.
+12313,2466450.0,Gaiden vs Maadou,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+12420,246929.0,Hardcore 2005,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+12536,2472679.0,Bankster,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+12606,2475386.0,Tchiki Tchiki,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+12668,2477525.0,Freddy Gruesum vs Franko Bucci,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+12814,2480985.0,M.L.C,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13164,250638.0,You Lose,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13242,253130.0,Parlons peu,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13250,253432.0,Une vie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13423,261647.0,15h45 - Stupide ¡ Stupide ¡ Stupide ¡,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13435,2623879.0,Freestyle [Part #5] du S-Crew dans Planète Rap ! #DestinsLiés,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13438,2623942.0,Freestyle Couvre Feu (OKLM),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13493,265063.0,16h22 - Deux connards dans un abribus,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13545,266753.0,20h13 - La nouvelle paire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13547,266755.0,01h16 - Les putes et moi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13549,266757.0,03h53 - Manger c’est tricher,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13551,266760.0,06h16 - Des histoires à raconter,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13554,266816.0,Vizioz,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13573,2670556.0,Je suis,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13575,2670899.0,Début d’empire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13803,2745536.0,Génération Fuck You,ValueError: Paroles vides.
+13804,2745550.0,Messagerie,ValueError: Paroles vides.
+13929,279701.0,[RGF] Morray versus Zoulette,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+13967,2800419.0,Fichu,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14092,2819566.0,J’suis QLF,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14093,2819590.0,Bloqués - Liste des épisodes,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14116,2820817.0,Racailles,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14140,2822523.0,Paris c’est loin,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14182,2824045.0,Musique nègre,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14199,2824597.0,Arrêt du cœur,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14201,2824785.0,Là-haut,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14429,2831421.0,King Zion,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14508,2834671.0,Naha,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14658,2840647.0,Humain,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14721,2843605.0,Dans la légende,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14817,2847211.0,Gaiden vs Marshall’Ombre,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14860,2849076.0,Kratos,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14862,2849085.0,Luz de Luna,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14865,2849098.0,Jusqu’au dernier gramme,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+14958,2852416.0,C’est mignon,ValueError: Paroles vides.
+15055,2858236.0,Je t’haine,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+15324,2872579.0,Culture UrbHaine,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+15384,2875284.0,Skurt Cobain,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+15693,2885343.0,Putain d’époque,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+15728,2887190.0,Eurotrap,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+15843,2891689.0,Violentissime*,ValueError: Paroles vides.
+15844,2891693.0,Inonder,ValueError: Paroles vides.
+16380,2915561.0,Freestyle Couvre Feu / OKLM,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16423,2917028.0,Grand Paris,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16427,2917032.0,Prose élite,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16428,2917033.0,Alger roi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16432,2917037.0,Porteur saint,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16433,2917040.0,Global,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16588,2921687.0,Intro,ValueError: Paroles vides.
+16607,2922345.0,Saturne,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16612,2922361.0,Humanoïde,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16613,2922362.0,Mauvaise graine,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16614,2922363.0,Squa,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16615,2922365.0,Réalité augmentée,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16617,2922368.0,Esquimaux,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16618,2922370.0,Vinyle,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16619,2922371.0,Galatée,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16673,2924447.0,Oiseaux,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16700,2925281.0,Grünt #31,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16825,2931534.0,Megadose,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16827,2931537.0,Je t’aime,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16836,2931551.0,Kid Cudi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+16959,2936488.0,A friend like you (Interlude),ValueError: Paroles vides.
+17026,2938377.0,"Vald, Sofiane, Kalash Criminel, Biffty et Suik’on Blaze AD en live dans Planète Rap","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+17565,2961489.0,Négligé,ValueError: Paroles vides.
+17653,2967221.0,Autre espèce,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+17703,2970336.0,Grünt #32,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+17881,2986436.0,Enfants terribles,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18052,2997790.0,L’insolence des élus,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18065,2998978.0,Le son du glock,ValueError: Paroles vides.
+18066,2999035.0,4:20...,ValueError: Paroles vides.
+18067,2999037.0,Gris Ciel,ValueError: Paroles vides.
+18068,2999040.0,Whatever,ValueError: Paroles vides.
+18069,2999042.0,B.P.M.,ValueError: Paroles vides.
+18070,2999043.0,Husskies (Tyrannosaurus Rex),ValueError: Paroles vides.
+18071,2999045.0,Grosse Patente,ValueError: Paroles vides.
+18072,2999048.0,Pittsburgh,ValueError: Paroles vides.
+18073,2999051.0,Scarfacin’,ValueError: Paroles vides.
+18074,2999053.0,RRRAW,ValueError: Paroles vides.
+18075,2999054.0,Marc Labrèche,ValueError: Paroles vides.
+18076,,Mysanthropes Remix,ValueError: Paroles vides.
+18077,,J’rappe à la première personne,ValueError: Paroles vides.
+18078,,Dites aux rappeurs,ValueError: Paroles vides.
+18082,,A mon rythme,ValueError: Paroles vides.
+18084,,Apollo Creed,ValueError: Paroles vides.
+18085,,Rimeur d’élite,ValueError: Paroles vides.
+18086,,Ignore Les,ValueError: Paroles vides.
+18087,,A la recherche du temps perdu part III,ValueError: Paroles vides.
+18088,,Mes débuts,ValueError: Paroles vides.
+18089,,Sans dents,ValueError: Paroles vides.
+18091,,Génération 2.0,ValueError: Paroles vides.
+18405,3018768.0,Overdose,ValueError: Paroles vides.
+18410,3019045.0,Rose,ValueError: Paroles vides.
+18411,3019056.0,Lovesexdope,ValueError: Paroles vides.
+18412,3019065.0,Bolide interlude,ValueError: Paroles vides.
+18413,3019073.0,Saloon,ValueError: Paroles vides.
+18414,3019074.0,Señorita,ValueError: Paroles vides.
+18421,3019800.0,Grünt #33,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18431,3019939.0,Les Larmes du Soleil 2 (Bowmann Beach Club Remix),ValueError: Paroles vides.
+18520,3027028.0,Boske Zoo,ValueError: Paroles vides.
+18543,3029362.0,Thuggin’,ValueError: Paroles vides.
+18544,3029366.0,Hot Shit,ValueError: Paroles vides.
+18545,3029368.0,Get Money Fuck Bitches,ValueError: Paroles vides.
+18546,3029370.0,Sans Pression,ValueError: Paroles vides.
+18547,3029374.0,Heat,ValueError: Paroles vides.
+18548,3029375.0,Abimes,ValueError: Paroles vides.
+18549,3029379.0,2005,ValueError: Paroles vides.
+18550,3029381.0,Don’t Cry,ValueError: Paroles vides.
+18551,3029382.0,Racines,ValueError: Paroles vides.
+18552,3029384.0,African Thugz,ValueError: Paroles vides.
+18553,3029386.0,Esprit Mabé,ValueError: Paroles vides.
+18554,3029387.0,Mauvais Oeil,ValueError: Paroles vides.
+18555,3029389.0,Razzia,ValueError: Paroles vides.
+18556,3029390.0,Game Boy,ValueError: Paroles vides.
+18557,3029392.0,Mafia,ValueError: Paroles vides.
+18623,3032989.0,Rémi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18628,3033031.0,College Rules,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18630,3033034.0,Talkie-walkie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18631,3033035.0,Été triste,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18632,3033039.0,Les caméléons,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18633,3033040.0,1000,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18634,3033045.0,Temps électrique,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18637,3033054.0,Château de sable,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18638,303306.0,Kamikaze,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18639,303307.0,Rap Genius,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18646,303313.0,King Of Cool,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18657,303322.0,La Rébellion d’un Cœur - Tetsuo,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18661,3033468.0,Petit prince,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18737,3037674.0,Ana Fi Dar,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18764,3038927.0,Γ. Mosaïque solitaire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18781,3039913.0,Ζ. Kietu,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18833,3042957.0,Ξ. Une âme pour deux,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18907,3045792.0,Comme si,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+18988,3049418.0,BB Remix *,ValueError: Paroles vides.
+18989,3049419.0,Cadenassé *,ValueError: Paroles vides.
+18993,3049426.0,Dollah *,ValueError: Paroles vides.
+19096,3056197.0,En Mieux,ValueError: Paroles vides.
+19116,3057105.0,Bois d’Argent,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+19465,3073579.0,La vraie vie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+19831,3088630.0,Maintenant,ValueError: Paroles vides.
+19888,3093300.0,BonH.O.M.E,ValueError: Paroles vides.
+19889,3093304.0,Luxe,ValueError: Paroles vides.
+19891,3093309.0,Chill,ValueError: Paroles vides.
+19892,3093313.0,Outro,ValueError: Paroles vides.
+20017,3098570.0,One time,ValueError: Paroles vides.
+20024,3098839.0,Mamacita,ValueError: Paroles vides.
+20025,3098845.0,Damnation,ValueError: Paroles vides.
+20026,3098848.0,Falling Around,ValueError: Paroles vides.
+20027,3098852.0,Outro,ValueError: Paroles vides.
+20030,3099146.0,Fable,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+20045,3100040.0,Lucy,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+20046,3100044.0,Palpal,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+20054,3100064.0,Sur le sol,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+20128,310405.0,Shoote un ministre,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+20235,3109794.0,"Pierre, feuille, papier, ciseaux","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+20289,3113632.0,Artistes,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+20724,313693.0,Intro,ValueError: Paroles vides.
+20733,313706.0,Poètes de la mort,ValueError: Paroles vides.
+20789,3139068.0,La promo,ValueError: Paroles vides.
+21487,3204571.0,Saturne,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+21634,3219566.0,Sonotone,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+21674,3221035.0,11 minutes (pt. 2),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+21680,3221102.0,Les vieux de mon âge,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+21714,322286.0,Fouiny Freestyle (Planète Rap),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+21720,322309.0,Les yeux plus gros que... l’An 2014,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+21881,3231899.0,Wojtek vs. Hermano Salvatore,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+21975,3236915.0,Trois Sabres (Part.3),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+22069,3242364.0,Mwaka Moon,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+22171,3248633.0,Le temps des assassins,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+22489,3266712.0,Zone,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+22491,3266715.0,Notes pour trop tard,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+22500,3267187.0,San,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+22507,3267194.0,"Dans ma ville, on traîne","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+22879,328871.0,Les portes du pénitencier (Version longue),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+23337,3313454.0,Bibliographie (articles & travaux de recherche),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+23487,3323029.0,Welcome to the Club,ValueError: Paroles vides.
+23488,3323030.0,Love,ValueError: Paroles vides.
+23492,3323054.0,Rod Balek,ValueError: Paroles vides.
+23503,,Chaabi Mix Party 2017,ValueError: Paroles vides.
+23510,3323487.0,Delali,ValueError: Paroles vides.
+23637,3332497.0,Requiem,ValueError: Paroles vides.
+23642,3332504.0,Vanité,ValueError: Paroles vides.
+23646,3332508.0,Parhélie,ValueError: Paroles vides.
+23718,3338490.0,Drapeau noir,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+23727,3339723.0,Balance ton porc,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+23994,3365192.0,Rentre dans le Cercle - Belgique #1,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24064,337428.0,Grünt #15,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24108,338055.0,Parloir #3,ValueError: Paroles vides.
+24109,338056.0,"Parloir #3,5",ValueError: Paroles vides.
+24110,338057.0,Parloir #4,ValueError: Paroles vides.
+24111,338058.0,Parloir #5,ValueError: Paroles vides.
+24200,338882.0,[RGF] Hip-Hop French MVPs of 2013,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24380,3402235.0,Offshore,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24381,3402236.0,Primitif,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24383,3402239.0,Résidus,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24385,3402244.0,Gris,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24400,3404744.0,Réflexions basses,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24538,3419754.0,Buvette Tape (Vol. 3),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24679,3432830.0,Freestyle (Part 6),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24685,343436.0,La théorie du prétexte : Le cas Abd Al Malik - 1ère partie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+24829,344705.0,La théorie du prétexte : Le cas Abd Al Malik - 3ème partie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+25070,3468309.0,Comment annoter correctement,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+25193,348330.0,11.43,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+25597,351975.0,Gaïden vs Wojtek,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26039,3559452.0,Storyteller,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26080,3561412.0,Bangerang,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26205,3568520.0,Loup garou,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26215,356888.0,15 Flows,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26307,3578624.0,Pourquoi Tu Joues Les Chauds ?,ValueError: Paroles vides.
+26409,3583356.0,60%,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26553,3595448.0,Grünt Hors-Série 日本 🇯🇵 (Japon),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26700,360989.0,À l’heure,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26713,361090.0,Freestyle Planète Rap,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+26737,3611799.0,Les pleurs du mal,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+27321,3654431.0,Nera,ValueError: Paroles vides.
+27329,3654859.0,Grünt #35,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+27485,366785.0,The Big Three by Rapgenius,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+27966,3708643.0,Foncer,ValueError: Paroles vides.
+28050,371121.0,Chargé,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+28196,3720017.0,Chanson,ValueError: Paroles vides.
+28430,374027.0,Il a accouché de sa propre fin,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+28606,3756029.0,Baltringue,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+28776,376594.0,Lamanif vs Yoshi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+28794,376756.0,Un mal pour un bien,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+28912,377730.0,Jeunesse influençable,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+29300,3797075.0,À l’ammoniaque,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+29367,380142.0,[GFP] Gouvernement Ayrault (05/2012 - 03/2014),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+29689,382401.0,L’esprit du Tank (Interlude),ValueError: Paroles vides.
+29691,382406.0,Maison close (Interlude),ValueError: Paroles vides.
+29698,382433.0,Ripaille (interlude),ValueError: Paroles vides.
+29757,382930.0,Haute Voltige (Pochette),ValueError: Paroles vides.
+30063,3858470.0,Freestyle Arah #0,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30071,385996.0,Effectif Genius France,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30075,386029.0,Dony S vs Wojtek,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30248,388281.0,Wojtek vs Kard,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30339,3901278.0,Mega Medley,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30615,3926460.0,LE PIÈGE,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30625,3926470.0,ÇA VA ENSEMBLE,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30635,3927864.0,Otto,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30658,393123.0,L’exécuteur,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30669,3931415.0,Âge d’or,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30866,395114.0,[GFF] Coupe du Monde FIFA 2014 – Nations qualifiées,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30879,395165.0,[GFF] Coupe du Monde FIFA 2014 – Phases de poule,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+30969,3957670.0,Si J’le Veux,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+31121,397210.0,[RGF] OldSkool Sunday,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+31133,3972561.0,Iencli,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+31218,397740.0,12ème Lettre,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+31311,398642.0,[GFF] Coupe du Mode FIFA 2014 – Phases finales,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+31430,399757.0,Majster,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+31652,4018359.0,Straight of the Stove,ValueError: Paroles vides.
+31835,4038.0,Double Poney,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+32214,4069671.0,Jackie Brown,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+32440,4086787.0,Fentanyl,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+32449,4087025.0,LRH,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+32451,4087029.0,Sacrifice de Masse,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+32463,4088140.0,Rêves bizarres,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+32464,4088232.0,Épilogue,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+32643,4101905.0,Grünt #36,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+33127,4152327.0,Freestyle Couvre Feu,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+33149,415416.0,Intro,ValueError: Paroles vides.
+33154,415428.0,Interlude,ValueError: Paroles vides.
+33866,4234830.0,"Freestyle 07/01/2010 - Lomepal, Prince Waly, Di-Meh & Slimka, Laylow, Fixpen Sill",ValueError: Paroles vides.
+34189,426440.0,Anubis,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+34424,429268.0,Freestyle D’anthologie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+34525,430494.0,Süre Mesure #4,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+34562,4308709.0,Booska Voilà,ValueError: Paroles vides.
+35519,438168.0,MC Soraal,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+35601,4388058.0,Au DD,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+36067,442580.0,La fin de leur monde,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+36101,442839.0,"N°02062014,2","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+36184,4435206.0,Intro,ValueError: Paroles vides.
+36224,443870.0,Intro,ValueError: Paroles vides.
+36238,4439833.0,Blanka,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+36243,4439845.0,Zoulou Tchaing,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+36245,4439850.0,La misère est si belle,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+36294,444417.0,Freestyle de l’Entourage en live dans Planète Rap !,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+36606,447615.0,109 Radio,ValueError: Paroles vides.
+36607,447616.0,Quelques kilos,ValueError: Paroles vides.
+36609,447620.0,Mal à la racine,ValueError: Paroles vides.
+36610,447622.0,Zion,ValueError: Paroles vides.
+36611,447624.0,Le jour viendra,ValueError: Paroles vides.
+36669,4479107.0,"Sacrifice de Masse, Pt. 2","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+36827,4492.0,94,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+37075,451898.0,[GFF] Coupe du Monde FIFA 2014 – Classement des buteurs,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+37170,4529.0,Le crime paie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+37335,454564.0,Noir,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+37900,4605.0,11 Septembre,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+37985,4611109.0,Takotsubo,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+37995,4611153.0,Menteur menteur,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+37997,4611267.0,Les étoiles vagabondes,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+37999,4611269.0,Ciel noir,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+38000,4611270.0,Tricheur,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+38006,4611284.0,Compte les hommes,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+38548,4647643.0,Écrire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+38553,4647648.0,Jeux vidéo et débats,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+38560,4647656.0,À la base,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+38563,464803.0,Aladoum vs Maadou,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+38591,4650348.0,Freestyle 10 ans,ValueError: Paroles vides.
+38621,4654076.0,Tout le monde,ValueError: Paroles vides.
+38624,4654086.0,Gangs,ValueError: Paroles vides.
+38626,4654091.0,Avertas,ValueError: Paroles vides.
+38627,4654092.0,Shoot,ValueError: Paroles vides.
+38628,4654093.0,GTD,ValueError: Paroles vides.
+38747,4661.0,Illuminazi 666,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+39294,471383.0,Gaïden & Yoshi vs Suspek-T & Skilz,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+39325,472093.0,Grünt #20,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+39327,4721445.0,Crystal Lake,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+39940,481639.0,Cheef vs Louvar,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+40261,4854786.0,Braquage à l’africaine 5 (Part 1),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+40341,4863220.0,Journal perso II,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+40614,4892620.0,Morgen Protein [REMIX] (Feat. Symmetriske Nonner),ValueError: Paroles vides.
+41006,49212.0,Indépendants,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+41080,4927639.0,Rappel,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+41100,492951.0,Roi Sans Carosse (Pochette),ValueError: Paroles vides.
+41123,49303.0,À force de le dire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+41133,4932508.0,Freestyle Cruel,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+41182,4936673.0,Air Cocaïne,ValueError: Paroles vides.
+41194,493793.0,Freestyle @ Radio Campus,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+41581,4977.0,Ra-Fall,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+41582,4977115.0,Grünt Hors-Série (Live Opéra Comique),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+41950,500649.0,Gros freestyle de L’Entourage en live dans Planète Rap !,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42078,501763.0,L’Entourage en live dans Planète Rap,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42182,5025810.0,Olala,ValueError: Paroles vides.
+42264,50306.0,"Demain, c’est loin","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42287,5032075.0,7 Vies,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42307,503566.0,L’Entourage “Invasion” + freestyle en live dans Planète Rap,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42492,50509.0,Raelsan,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42671,507440.0,Freestyle Planète Rap,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42697,5075731.0,2019,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42751,50808.0,Jeteur de pierres,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42752,50810.0,Arabospiritual,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42828,5088352.0,Trajectoire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+42986,510115.0,André,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+43038,510758.0,Dony S vs RES,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+43095,51132.0,Mon répertoire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+43279,51279.0,Éternel recommencement,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+43464,5149584.0,Welcome to the party (freestyle),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+44332,52318.0,L’enfant seul,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+44499,5240582.0,ÉTINCELLES,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+44562,5243605.0,Intro,ValueError: Paroles vides.
+44566,5244157.0,Entrée des artistes,ValueError: Paroles vides.
+44578,5245852.0,Intro (Wesh on écoute ou quoi ?),ValueError: Paroles vides.
+44593,5245930.0,Intro (D.terminé),ValueError: Paroles vides.
+44594,5245940.0,Outro (D.terminé),ValueError: Paroles vides.
+44721,525684.0,Se-vrak,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+45077,528613.0,Sommaire,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+45082,528627.0,Yin / Yang,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+45100,528678.0,Grand Médine,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+45865,5363915.0,Juliano mon pote,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+46094,5384229.0,Grünt #42,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+46156,53889.0,Avec le cœur et la raison,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+46158,5389.0,Pitbull,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+46162,5390.0,Le bitume avec une plume,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+46283,53998.0,Solaar pleure,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+47311,54950.0,L’effet papillon,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+47515,5516451.0,Entrée gratuite,ValueError: Paroles vides.
+47604,552907.0,Wolfgang,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+47615,55319.0,Courez courez,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+47922,55645.0,Suicide social,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+47985,55736.0,Regretté,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+48408,562335.0,Rôle des Genius,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+48568,56443.0,Stupeflip vite !!!,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+48580,5647421.0,Morts pour rien,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+48650,56573.0,Jimmy Punchline,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+49306,57252.0,Deen Burbigo vs Taïpan,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+49408,573502.0,Chacalcolik vs Freddy Gruesum,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+49819,5789477.0,Scellé Part. 2,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+49952,5805280.0,Desiigner,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50123,58305.0,Espérance de vie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50201,5843656.0,7 sur 7,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50202,58438.0,Testament,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50234,5847469.0,Bande organisée,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50348,58649.0,Avec la haine,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50349,5865.0,Téléphone arabe,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50396,587190.0,Tchouen (La difficulté initiale),ValueError: Paroles vides.
+50452,5878658.0,Hors ligne,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50539,5890537.0,Dans les buissons,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50540,5891048.0,Freeze Raël,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50542,5891050.0,Tarkov,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50543,5891051.0,Rap catéchisme,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50544,5891052.0,PDM,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50548,5891058.0,Stretch 4,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50912,59312.0,Petit frère,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+50962,593791.0,Intro,ValueError: Paroles vides.
+50968,593801.0,M.B.S. (Freestyle),ValueError: Paroles vides.
+51239,5973227.0,DEUX TOILES DE MER,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+51677,6020.0,Enfant du destin (Kounta Kinté),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+51745,6033554.0,IMMUNITÉ DIPLOMATIQUE,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+51813,6042078.0,​ny à fond,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+51954,605763.0,Caracas,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+51962,605933.0,Suicide commercial,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+51964,605938.0,80 ZETREI,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52083,6072621.0,Moneygram,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52109,6074273.0,Fixette,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52160,60776.0,Hardcore,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52268,60861.0,All in,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52455,610570.0,Choc funèbre,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52456,610571.0,Le flingue à Renaud,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52464,610581.0,Ne m’appelle plus rappeur,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52465,610582.0,De rêves et de cendres,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52466,610583.0,Requiem,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52585,6122822.0,S/O le Flem,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52588,6122837.0,Pyramide,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52675,6133881.0,5G,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52864,6151534.0,93 mesures,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+52982,6164113.0,Grünt #43,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+53398,6210737.0,Street of rage (remix),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+53411,621249.0,Ali X,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+53597,6229602.0,Azerty,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+53645,62322.0,L’enfer c’est les autres,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+54117,6280525.0,​philly flingo,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+54154,6282828.0,​la lune attire la mer,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+54185,62863.0,Visions chaotiques,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+54209,62916.0,Bonne année deux mille douilles,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+54310,63090.0,Panam Hall Starz,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+54423,6325386.0,Mannschaft,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+54629,6353654.0,Freestyle 30 minutes,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+54888,63844.0,Saint-Valentin,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+55343,6447647.0,Kevin Mitnick,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+55390,6451254.0,Marché noir,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+55496,6464773.0,669 Part. 2,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+55800,648808.0,Don’t Laïk,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+56054,6520577.0,"MPC, Part II (La rivière)","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+56256,65377.0,- 75 degrés,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+56719,658168.0,Trophées et succès de Red Dead Redemption,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+56872,659919.0,Trophées et succès de Far Cry 4,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+56908,660033.0,Trophées et succès de Grand Theft Auto V,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+56939,6604446.0,Simple Constat 7,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+56967,66080.0,Les 5 fantastiques,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+56971,660874.0,Trophées et succès de Assassin’s Creed Rogue,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+57077,66243.0,Intro (En résumé),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+57104,6629423.0,Calmité,ValueError: Paroles vides.
+57190,663546.0,Ekinox,ValueError: Paroles vides.
+57202,66367.0,Comme un grand,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+57759,66885.0,Lettre à la république,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+57807,6691402.0,La faim de leur monde,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+58269,674336.0,Le Rap Avant La Tempête #1,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+58617,6782980.0,Grünt #45,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+58618,6783083.0,Kayna,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+58773,679944.0,Gracias,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+59319,68456.0,Invincible (Remix),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+59356,6849252.0,En vrai,ValueError: Paroles vides.
+59395,68528.0,Génération Shit Et Grecs Frites,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61139,7014767.0,Anunnaki,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61309,704141.0,Tony Sosa,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61332,70439.0,Alpha Wann vs Blackapar,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61458,705551.0,Speaker Corner,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61505,706195.0,Le Rap Avant La Tempête #2,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61542,706610.0,Entourage,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61595,707582.0,Carjack Chiraq,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61646,70790.0,Simple constat 5,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61652,70797.0,À plumes ouvertes,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61681,70841.0,Journal perso,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61705,708809.0,Points communs,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61773,709491.0,Loi de séparation des Églises et de l’Etat (1905),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+61938,7114556.0,​cet été là,ValueError: Paroles vides.
+61939,7114558.0,​au bureau,ValueError: Paroles vides.
+61940,7114559.0,​ne m’arrête pas,ValueError: Paroles vides.
+62019,71225.0,Lunik Vs Gaïden,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+62041,7125471.0,VARIANT,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+62109,713880.0,Pinacle,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+62450,717919.0,Recherche du bonheur,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+62890,722500.0,Temps mort 2.0,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+63065,7240837.0,Heya,ValueError: Paroles vides.
+63161,725039.0,Nous aussi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+63480,7289845.0,Louvar vs. Saminem,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+63532,7296145.0,Phéromone,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+63582,73008.0,Les choses se passent,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+63894,7325572.0,Manifeste,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+63895,7325573.0,L’odeur de l’essence,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+63900,7325594.0,Civilisation,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+63907,7326128.0,Akimbo,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+64078,73435.0,Tiroir-caisse,ValueError: Paroles vides.
+64087,73436.0,Combien ?,ValueError: Paroles vides.
+64131,734874.0,Freestyle PSG (Matuidi Charo),"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+64432,7372184.0,Rhum & machette,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+64434,7372189.0,Espace,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+64435,7372190.0,Vrai / Faux,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+64441,7372199.0,Prière,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+64465,737521.0,Égérie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+64530,738010.0,Le jour de vérité,ValueError: Paroles vides.
+64861,740935.0,Ici,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+65788,75071.0,Natural Born Kickeur III,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+65817,7509459.0,Stuff,ValueError: Paroles vides.
+65818,7509462.0,Alchemy,ValueError: Paroles vides.
+65825,7511693.0,Warzone,ValueError: Paroles vides.
+65826,7511709.0,Carjack,ValueError: Paroles vides.
+65827,7511716.0,Mastercard,ValueError: Paroles vides.
+65828,7511725.0,Vision Nocturne,ValueError: Paroles vides.
+66536,76167.0,L’Animalerie & L’Entourage chez Oster Lapwass,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+66707,7639703.0,Péon,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+66793,76465.0,Dinos Punchlinovic vs Lawid,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+66794,76469.0,Gaïden vs Freddy Gruesum,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+66818,7652436.0,"Lampadaire, Pt. 2","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+67496,77442.0,Grünt #6,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+67737,77756.0,Genesis,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+68588,78633.0,Biopic,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+68750,7894149.0,Grünt #48,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+68850,79082.0,Grandeurs et Décadences,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+69741,8009343.0,Grünt #50,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+69851,80223.0,Alger pleure,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+70261,80580.0,Je bibi,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+72264,8343107.0,Hyrule,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+73160,8459457.0,L.E.D,ValueError: Paroles vides.
+73197,8464203.0,SIEGFRIED,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74016,8554944.0,ECHELON FREESTYLE,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74017,8554962.0,FEELINGS,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74018,8554964.0,RUFF RYDERZ,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74019,8554966.0,BAD,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74020,8554967.0,TELLEMENT TOI,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74021,8554968.0,REFLEXIONS TRES BASSES,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74022,8554969.0,AUCUN RETOUR,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74306,8581588.0,ZANDVOORT PALACE,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74328,85828.0,Och Bad,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+74372,8585216.0,Sinikasi,ValueError: Paroles vides.
+75293,8693172.0,Ecran de Fumée,ValueError: Paroles vides.
+75415,8703967.0,Harpon,ValueError: Paroles vides.
+75629,8733656.0,INF RICHIE,ValueError: Paroles vides.
+75635,87350.0,Wesh Morray,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+75752,87457.0,Les maux,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+76170,88006.0,Wesh Zoulette,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+76691,8849743.0,Pharéel,ValueError: Paroles vides.
+76696,8849970.0,RACKS,ValueError: Paroles vides.
+76697,8850076.0,13ROSALIE,ValueError: Paroles vides.
+76763,8856881.0,"Tulum, México","ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+76784,8858399.0,Get Up,ValueError: Paroles vides.
+76787,8858403.0,Tard la nuit,ValueError: Paroles vides.
+76791,8858409.0,Jeune hustler,ValueError: Paroles vides.
+77346,8919405.0,Histoire de m’introduire,ValueError: Paroles vides.
+77347,8919455.0,En chantier 2,ValueError: Paroles vides.
+77366,8921304.0,Grünt #56,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+77421,8925284.0,Némésis,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+77604,8940091.0,SHOOT,ValueError: Paroles vides.
+77605,8940097.0,300 C,ValueError: Paroles vides.
+77740,8955169.0,Vu,ValueError: Paroles vides.
+77904,8978340.0,Circé,ValueError: Paroles vides.
+78098,9006427.0,Grünt #57,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+78147,9013233.0,BIG Brother,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+78694,9089657.0,POP,ValueError: Paroles vides.
+78696,9089684.0,DESERT,ValueError: Paroles vides.
+78698,9089688.0,FLOU,ValueError: Paroles vides.
+78706,9089745.0,Seule,ValueError: Paroles vides.
+78709,9089751.0,OD,ValueError: Paroles vides.
+78710,9089752.0,Barbie,ValueError: Paroles vides.
+78949,911603.0,Batman v Superman : Dawn of Justice - Bande-annonce 1,ValueError: Paroles vides.
+79638,91966.0,Fils du hip-hop,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+79952,92410.0,C’est tout,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80554,9310428.0,In my element,ValueError: Paroles vides.
+80591,9318911.0,SHINE,ValueError: Paroles vides.
+80763,9357430.0,Shavkat,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80786,93613.0,Polémiquement incorrect,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80811,9366070.0,​​authenticité.,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80923,9386652.0,MW2,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80924,9386660.0,Isshin Ashina,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80925,9386661.0,Amérique du sud,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80926,9386662.0,Ancelotti,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80927,9386663.0,Tse Chi Lop,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80928,9386664.0,Kpop,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80929,9386667.0,Lamborghini bénie,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80930,9386670.0,Jour de plus,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80931,9386672.0,Voldemort,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80932,9386673.0,L’homme méthode,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+80934,9386675.0,Argent noir part. 3,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+81066,94256.0,Les Fables Hors-série 1 : Zlatan,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+81194,94553.0,Tu pu du cu,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+81270,94729.0,Kalash,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+81355,94849.0,Paname Boss,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+81776,9546769.0,Ou Oui,ValueError: Paroles vides.
+81818,9557666.0,Grünt #60,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+81919,95655.0,Gaïden VS Jazzy Bazz,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+81935,95665.0,Dernier MC,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+82086,9586570.0,Voraces,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+82223,9601154.0,T/RÊVE,ValueError: Paroles vides.
+82224,9601175.0,STEREO CITY,ValueError: Paroles vides.
+82342,96132.0,Dégradation,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+82699,9666291.0,Neige en hiver,ValueError: Paroles vides.
+82701,9666305.0,TGR,ValueError: Paroles vides.
+82931,9695810.0,Grünt #59,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+83209,97369.0,Anthology,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+83517,9762534.0,SCOPOLAMINE,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+84333,98702.0,In Articulo Mortis,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+84779,99525.0,Grünt #1,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."
+84781,99526.0,K-Sos Musik,"ValueError: Contexte potentiellement trop long : chanson non tronquée, à examiner."

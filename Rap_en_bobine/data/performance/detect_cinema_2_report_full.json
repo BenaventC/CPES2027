@@ -1,0 +1,17 @@
+{
+  "status": "completed_with_unannotated",
+  "gpu": 0,
+  "port": 8014,
+  "pid": 1285619,
+  "started_at": "2026-12-14T19:14:18.896269+01:00",
+  "gpu_released": true,
+  "selected_n": 84265,
+  "seeded_n": 1992,
+  "server_pid": 1285902,
+  "annotation_started_at": "2026-12-14T19:15:30.973081+01:00",
+  "processed_unique": 83810,
+  "failed_unique": 455,
+  "references": 81212,
+  "elapsed_annotation_seconds": 21672.19503252697,
+  "completed_at": "2026-12-15T01:16:58.551203+01:00"
+}
