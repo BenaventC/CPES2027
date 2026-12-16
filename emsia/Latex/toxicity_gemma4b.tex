@@ -114,8 +114,8 @@
   \includegraphics[width=.96\linewidth,height=.73\textheight,keepaspectratio]
     {toxicity_gemma4b_mean_scores_by_period_pilot.png}\\[.2em]
   \scriptsize
-  Gemma 4 E4B · 751 chansons avec année renseignée · pilote déterministe.
-  Les 100 autres chansons du pilote ne contribuent pas aux moyennes temporelles.
+  Gemma 4 E4B · 744 chansons datées tirées au sort · dix cas limites exclus.
+  97 chansons de l'échantillon aléatoire n'ont pas d'année exploitable.
 \end{frame}
 
 \begin{frame}{Valeurs moyennes et effectifs}
@@ -126,35 +126,92 @@
     Période & $n$ & Toxicité & Grave & Obscène & Menace & Insulte & Identité\\
     \midrule
     Avant 2000 & 12  & 4,80 & 2,30 & 2,63 & 1,63 & 3,39 & 1,71\\
-    2000--2009 & 68  & 4,50 & 2,40 & 2,13 & 1,70 & 3,02 & 1,23\\
-    2010--2019 & 367 & 4,85 & 2,62 & 2,87 & 2,03 & 3,54 & 1,30\\
-    2020 et plus & 304 & 4,39 & 2,12 & 2,44 & 1,90 & 2,95 & 0,84\\
+    2000--2009 & 66  & 4,39 & 2,28 & 2,16 & 1,70 & 2,91 & 1,06\\
+    2010--2019 & 364 & 4,83 & 2,59 & 2,84 & 2,01 & 3,51 & 1,28\\
+    2020 et plus & 302 & 4,42 & 2,13 & 2,45 & 1,92 & 2,97 & 0,84\\
     \bottomrule
   \end{tabular}
   \vspace{1em}
   \begin{block}{Dénominateur}
-    Les 751 chansons datées sont réparties entre les quatre périodes ; les moyennes
-    pondèrent chaque chanson de la même façon. Aucun intervalle d'incertitude n'est estimé.
+    744 chansons datées de l'échantillon aléatoire ; chaque chanson a le même poids.
+    Les dix cas limites sont exclus des comparaisons temporelles.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Le rap devient-il plus civilisé ?}
+  \begin{block}{Réponse courte}
+    On ne peut pas le conclure : la « civilité » n'est pas une variable mesurée,
+    et les six scores du modèle n'en sont qu'un indicateur partiel.
+  \end{block}
+  \begin{itemize}
+    \item Les moyennes culminent en 2010--2019 pour cinq dimensions sur six.
+    \item Entre 2010--2019 et 2020+, quatre scores diminuent de façon statistiquement étayée.
+    \item La tendance linéaire sur toute la période ne baisse que pour l'attaque identitaire.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Comparaison ajustée : 2020+ vs 2010--2019}
+  \centering
+  \scriptsize
+  \begin{tabular}{@{}lrrp{4.5cm}@{}}
+    \toprule
+    Dimension & $\Delta$ & IC simultané à 95\,\% & Conclusion\\
+    \midrule
+    Toxicité globale & $-0,41$ & $[-0,77\,;\,-0,04]$ & Baisse étayée\\
+    Toxicité sévère & $-0,46$ & $[-0,91\,;\,-0,01]$ & Baisse étayée\\
+    Obscénité & $-0,39$ & $[-0,85\,;\,+0,08]$ & Incertain\\
+    Menace & $-0,09$ & $[-0,52\,;\,+0,33]$ & Incertain\\
+    Insulte & $-0,54$ & $[-1,00\,;\,-0,08]$ & Baisse étayée\\
+    Attaque identitaire & $-0,44$ & $[-0,76\,;\,-0,11]$ & Baisse étayée\\
+    \bottomrule
+  \end{tabular}
+  \vspace{.7em}
+  \begin{block}{Méthode}
+    Bootstrap par artiste, 20\,000 réplications ; intervalles simultanés
+    corrigés par Bonferroni pour six dimensions.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Tendance linéaire sur toute la période}
+  \centering
+  \scriptsize
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Dimension & Pente par décennie & IC simultané à 95\,\%\\
+    \midrule
+    Toxicité globale & $-0,16$ & $[-0,51\,;\,+0,18]$\\
+    Toxicité sévère & $-0,22$ & $[-0,63\,;\,+0,15]$\\
+    Obscénité & $-0,03$ & $[-0,45\,;\,+0,36]$\\
+    Menace & $+0,07$ & $[-0,26\,;\,+0,38]$\\
+    Insulte & $-0,17$ & $[-0,61\,;\,+0,23]$\\
+    Attaque identitaire & $-0,36$ & $[-0,65\,;\,-0,09]$\\
+    \bottomrule
+  \end{tabular}
+  \vspace{.7em}
+  \begin{block}{Lecture}
+    Seule l'attaque identitaire présente une pente négative dont l'intervalle
+    ajusté exclut zéro ; cela ne suffit pas à caractériser une évolution générale.
   \end{block}
 \end{frame}
 
 \begin{frame}{Lecture descriptive, sans extrapolation}
   \begin{block}{Dans ce pilote}
-    La période 2010--2019 présente les moyennes les plus élevées pour cinq dimensions
-    sur six. L'attaque identitaire est la plus élevée avant 2000, mais cette période
-    ne compte que \textbf{12 chansons}.
+    Quatre scores sont plus faibles en 2020 et plus qu'en 2010--2019, mais les
+    moyennes culminent dans les années 2010 : le profil n'est pas monotone.
   \end{block}
   \begin{itemize}
-    \item Les effectifs par période sont très inégaux : 12 à 367 chansons.
-    \item Il s'agit de moyennes de scores attribués par un modèle, pas de prévalences mesurées.
-    \item Ces écarts sont exploratoires ; ils ne prouvent ni évolution historique ni causalité.
+    \item Avant 2000 ne compte que 12 chansons : cette moyenne est fragile.
+    \item Les scores sont des annotations du modèle, pas des prévalences mesurées.
+    \item Les résultats sont exploratoires et ne prouvent ni causalité ni « civilisation » du rap.
   \end{itemize}
 \end{frame}
 
 \begin{frame}{Limites et précautions d'interprétation}
   \begin{itemize}
     \item \textbf{Pilote seulement} : l'échantillon ne constitue pas un résultat sur tout le corpus.
-    \item \textbf{Années manquantes} : 100 chansons ne figurent pas dans l'analyse temporelle.
+    \item \textbf{Années manquantes} : 97 chansons de l'échantillon aléatoire ne figurent pas dans l'analyse temporelle.
+    \item \textbf{Cas limites} : les dix chansons ajoutées sont exclues des estimations temporelles.
+    \item \textbf{Incertitude du modèle} : les intervalles tiennent compte des artistes, pas des erreurs sémantiques.
     \item \textbf{Pas de validation humaine} : aucune précision, aucun rappel ni accord interannotateurs n'est mesuré.
     \item \textbf{Contexte artistique} : personnage, citation, ironie, argot et réappropriation peuvent déplacer le sens.
     \item \textbf{Biais possibles} : l'interprétation des insultes et attaques identitaires demande une évaluation par sous-groupes
