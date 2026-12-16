@@ -1,0 +1,20 @@
+{
+  "status": "completed_with_unannotated",
+  "model": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+  "run_label": "full",
+  "seed": 42,
+  "requested_n": 31157,
+  "stage1_success": 30920,
+  "stage1_failed": 237,
+  "stage2_requested": 102650,
+  "stage2_success": 101876,
+  "stage2_failed": 774,
+  "fully_annotated_songs": 30178,
+  "domain_records": 265154,
+  "stage2_strophes_avec_fusion": 22093,
+  "stage2_entrees_fusionnees": 41413,
+  "reponses_rejetees": 5294,
+  "elapsed_stage1_seconds": 14735.812798066065,
+  "elapsed_stage2_seconds": 27543.634013138013,
+  "completed_at": "2026-12-15T22:04:06.869275+00:00"
+}
