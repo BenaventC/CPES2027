@@ -1,0 +1,220 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\tracinglostchars=3
+\usetheme{Boadilla}
+\usepackage{fontspec}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+
+\definecolor{Cramoisi}{HTML}{DC143C}
+\definecolor{Orange}{HTML}{FF8C00}
+\definecolor{Or}{HTML}{B8860B}
+\definecolor{Texte}{HTML}{222222}
+\setbeamercolor{structure}{fg=Cramoisi}
+\setbeamercolor{title}{fg=Cramoisi}
+\setbeamercolor{frametitle}{fg=Cramoisi,bg=white}
+\setbeamercolor{normal text}{fg=Texte,bg=white}
+\setbeamercolor{block title}{fg=white,bg=Cramoisi}
+\setbeamercolor{block body}{fg=Texte,bg=Cramoisi!7}
+\setbeamercolor{alerted text}{fg=Orange!55!black}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamertemplate{footline}{%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.82\paperwidth,ht=2.6ex,dp=1ex,leftskip=1em]{author in head/foot}
+      Figures de style \hfill Pilote partiel · annotation automatique
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.18\paperwidth,ht=2.6ex,dp=1ex,center]{date in head/foot}
+      \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}}}
+\graphicspath{{../images/}}
+
+\newcommand{\figurepilote}[2]{%
+  \begin{frame}{#1}
+    \centering
+    \includegraphics[width=.96\linewidth,height=.76\textheight,keepaspectratio]{#2}\\[.25em]
+    {\scriptsize Mistral Small 3.1 24B · 11\,823 strophes annotées · pilote partiel de 2\,000 chansons.}
+  \end{frame}}
+
+\title{Figures de style dans le rap français}
+\subtitle{Annotation automatique des strophes\\Résultats exploratoires d'un pilote de 2\,000 chansons}
+\author{Christophe Benavent}
+\institute{Rap français}
+\date{16 décembre 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+  \centering\footnotesize
+  Mistral Small 3.1 24B · vLLM local\\
+  Résultats automatiques, sans validation humaine de la justesse des annotations.
+\end{frame}
+
+\begin{frame}{Question et périmètre}
+  \begin{block}{Objectif}
+    Repérer les figures de style présentes dans une strophe entière,
+    y compris celles qui se construisent entre plusieurs vers.
+  \end{block}
+  \begin{columns}[T,onlytextwidth]
+    \column{.49\textwidth}
+      \begin{itemize}
+        \item Comparaison, métaphore
+        \item Hyperbole, antithèse
+        \item Parallélisme, anaphore
+        \item Allitération, assonance
+        \item Paronomase
+      \end{itemize}
+    \column{.49\textwidth}
+      \begin{block}{Règle d'annotation}
+        Lecture littérale par défaut ; l'argot, les anglicismes et les
+        troncations ne sont pas des figures. Au plus huit figures par strophe.
+      \end{block}
+      \small
+      \texttt{no\_figure} est réservé aux strophes sans figure manifeste.
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Protocole du pilote}
+  \begin{enumerate}
+    \item Tirage reproductible de \textbf{2\,000 chansons} (graine 42).
+    \item Découpage des paroles en strophes ; les en-têtes de section sont exclus.
+    \item Annotation de chaque strophe en une requête à
+      \textbf{Mistral Small 3.1 24B}, avec sortie JSON contrainte.
+    \item Contrôle du format et des codes, puis calcul des fréquences
+      et des cooccurrences par strophe.
+  \end{enumerate}
+  \begin{block}{Unités à distinguer}
+    Une \emph{mention} est une occurrence annotée ; une \emph{strophe}
+    peut contenir plusieurs figures, et une chanson plusieurs strophes.
+  \end{block}
+\end{frame}
+
+\begin{frame}{État des données : pilote incomplet}
+  \begin{columns}[T,onlytextwidth]
+    \column{.49\textwidth}
+      \begin{block}{Couverture}
+        \begin{tabular}{@{}lr@{}}
+          \toprule
+          Chansons tirées & 2\,000\\
+          Chansons sans échec & 1\,845\\
+          Strophes demandées & 12\,001\\
+          Strophes annotées & 11\,823\\
+          Strophes en échec & 178\\
+          \bottomrule
+        \end{tabular}
+      \end{block}
+    \column{.48\textwidth}
+      \begin{block}{Statut et précaution}
+        \begin{itemize}
+          \item Le rapport est \texttt{completed\_with\_failures}.
+          \item Les graphiques décrivent les annotations disponibles,
+            pas un corpus complet.
+          \item Un échec n'est jamais assimilé à \texttt{no\_figure}.
+          \item Aucune précision ni aucun rappel n'a été mesuré.
+        \end{itemize}
+      \end{block}
+  \end{columns}
+  \small
+  Les analyses ci-après sont exploratoires et restent à valider sur un échantillon humain.
+\end{frame}
+
+\figurepilote{Fréquence des figures annotées}
+  {annotation_figurestyle_mistral_figures_pilot2000.png}
+
+\begin{frame}{Lire les fréquences avec prudence}
+  \begin{itemize}
+    \item Les pourcentages ont pour dénominateur les \textbf{11\,823 strophes annotées}.
+    \item Les catégories ne sont pas exclusives : leur somme peut dépasser 100\,\%.
+    \item L'assonance est présente dans 10\,501 strophes (\textbf{88,8\,\%}) ;
+      la paronomase dans 8\,668 (\textbf{73,3\,\%}).
+    \item Ces niveaux peuvent refléter la consigne et les décisions du modèle,
+      pas seulement les propriétés du corpus.
+  \end{itemize}
+  \begin{alertblock}{Interprétation}
+    Il s'agit de fréquences d'annotations automatiques, non d'une mesure
+    validée de la fréquence réelle des figures dans le rap.
+  \end{alertblock}
+\end{frame}
+
+\figurepilote{Évolution descriptive selon la période}
+  {stats_periode_annotation_figurestyle_mistral_pilot2000.png}
+
+\begin{frame}{Périodes : composition et limites}
+  \begin{itemize}
+    \item Les périodes sont définies par l'année de sortie : avant 2000,
+      2000--2009, 2010--2019, 2020 et après ; les années inconnues sont isolées.
+    \item Le nombre de chansons et de strophes varie fortement entre périodes.
+    \item Ces agrégats ne corrigent ni les différences de composition du tirage,
+      ni les échecs d'annotation.
+    \item Ils ne permettent pas d'inférer une évolution historique des pratiques
+      sans échantillonnage et validation adaptés.
+  \end{itemize}
+\end{frame}
+
+\figurepilote{Associations entre figures dans une même strophe}
+  {cooccurrence_phi_annotation_figurestyle_mistral_pilot2000.png}
+
+\begin{frame}{Cooccurrences : ce que montre la carte}
+  \begin{block}{Lecture}
+    La matrice représente des associations de présence entre figures
+    dans une même strophe ; \texttt{no\_figure} est exclue.
+  \end{block}
+  \begin{itemize}
+    \item Une association n'indique ni une relation de sens ni un lien de causalité.
+    \item Les figures peuvent se chevaucher et les taux de base sont très différents.
+    \item Les résultats restent exploratoires tant que les annotations
+      ne sont pas confrontées à un codage humain.
+  \end{itemize}
+\end{frame}
+
+\figurepilote{Projection exploratoire des profils de cooccurrence}
+  {umap_figures_annotation_figurestyle_mistral_pilot2000.png}
+
+\begin{frame}{UMAP : une projection, pas une typologie}
+  \begin{itemize}
+    \item La projection UMAP résume les profils TF--IDF de cooccurrence des strophes.
+    \item La proximité traduit des profils de cooccurrence similaires,
+      pas une proximité sémantique des paroles.
+    \item La géométrie dépend de la projection et des annotations en entrée ;
+      elle ne constitue pas une classification validée.
+  \end{itemize}
+  \begin{alertblock}{À ne pas surinterpréter}
+    Un regroupement visuel ne prouve pas l'existence de familles stylistiques
+    stables dans le corpus.
+  \end{alertblock}
+\end{frame}
+
+\begin{frame}{Limites et suite du travail}
+  \begin{itemize}
+    \item \textbf{Terminer le pilote} : traiter les 178 strophes en échec
+      et republier des exports cohérents.
+    \item \textbf{Valider humainement} un échantillon stratifié par figure
+      et par période ; mesurer accords, précision et rappel.
+    \item \textbf{Examiner les consignes} pour les figures sonores,
+      les répétitions et les catégories fréquentes.
+    \item \textbf{Recalculer les analyses} uniquement après validation
+      des sorties et des dénominateurs.
+  \end{itemize}
+  \begin{block}{Conclusion provisoire}
+    Le pilote vérifie la faisabilité d'une annotation à grande échelle ;
+    il ne permet pas encore de conclure sur la fréquence des figures de style.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Sources et traçabilité}
+  \begin{itemize}
+    \item Consigne : \texttt{consigne\_figstyle.md}.
+    \item Notebook d'annotation et d'analyse :
+      \texttt{annotation\_figurestyle\_mistral.ipynb}.
+    \item Rapport du pilote : \texttt{annotation\_figurestyle\_mistral\_report\_pilot2000.json}.
+    \item Modèle : \texttt{mistralai/Mistral-Small-3.1-24B-Instruct-2503}.
+    \item Exécution achevée le 15 décembre 2026 ; état
+      \texttt{completed\_with\_failures}.
+  \end{itemize}
+\end{frame}
+
+\end{document}
